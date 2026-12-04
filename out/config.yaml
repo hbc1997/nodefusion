@@ -1,5 +1,5 @@
-# nodefusion  generated 2026-12-04 07:57:31 UTC
-# alive: 22   speed-tested: 22
+# nodefusion  generated 2026-12-04 20:52:47 UTC
+# alive: 24   speed-tested: 24
 mixed-port: 7890
 allow-lan: false
 mode: rule
@@ -19,49 +19,30 @@ dns:
 proxies:
   - name: "🇳🇿 新西兰 V2CROSS.COM"
     type: ss
-    server: "202.50.253.90"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇳🇱 NL荷兰(mibei77.com 米贝节点分享)"
-    type: ss
-    server: "202.50.253.72"
+    server: "202.50.253.18"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇮🇹 意大利(mibei77.com 米贝节点分享)"
     type: ss
-    server: "202.50.253.81"
+    server: "202.50.253.90"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇨🇳 TW台湾(mibei77.com 米贝节点分享)"
-    type: ss
-    server: "202.50.253.63"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇳🇿 新西兰 V2CROSS.COM-1"
-    type: ss
-    server: "202.50.253.45"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "45.144.234.157:14430"
+    type: vless
+    server: "45.144.234.157"
+    port: 14430
+    uuid: "59b0d30e-9b29-4fda-a35c-b2901ec32db7"
+    network: ws
+    ws-opts:
+      path: "/vless"
     udp: true
   - name: "🇮🇹 意大利(mibei77.com 米贝节点分享)-1"
     type: ss
-    server: "202.50.253.27"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇮🇹 意大利2|@ripaojiedian"
-    type: ss
-    server: "202.50.253.18"
+    server: "202.50.253.45"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -73,60 +54,53 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇳🇿 新西兰 V2CROSS.COM-2"
+  - name: "🇮🇹 意大利(mibei77.com 米贝节点分享)-3"
+    type: ss
+    server: "202.50.253.81"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇮🇹 意大利(mibei77.com 米贝节点分享)-4"
+    type: ss
+    server: "202.50.253.27"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇮🇹 意大利(mibei77.com 米贝节点分享)-5"
     type: ss
     server: "202.50.253.54"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇳🇿 新西兰 V2CROSS.COM-3"
+  - name: "🇳🇿 新西兰 V2CROSS.COM-1"
+    type: ss
+    server: "202.50.253.72"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇺🇸 US美国(mibei77.com 米贝节点分享)"
     type: ss
     server: "202.50.253.36"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "138.124.70.41:14430"
-    type: vless
-    server: "138.124.70.41"
-    port: 14430
-    uuid: "6cc745e3-4eb9-46c8-a4a1-85dee7b87edc"
-    network: ws
-    ws-opts:
-      path: "/vless"
-    udp: true
-  - name: "美国_120320176"
-    type: hysteria2
-    server: "23.94.78.254"
-    port: 443
-    password: "8JyKbwVKjhMSF8b1WjuIpImoXKUCfn6"
-    sni: "dl2.yuanshicheng.com"
-    skip-cert-verify: true
-    udp: true
-  - name: "'🇩🇪 德国 | DEU #10'"
-    type: vless
-    server: "107.150.93.52"
-    port: 443
-    uuid: "30b206c7-d2b5-4ba7-acf6-5e09b67fc602"
-    network: xhttp
-    tls: true
-    servername: "30b206c7.ferrin.uk"
+  - name: "🇨🇳 TW台湾(mibei77.com 米贝节点分享)"
+    type: ss
+    server: "202.50.253.63"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "95.174.68.188:14430"
     type: vless
     server: "95.174.68.188"
     port: 14430
     uuid: "965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0"
-    network: ws
-    ws-opts:
-      path: "/vless"
-    udp: true
-  - name: "13.140.56.100:14430"
-    type: vless
-    server: "13.140.56.100"
-    port: 14430
-    uuid: "68512eac-cd53-4de3-8d1e-08f6e04af1a9"
     network: ws
     ws-opts:
       path: "/vless"
@@ -140,26 +114,12 @@ proxies:
     ws-opts:
       path: "/"
     udp: true
-  - name: "178.172.227.124:10443"
-    type: vless
-    server: "178.172.227.124"
-    port: 10443
-    uuid: "1af36694-b548-4b18-89a0-bc076eab4ed7"
-    network: tcp
-    udp: true
-  - name: "continent-urw-caribbean-respective.trycl"
-    type: vmess
-    server: "continent-urw-caribbean-respective.trycloudflare.com"
+  - name: "🇩🇪 DE德国(mibei77.com 米贝节点分享)"
+    type: ss
+    server: "47.254.149.88"
     port: 443
-    uuid: "2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea"
-    alterId: 0
-    cipher: "auto"
-    network: ws
-    tls: true
-    servername: "continent-urw-caribbean-respective.trycloudflare.com"
-    ws-opts:
-      path: "/2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm"
-    skip-cert-verify: true
+    cipher: "2022-blake3-chacha20-poly1305"
+    password: "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
     udp: true
   - name: "ov-france1.09vpn.com:80"
     type: vless
@@ -170,14 +130,42 @@ proxies:
     ws-opts:
       path: "/vless/"
     udp: true
-  - name: "45.144.234.157:14430"
+  - name: "🇺🇸 US美国(mibei77.com 米贝节点分享)-1"
+    type: ss
+    server: "47.254.143.169"
+    port: 443
+    cipher: "2022-blake3-chacha20-poly1305"
+    password: "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+    udp: true
+  - name: "178.172.227.124:10443"
     type: vless
-    server: "45.144.234.157"
+    server: "178.172.227.124"
+    port: 10443
+    uuid: "1af36694-b548-4b18-89a0-bc076eab4ed7"
+    network: tcp
+    udp: true
+  - name: "13.140.56.100:14430"
+    type: vless
+    server: "13.140.56.100"
     port: 14430
-    uuid: "59b0d30e-9b29-4fda-a35c-b2901ec32db7"
+    uuid: "68512eac-cd53-4de3-8d1e-08f6e04af1a9"
     network: ws
     ws-opts:
       path: "/vless"
+    udp: true
+  - name: "🇩🇪 DE德国(mibei77.com 米贝节点分享)-1"
+    type: ss
+    server: "47.254.149.216"
+    port: 443
+    cipher: "2022-blake3-chacha20-poly1305"
+    password: "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+    udp: true
+  - name: "150.95.109.109:2086"
+    type: vless
+    server: "150.95.109.109"
+    port: 2086
+    uuid: "b83faafc-cbb7-4655-99d4-2c4c39a49d1b"
+    network: tcp
     udp: true
   - name: "5.178.109.174:14430"
     type: vless
@@ -188,12 +176,33 @@ proxies:
     ws-opts:
       path: "/vless"
     udp: true
-  - name: "150.95.109.109:2086"
+  - name: "🇺🇸 US美国(mibei77.com 米贝节点分享)-2"
+    type: ss
+    server: "47.254.171.1"
+    port: 443
+    cipher: "2022-blake3-chacha20-poly1305"
+    password: "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+    udp: true
+  - name: "138.124.70.41:14430"
     type: vless
-    server: "150.95.109.109"
-    port: 2086
-    uuid: "b83faafc-cbb7-4655-99d4-2c4c39a49d1b"
-    network: tcp
+    server: "138.124.70.41"
+    port: 14430
+    uuid: "6cc745e3-4eb9-46c8-a4a1-85dee7b87edc"
+    network: ws
+    ws-opts:
+      path: "/vless"
+    udp: true
+  - name: "47.244.120.197:23026"
+    type: vmess
+    server: "47.244.120.197"
+    port: 23026
+    uuid: "b9de1bc9-baa7-41ac-86f7-ccd59695cb21"
+    alterId: 0
+    cipher: "auto"
+    network: ws
+    ws-opts:
+      path: "/arki"
+    skip-cert-verify: true
     udp: true
 
 proxy-groups:
@@ -202,27 +211,29 @@ proxy-groups:
     proxies:
       - AUTO
       - "🇳🇿 新西兰 V2CROSS.COM"
-      - "🇳🇱 NL荷兰(mibei77.com 米贝节点分享)"
       - "🇮🇹 意大利(mibei77.com 米贝节点分享)"
-      - "🇨🇳 TW台湾(mibei77.com 米贝节点分享)"
-      - "🇳🇿 新西兰 V2CROSS.COM-1"
-      - "🇮🇹 意大利(mibei77.com 米贝节点分享)-1"
-      - "🇮🇹 意大利2|@ripaojiedian"
-      - "🇮🇹 意大利(mibei77.com 米贝节点分享)-2"
-      - "🇳🇿 新西兰 V2CROSS.COM-2"
-      - "🇳🇿 新西兰 V2CROSS.COM-3"
-      - "138.124.70.41:14430"
-      - "美国_120320176"
-      - "'🇩🇪 德国 | DEU #10'"
-      - "95.174.68.188:14430"
-      - "13.140.56.100:14430"
-      - "152.69.226.63:25555"
-      - "178.172.227.124:10443"
-      - "continent-urw-caribbean-respective.trycl"
-      - "ov-france1.09vpn.com:80"
       - "45.144.234.157:14430"
-      - "5.178.109.174:14430"
+      - "🇮🇹 意大利(mibei77.com 米贝节点分享)-1"
+      - "🇮🇹 意大利(mibei77.com 米贝节点分享)-2"
+      - "🇮🇹 意大利(mibei77.com 米贝节点分享)-3"
+      - "🇮🇹 意大利(mibei77.com 米贝节点分享)-4"
+      - "🇮🇹 意大利(mibei77.com 米贝节点分享)-5"
+      - "🇳🇿 新西兰 V2CROSS.COM-1"
+      - "🇺🇸 US美国(mibei77.com 米贝节点分享)"
+      - "🇨🇳 TW台湾(mibei77.com 米贝节点分享)"
+      - "95.174.68.188:14430"
+      - "152.69.226.63:25555"
+      - "🇩🇪 DE德国(mibei77.com 米贝节点分享)"
+      - "ov-france1.09vpn.com:80"
+      - "🇺🇸 US美国(mibei77.com 米贝节点分享)-1"
+      - "178.172.227.124:10443"
+      - "13.140.56.100:14430"
+      - "🇩🇪 DE德国(mibei77.com 米贝节点分享)-1"
       - "150.95.109.109:2086"
+      - "5.178.109.174:14430"
+      - "🇺🇸 US美国(mibei77.com 米贝节点分享)-2"
+      - "138.124.70.41:14430"
+      - "47.244.120.197:23026"
       - DIRECT
 
   - name: AUTO
@@ -233,27 +244,29 @@ proxy-groups:
     lazy: false
     proxies:
       - "🇳🇿 新西兰 V2CROSS.COM"
-      - "🇳🇱 NL荷兰(mibei77.com 米贝节点分享)"
       - "🇮🇹 意大利(mibei77.com 米贝节点分享)"
-      - "🇨🇳 TW台湾(mibei77.com 米贝节点分享)"
-      - "🇳🇿 新西兰 V2CROSS.COM-1"
-      - "🇮🇹 意大利(mibei77.com 米贝节点分享)-1"
-      - "🇮🇹 意大利2|@ripaojiedian"
-      - "🇮🇹 意大利(mibei77.com 米贝节点分享)-2"
-      - "🇳🇿 新西兰 V2CROSS.COM-2"
-      - "🇳🇿 新西兰 V2CROSS.COM-3"
-      - "138.124.70.41:14430"
-      - "美国_120320176"
-      - "'🇩🇪 德国 | DEU #10'"
-      - "95.174.68.188:14430"
-      - "13.140.56.100:14430"
-      - "152.69.226.63:25555"
-      - "178.172.227.124:10443"
-      - "continent-urw-caribbean-respective.trycl"
-      - "ov-france1.09vpn.com:80"
       - "45.144.234.157:14430"
-      - "5.178.109.174:14430"
+      - "🇮🇹 意大利(mibei77.com 米贝节点分享)-1"
+      - "🇮🇹 意大利(mibei77.com 米贝节点分享)-2"
+      - "🇮🇹 意大利(mibei77.com 米贝节点分享)-3"
+      - "🇮🇹 意大利(mibei77.com 米贝节点分享)-4"
+      - "🇮🇹 意大利(mibei77.com 米贝节点分享)-5"
+      - "🇳🇿 新西兰 V2CROSS.COM-1"
+      - "🇺🇸 US美国(mibei77.com 米贝节点分享)"
+      - "🇨🇳 TW台湾(mibei77.com 米贝节点分享)"
+      - "95.174.68.188:14430"
+      - "152.69.226.63:25555"
+      - "🇩🇪 DE德国(mibei77.com 米贝节点分享)"
+      - "ov-france1.09vpn.com:80"
+      - "🇺🇸 US美国(mibei77.com 米贝节点分享)-1"
+      - "178.172.227.124:10443"
+      - "13.140.56.100:14430"
+      - "🇩🇪 DE德国(mibei77.com 米贝节点分享)-1"
       - "150.95.109.109:2086"
+      - "5.178.109.174:14430"
+      - "🇺🇸 US美国(mibei77.com 米贝节点分享)-2"
+      - "138.124.70.41:14430"
+      - "47.244.120.197:23026"
 
 rules:
   - GEOIP,CN,DIRECT
