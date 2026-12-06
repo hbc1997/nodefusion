@@ -1,5 +1,5 @@
-# nodefusion  generated 2026-12-05 20:31:22 UTC
-# alive: 27   speed-tested: 27
+# nodefusion  generated 2026-12-06 07:32:12 UTC
+# alive: 60   speed-tested: 60
 mixed-port: 7890
 allow-lan: false
 mode: rule
@@ -17,6 +17,28 @@ dns:
     - 119.29.29.29
 
 proxies:
+  - name: "141.98.41.80:443"
+    type: trojan
+    server: "141.98.41.80"
+    port: 443
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    sni: "uuu-2-8uuu.ccc3cosmo.top"
+    network: ws
+    ws-opts:
+      path: "/images"
+    skip-cert-verify: true
+    udp: true
+  - name: "141.98.41.29:443"
+    type: trojan
+    server: "141.98.41.29"
+    port: 443
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    sni: "uuu-2-8uuu.ccc3cosmo.top"
+    network: ws
+    ws-opts:
+      path: "/images"
+    skip-cert-verify: true
+    udp: true
   - name: "23.227.38.99:443"
     type: trojan
     server: "23.227.38.99"
@@ -28,44 +50,20 @@ proxies:
       path: "/images"
     skip-cert-verify: true
     udp: true
+  - name: "172.86.126.128:443"
+    type: trojan
+    server: "172.86.126.128"
+    port: 443
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    sni: "uuu-2-8uuu.ccc3cosmo.top"
+    network: ws
+    ws-opts:
+      path: "/images"
+    skip-cert-verify: true
+    udp: true
   - name: "🇳🇿 新西兰 V2CROSS.COM"
     type: ss
-    server: "202.50.253.54"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇳🇿 新西兰 V2CROSS.COM-1"
-    type: ss
-    server: "202.50.253.99"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇳🇿 新西兰 V2CROSS.COM-2"
-    type: ss
-    server: "202.50.253.72"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇨🇳 TW台湾(mibei77.com 米贝节点分享)"
-    type: ss
-    server: "202.50.253.63"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇺🇸 US美国(mibei77.com 米贝节点分享)"
-    type: ss
-    server: "202.50.253.36"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇮🇹 意大利2|@ripaojiedian"
-    type: ss
-    server: "202.50.253.18"
+    server: "202.50.253.81"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -77,39 +75,33 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇮🇹 意大利(mibei77.com 米贝节点分享)-1"
+  - name: "🇨🇳 TW台湾(mibei77.com 米贝节点分享)"
     type: ss
-    server: "202.50.253.90"
+    server: "202.50.253.63"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "台湾4|@ripaojiedian"
-    type: hysteria2
-    server: "sky1.tw.fastline0927.com"
-    port: 443
-    password: "YlijfGmWucFyK7CWFSvhzNw9"
-    sni: "sky1.tw.fastline0927.com"
-    skip-cert-verify: true
+  - name: "🇳🇿 新西兰 V2CROSS.COM-1"
+    type: ss
+    server: "202.50.253.72"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "新加坡2|@ripaojiedian"
-    type: hysteria2
-    server: "156.59.254.122"
-    port: 443
-    password: "UTMHi2CdZDhmWKEeBcdL9r3q"
-    sni: "sg.zen.fastline0927.com"
-    skip-cert-verify: true
+  - name: "🇮🇹 意大利2|@ripaojiedian"
+    type: ss
+    server: "202.50.253.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "pub.plumstatic.com:443"
-    type: vless
-    server: "pub.plumstatic.com"
-    port: 443
-    uuid: "c9c0a897-3a9a-461d-9185-50654ed88180"
-    network: ws
-    tls: true
-    servername: "pub.plumstatic.com"
-    ws-opts:
-      path: "/ws"
+  - name: "🇺🇸 US美国(mibei77.com 米贝节点分享)"
+    type: ss
+    server: "202.50.253.36"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "英国_120521013"
     type: hysteria2
@@ -117,6 +109,114 @@ proxies:
     port: 443
     password: "96c05d38-f509-4968-8970-4a11918983ec"
     sni: "se-reserv.alderfield.apruxdomain.xyz"
+    udp: true
+  - name: "107.170.49.53:443"
+    type: trojan
+    server: "107.170.49.53"
+    port: 443
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    sni: "uuu-2-8uuu.ccc3cosmo.top"
+    network: ws
+    ws-opts:
+      path: "/images"
+    skip-cert-verify: true
+    udp: true
+  - name: "sclass-c2.catcat321.com:20003"
+    type: trojan
+    server: "sclass-c2.catcat321.com"
+    port: 20003
+    password: "ca71cf46-cebd-42f1-8c1f-42f60dac6246"
+    sni: "hk.catxstar.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "45.144.234.157:14430"
+    type: vless
+    server: "45.144.234.157"
+    port: 14430
+    uuid: "59b0d30e-9b29-4fda-a35c-b2901ec32db7"
+    network: ws
+    ws-opts:
+      path: "/vless"
+    udp: true
+  - name: "141.98.41.28:443"
+    type: trojan
+    server: "141.98.41.28"
+    port: 443
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    sni: "hkk-2-8hhh.ccc3cosmo.top"
+    network: ws
+    ws-opts:
+      path: "/images"
+    skip-cert-verify: true
+    udp: true
+  - name: "45.192.200.133:443"
+    type: trojan
+    server: "45.192.200.133"
+    port: 443
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    sni: "uuu-2-8uuu.ccc3cosmo.top"
+    network: ws
+    ws-opts:
+      path: "/images"
+    skip-cert-verify: true
+    udp: true
+  - name: "131.196.254.151:443"
+    type: trojan
+    server: "131.196.254.151"
+    port: 443
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    sni: "uuu-2-8uuu.ccc3cosmo.top"
+    network: ws
+    ws-opts:
+      path: "/images"
+    skip-cert-verify: true
+    udp: true
+  - name: "178.172.227.124:10443"
+    type: vless
+    server: "178.172.227.124"
+    port: 10443
+    uuid: "1af36694-b548-4b18-89a0-bc076eab4ed7"
+    network: tcp
+    udp: true
+  - name: "🇳🇿 新西兰 V2CROSS.COM-2"
+    type: ss
+    server: "202.50.253.99"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "159.195.76.131:443"
+    type: trojan
+    server: "159.195.76.131"
+    port: 443
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    sni: "uuu-2-8uuu.ccc3cosmo.top"
+    network: ws
+    ws-opts:
+      path: "/images"
+    skip-cert-verify: true
+    udp: true
+  - name: "132.243.28.205:443"
+    type: trojan
+    server: "132.243.28.205"
+    port: 443
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    sni: "uuu-2-8uuu.ccc3cosmo.top"
+    network: ws
+    ws-opts:
+      path: "/images"
+    skip-cert-verify: true
+    udp: true
+  - name: "167.233.92.34:443"
+    type: trojan
+    server: "167.233.92.34"
+    port: 443
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    sni: "uuu-2-8uuu.ccc3cosmo.top"
+    network: ws
+    ws-opts:
+      path: "/images"
+    skip-cert-verify: true
     udp: true
   - name: "152.69.226.63:25555"
     type: vless
@@ -127,12 +227,222 @@ proxies:
     ws-opts:
       path: "/"
     udp: true
+  - name: "179.43.156.121:443"
+    type: trojan
+    server: "179.43.156.121"
+    port: 443
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    sni: "44-ml-2.ccc4vortex.top"
+    network: ws
+    ws-opts:
+      path: "/images"
+    skip-cert-verify: true
+    udp: true
+  - name: "213.239.156.175:443"
+    type: trojan
+    server: "213.239.156.175"
+    port: 443
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    sni: "44-ml-2.ccc4vortex.top"
+    network: ws
+    ws-opts:
+      path: "/images"
+    skip-cert-verify: true
+    udp: true
+  - name: "44.240.99.186:443"
+    type: trojan
+    server: "44.240.99.186"
+    port: 443
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    sni: "44-ml-2.ccc4vortex.top"
+    network: ws
+    ws-opts:
+      path: "/images"
+    skip-cert-verify: true
+    udp: true
+  - name: "64.226.100.119:443"
+    type: trojan
+    server: "64.226.100.119"
+    port: 443
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    sni: "44-ml-2.ccc4vortex.top"
+    network: ws
+    ws-opts:
+      path: "/images"
+    skip-cert-verify: true
+    udp: true
+  - name: "159.195.207.238:49313"
+    type: vless
+    server: "159.195.207.238"
+    port: 49313
+    uuid: "855c7aaa-e7d6-463e-971e-d36032744428"
+    network: tcp
+    udp: true
+  - name: "193.219.97.183:443"
+    type: trojan
+    server: "193.219.97.183"
+    port: 443
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    sni: "uuu-2-8uuu.ccc3cosmo.top"
+    network: ws
+    ws-opts:
+      path: "/images"
+    skip-cert-verify: true
+    udp: true
+  - name: "206.189.151.133:443"
+    type: trojan
+    server: "206.189.151.133"
+    port: 443
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    sni: "hkk-2-8hhh.ccc3cosmo.top"
+    network: ws
+    ws-opts:
+      path: "/images"
+    skip-cert-verify: true
+    udp: true
+  - name: "165.245.181.78:443"
+    type: trojan
+    server: "165.245.181.78"
+    port: 443
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    sni: "hkk-2-8hhh.ccc3cosmo.top"
+    network: ws
+    ws-opts:
+      path: "/images"
+    skip-cert-verify: true
+    udp: true
+  - name: "37.203.209.18:8443"
+    type: trojan
+    server: "37.203.209.18"
+    port: 8443
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    sni: "uuu-2-8uuu.ccc3cosmo.top"
+    network: ws
+    ws-opts:
+      path: "/images"
+    skip-cert-verify: true
+    udp: true
+  - name: "104.156.154.202:443"
+    type: trojan
+    server: "104.156.154.202"
+    port: 443
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    sni: "44-ml-2.ccc4vortex.top"
+    network: ws
+    ws-opts:
+      path: "/images"
+    skip-cert-verify: true
+    udp: true
   - name: "150.95.109.109:2086"
     type: vless
     server: "150.95.109.109"
     port: 2086
     uuid: "b83faafc-cbb7-4655-99d4-2c4c39a49d1b"
     network: tcp
+    udp: true
+  - name: "91.99.169.165:8443"
+    type: trojan
+    server: "91.99.169.165"
+    port: 8443
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    sni: "hkk-2-8hhh.ccc3cosmo.top"
+    network: ws
+    ws-opts:
+      path: "/images"
+    skip-cert-verify: true
+    udp: true
+  - name: "46.250.244.12:443"
+    type: trojan
+    server: "46.250.244.12"
+    port: 443
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    sni: "44-ml-2.ccc4vortex.top"
+    network: ws
+    ws-opts:
+      path: "/images"
+    skip-cert-verify: true
+    udp: true
+  - name: "🇸🇬[www.v2nodes.com] vless-SG-1..."
+    type: vless
+    server: "cdn.plumstatic.com"
+    port: 443
+    uuid: "c9c0a897-3a9a-461d-9185-50654ed88180"
+    network: ws
+    tls: true
+    servername: "cdn.plumstatic.com"
+    ws-opts:
+      path: "/ws"
+    udp: true
+  - name: "🇮🇹 意大利(mibei77.com 米贝节点分享)-1"
+    type: ss
+    server: "202.50.253.45"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇩🇪DE_3|2.8MB/s"
+    type: vless
+    server: "63.189.233.45"
+    port: 39011
+    uuid: "eb4732c1-b7c4-4dae-8d6d-ca0237fcc831"
+    network: http
+    tls: true
+    servername: "63.189.233.45"
+    udp: true
+  - name: "62.171.141.237:2053"
+    type: trojan
+    server: "62.171.141.237"
+    port: 2053
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    sni: "44-ml-2.ccc4vortex.top"
+    network: ws
+    ws-opts:
+      path: "/images"
+    skip-cert-verify: true
+    udp: true
+  - name: "216.238.79.83:8443"
+    type: trojan
+    server: "216.238.79.83"
+    port: 8443
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    sni: "uuu-2-8uuu.ccc3cosmo.top"
+    network: ws
+    ws-opts:
+      path: "/images"
+    skip-cert-verify: true
+    udp: true
+  - name: "89.22.233.52:443"
+    type: trojan
+    server: "89.22.233.52"
+    port: 443
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    sni: "uuu-2-8uuu.ccc3cosmo.top"
+    network: ws
+    ws-opts:
+      path: "/images"
+    skip-cert-verify: true
+    udp: true
+  - name: "35.78.169.69:443"
+    type: trojan
+    server: "35.78.169.69"
+    port: 443
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    sni: "uuu-2-8uuu.ccc3cosmo.top"
+    network: ws
+    ws-opts:
+      path: "/images"
+    skip-cert-verify: true
+    udp: true
+  - name: "104.248.153.206:443"
+    type: trojan
+    server: "104.248.153.206"
+    port: 443
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    sni: "uuu-2-8uuu.ccc3cosmo.top"
+    network: ws
+    ws-opts:
+      path: "/images"
+    skip-cert-verify: true
     udp: true
   - name: "3456f1.cloudflare.182682.xyz:443"
     type: trojan
@@ -145,64 +455,6 @@ proxies:
       path: "/images"
     skip-cert-verify: true
     udp: true
-  - name: "🇮🇹 意大利(mibei77.com 米贝节点分享)-2"
-    type: ss
-    server: "202.50.253.45"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "'🇸🇬 新加坡 | SGP #1'"
-    type: vless
-    server: "cdn.plumstatic.com"
-    port: 443
-    uuid: "c9c0a897-3a9a-461d-9185-50654ed88180"
-    network: ws
-    tls: true
-    servername: "cdn.plumstatic.com"
-    ws-opts:
-      path: "/ws"
-    udp: true
-  - name: "韩国_120521008"
-    type: hysteria2
-    server: "kd1.kr.fastline0927.com"
-    port: 443
-    password: "LYJ3SvPxkqdHy1HvgeJcPfFU"
-    sni: "kd1.kr.fastline0927.com"
-    skip-cert-verify: true
-    udp: true
-  - name: "45.144.234.157:14430"
-    type: vless
-    server: "45.144.234.157"
-    port: 14430
-    uuid: "59b0d30e-9b29-4fda-a35c-b2901ec32db7"
-    network: ws
-    ws-opts:
-      path: "/vless"
-    udp: true
-  - name: "159.195.207.238:49313"
-    type: vless
-    server: "159.195.207.238"
-    port: 49313
-    uuid: "855c7aaa-e7d6-463e-971e-d36032744428"
-    network: tcp
-    udp: true
-  - name: "178.172.227.124:10443"
-    type: vless
-    server: "178.172.227.124"
-    port: 10443
-    uuid: "1af36694-b548-4b18-89a0-bc076eab4ed7"
-    network: tcp
-    udp: true
-  - name: "5.178.109.174:14430"
-    type: vless
-    server: "5.178.109.174"
-    port: 14430
-    uuid: "80de563a-cac8-40ea-8cb0-4cb082dd92f9"
-    network: ws
-    ws-opts:
-      path: "/vless"
-    udp: true
   - name: "138.124.70.41:14430"
     type: vless
     server: "138.124.70.41"
@@ -212,14 +464,69 @@ proxies:
     ws-opts:
       path: "/vless"
     udp: true
-  - name: "13.140.56.100:14430"
-    type: vless
-    server: "13.140.56.100"
-    port: 14430
-    uuid: "68512eac-cd53-4de3-8d1e-08f6e04af1a9"
+  - name: "47.250.81.46:2087"
+    type: trojan
+    server: "47.250.81.46"
+    port: 2087
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    sni: "uuu-2-8uuu.ccc3cosmo.top"
     network: ws
     ws-opts:
-      path: "/vless"
+      path: "/images"
+    skip-cert-verify: true
+    udp: true
+  - name: "43.174.195.1:443"
+    type: trojan
+    server: "43.174.195.1"
+    port: 443
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    sni: "44-ml-2.ccc4vortex.top"
+    network: ws
+    ws-opts:
+      path: "/images"
+    skip-cert-verify: true
+    udp: true
+  - name: "ov-france1.09vpn.com:80"
+    type: vless
+    server: "ov-france1.09vpn.com"
+    port: 80
+    uuid: "25f86cb1-2140-4085-abcb-c3a0ea7a4be0"
+    network: ws
+    ws-opts:
+      path: "/vless/"
+    udp: true
+  - name: "206.189.146.48:443"
+    type: trojan
+    server: "206.189.146.48"
+    port: 443
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    sni: "uuu-2-8uuu.ccc3cosmo.top"
+    network: ws
+    ws-opts:
+      path: "/images"
+    skip-cert-verify: true
+    udp: true
+  - name: "5.223.51.84:443"
+    type: trojan
+    server: "5.223.51.84"
+    port: 443
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    sni: "uuu-2-8uuu.ccc3cosmo.top"
+    network: ws
+    ws-opts:
+      path: "/images"
+    skip-cert-verify: true
+    udp: true
+  - name: "85.237.207.141:443"
+    type: trojan
+    server: "85.237.207.141"
+    port: 443
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    sni: "44-ml-2.ccc4vortex.top"
+    network: ws
+    ws-opts:
+      path: "/images"
+    skip-cert-verify: true
     udp: true
   - name: "95.174.68.188:14430"
     type: vless
@@ -230,9 +537,53 @@ proxies:
     ws-opts:
       path: "/vless"
     udp: true
+  - name: "🇬🇧GB_2|1.8MB/s"
+    type: trojan
+    server: "159.194.246.98"
+    port: 2095
+    password: "5GLNLmNZFM"
+    sni: "159.194.246.98"
+    udp: true
+  - name: "🇳🇱NL_8|2.8MB/s"
+    type: trojan
+    server: "159.194.246.98"
+    port: 2053
+    password: "5GLNLmNZFM"
+    sni: "159.194.246.98"
+    udp: true
+  - name: "🇳🇿 新西兰 V2CROSS.COM-3"
+    type: ss
+    server: "202.50.253.54"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇮🇹 意大利(mibei77.com 米贝节点分享)-2"
+    type: ss
+    server: "202.50.253.90"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
   - name: "🇺🇸 US美国(mibei77.com 米贝节点分享)-1"
     type: ss
-    server: "47.254.171.1"
+    server: "47.254.143.169"
+    port: 443
+    cipher: "2022-blake3-chacha20-poly1305"
+    password: "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+    udp: true
+  - name: "'🇳🇱 荷兰 | NLD #4'"
+    type: vless
+    server: "196.240.5.22"
+    port: 443
+    uuid: "7d01ce6f-a998-4f16-b76f-ca42461d44f3"
+    network: xhttp
+    tls: true
+    servername: "7d01ce6f.ferrin.uk"
+    udp: true
+  - name: "🇩🇪 DE德国(mibei77.com 米贝节点分享)"
+    type: ss
+    server: "47.254.149.88"
     port: 443
     cipher: "2022-blake3-chacha20-poly1305"
     password: "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
@@ -243,33 +594,66 @@ proxy-groups:
     type: select
     proxies:
       - AUTO
+      - "141.98.41.80:443"
+      - "141.98.41.29:443"
       - "23.227.38.99:443"
+      - "172.86.126.128:443"
       - "🇳🇿 新西兰 V2CROSS.COM"
-      - "🇳🇿 新西兰 V2CROSS.COM-1"
-      - "🇳🇿 新西兰 V2CROSS.COM-2"
-      - "🇨🇳 TW台湾(mibei77.com 米贝节点分享)"
-      - "🇺🇸 US美国(mibei77.com 米贝节点分享)"
-      - "🇮🇹 意大利2|@ripaojiedian"
       - "🇮🇹 意大利(mibei77.com 米贝节点分享)"
-      - "🇮🇹 意大利(mibei77.com 米贝节点分享)-1"
-      - "台湾4|@ripaojiedian"
-      - "新加坡2|@ripaojiedian"
-      - "pub.plumstatic.com:443"
+      - "🇨🇳 TW台湾(mibei77.com 米贝节点分享)"
+      - "🇳🇿 新西兰 V2CROSS.COM-1"
+      - "🇮🇹 意大利2|@ripaojiedian"
+      - "🇺🇸 US美国(mibei77.com 米贝节点分享)"
       - "英国_120521013"
-      - "152.69.226.63:25555"
-      - "150.95.109.109:2086"
-      - "3456f1.cloudflare.182682.xyz:443"
-      - "🇮🇹 意大利(mibei77.com 米贝节点分享)-2"
-      - "'🇸🇬 新加坡 | SGP #1'"
-      - "韩国_120521008"
+      - "107.170.49.53:443"
+      - "sclass-c2.catcat321.com:20003"
       - "45.144.234.157:14430"
-      - "159.195.207.238:49313"
+      - "141.98.41.28:443"
+      - "45.192.200.133:443"
+      - "131.196.254.151:443"
       - "178.172.227.124:10443"
-      - "5.178.109.174:14430"
+      - "🇳🇿 新西兰 V2CROSS.COM-2"
+      - "159.195.76.131:443"
+      - "132.243.28.205:443"
+      - "167.233.92.34:443"
+      - "152.69.226.63:25555"
+      - "179.43.156.121:443"
+      - "213.239.156.175:443"
+      - "44.240.99.186:443"
+      - "64.226.100.119:443"
+      - "159.195.207.238:49313"
+      - "193.219.97.183:443"
+      - "206.189.151.133:443"
+      - "165.245.181.78:443"
+      - "37.203.209.18:8443"
+      - "104.156.154.202:443"
+      - "150.95.109.109:2086"
+      - "91.99.169.165:8443"
+      - "46.250.244.12:443"
+      - "🇸🇬[www.v2nodes.com] vless-SG-1..."
+      - "🇮🇹 意大利(mibei77.com 米贝节点分享)-1"
+      - "🇩🇪DE_3|2.8MB/s"
+      - "62.171.141.237:2053"
+      - "216.238.79.83:8443"
+      - "89.22.233.52:443"
+      - "35.78.169.69:443"
+      - "104.248.153.206:443"
+      - "3456f1.cloudflare.182682.xyz:443"
       - "138.124.70.41:14430"
-      - "13.140.56.100:14430"
+      - "47.250.81.46:2087"
+      - "43.174.195.1:443"
+      - "ov-france1.09vpn.com:80"
+      - "206.189.146.48:443"
+      - "5.223.51.84:443"
+      - "85.237.207.141:443"
       - "95.174.68.188:14430"
+      - "🇬🇧GB_2|1.8MB/s"
+      - "🇳🇱NL_8|2.8MB/s"
+      - "🇳🇿 新西兰 V2CROSS.COM-3"
+      - "🇮🇹 意大利(mibei77.com 米贝节点分享)-2"
       - "🇺🇸 US美国(mibei77.com 米贝节点分享)-1"
+      - "'🇳🇱 荷兰 | NLD #4'"
+      - "🇩🇪 DE德国(mibei77.com 米贝节点分享)"
       - DIRECT
 
   - name: AUTO
@@ -279,33 +663,66 @@ proxy-groups:
     tolerance: 50
     lazy: false
     proxies:
+      - "141.98.41.80:443"
+      - "141.98.41.29:443"
       - "23.227.38.99:443"
+      - "172.86.126.128:443"
       - "🇳🇿 新西兰 V2CROSS.COM"
-      - "🇳🇿 新西兰 V2CROSS.COM-1"
-      - "🇳🇿 新西兰 V2CROSS.COM-2"
-      - "🇨🇳 TW台湾(mibei77.com 米贝节点分享)"
-      - "🇺🇸 US美国(mibei77.com 米贝节点分享)"
-      - "🇮🇹 意大利2|@ripaojiedian"
       - "🇮🇹 意大利(mibei77.com 米贝节点分享)"
-      - "🇮🇹 意大利(mibei77.com 米贝节点分享)-1"
-      - "台湾4|@ripaojiedian"
-      - "新加坡2|@ripaojiedian"
-      - "pub.plumstatic.com:443"
+      - "🇨🇳 TW台湾(mibei77.com 米贝节点分享)"
+      - "🇳🇿 新西兰 V2CROSS.COM-1"
+      - "🇮🇹 意大利2|@ripaojiedian"
+      - "🇺🇸 US美国(mibei77.com 米贝节点分享)"
       - "英国_120521013"
-      - "152.69.226.63:25555"
-      - "150.95.109.109:2086"
-      - "3456f1.cloudflare.182682.xyz:443"
-      - "🇮🇹 意大利(mibei77.com 米贝节点分享)-2"
-      - "'🇸🇬 新加坡 | SGP #1'"
-      - "韩国_120521008"
+      - "107.170.49.53:443"
+      - "sclass-c2.catcat321.com:20003"
       - "45.144.234.157:14430"
-      - "159.195.207.238:49313"
+      - "141.98.41.28:443"
+      - "45.192.200.133:443"
+      - "131.196.254.151:443"
       - "178.172.227.124:10443"
-      - "5.178.109.174:14430"
+      - "🇳🇿 新西兰 V2CROSS.COM-2"
+      - "159.195.76.131:443"
+      - "132.243.28.205:443"
+      - "167.233.92.34:443"
+      - "152.69.226.63:25555"
+      - "179.43.156.121:443"
+      - "213.239.156.175:443"
+      - "44.240.99.186:443"
+      - "64.226.100.119:443"
+      - "159.195.207.238:49313"
+      - "193.219.97.183:443"
+      - "206.189.151.133:443"
+      - "165.245.181.78:443"
+      - "37.203.209.18:8443"
+      - "104.156.154.202:443"
+      - "150.95.109.109:2086"
+      - "91.99.169.165:8443"
+      - "46.250.244.12:443"
+      - "🇸🇬[www.v2nodes.com] vless-SG-1..."
+      - "🇮🇹 意大利(mibei77.com 米贝节点分享)-1"
+      - "🇩🇪DE_3|2.8MB/s"
+      - "62.171.141.237:2053"
+      - "216.238.79.83:8443"
+      - "89.22.233.52:443"
+      - "35.78.169.69:443"
+      - "104.248.153.206:443"
+      - "3456f1.cloudflare.182682.xyz:443"
       - "138.124.70.41:14430"
-      - "13.140.56.100:14430"
+      - "47.250.81.46:2087"
+      - "43.174.195.1:443"
+      - "ov-france1.09vpn.com:80"
+      - "206.189.146.48:443"
+      - "5.223.51.84:443"
+      - "85.237.207.141:443"
       - "95.174.68.188:14430"
+      - "🇬🇧GB_2|1.8MB/s"
+      - "🇳🇱NL_8|2.8MB/s"
+      - "🇳🇿 新西兰 V2CROSS.COM-3"
+      - "🇮🇹 意大利(mibei77.com 米贝节点分享)-2"
       - "🇺🇸 US美国(mibei77.com 米贝节点分享)-1"
+      - "'🇳🇱 荷兰 | NLD #4'"
+      - "🇩🇪 DE德国(mibei77.com 米贝节点分享)"
 
 rules:
   - GEOIP,CN,DIRECT
