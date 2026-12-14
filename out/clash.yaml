@@ -1,5 +1,5 @@
-# nodefusion  generated 2026-12-13 21:33:32 UTC
-# alive: 29   speed-tested: 29
+# nodefusion  generated 2026-12-14 14:03:13 UTC
+# alive: 26   speed-tested: 26
 mixed-port: 7890
 allow-lan: false
 mode: rule
@@ -17,6 +17,14 @@ dns:
     - 119.29.29.29
 
 proxies:
+  - name: "日本_121416006"
+    type: hysteria2
+    server: "38.207.136.9"
+    port: 443
+    password: "FuxeHy2_2026Pass"
+    sni: "jp.fuxe-source.top"
+    skip-cert-verify: true
+    udp: true
   - name: "57.129.131.200:4443"
     type: vless
     server: "57.129.131.200"
@@ -24,23 +32,37 @@ proxies:
     uuid: "d300b913-0df9-47f9-a3eb-fec6bb879872"
     network: tcp
     udp: true
-  - name: "🇮🇹 意大利(mibei77.com 米贝节点分享)"
-    type: ss
-    server: "202.50.253.90"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇮🇹 意大利(mibei77.com 米贝节点分享)-1"
-    type: ss
-    server: "202.50.253.54"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "159.195.207.238:49313"
+    type: vless
+    server: "159.195.207.238"
+    port: 49313
+    uuid: "855c7aaa-e7d6-463e-971e-d36032744428"
+    network: tcp
     udp: true
   - name: "🇳🇿 新西兰 V2CROSS.COM"
     type: ss
     server: "202.50.253.45"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇳🇿 新西兰 V2CROSS.COM-1"
+    type: ss
+    server: "202.50.253.36"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇳🇿 新西兰 V2CROSS.COM-2"
+    type: ss
+    server: "202.50.253.63"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇮🇹 意大利(mibei77.com 米贝节点分享)"
+    type: ss
+    server: "202.50.253.18"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -52,31 +74,23 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "159.195.207.238:49313"
-    type: vless
-    server: "159.195.207.238"
-    port: 49313
-    uuid: "855c7aaa-e7d6-463e-971e-d36032744428"
-    network: tcp
+  - name: "🇳🇿 新西兰 V2CROSS.COM-3"
+    type: ss
+    server: "202.50.253.99"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "西班牙_121403001"
-    type: hysteria2
-    server: "31.58.118.183"
-    port: 443
-    password: "cf4bb54a-7b88-4edf-962b-8068c7ecfffa"
-    sni: "dc1.evilnet.lat"
-    skip-cert-verify: true
+  - name: "🇮🇹 意大利(mibei77.com 米贝节点分享)-1"
+    type: ss
+    server: "202.50.253.81"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "阿联酋_121403004"
+  - name: "阿联酋_121416004"
     type: hysteria2
     server: "dc1.evilnet.lat"
-    port: 443
-    password: "cf4bb54a-7b88-4edf-962b-8068c7ecfffa"
-    sni: "dc1.evilnet.lat"
-    udp: true
-  - name: "阿联酋_121403003"
-    type: hysteria2
-    server: "217.60.94.247"
     port: 443
     password: "cf4bb54a-7b88-4edf-962b-8068c7ecfffa"
     sni: "dc1.evilnet.lat"
@@ -88,52 +102,12 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇮🇹 意大利(mibei77.com 米贝节点分享)-3"
-    type: ss
-    server: "202.50.253.18"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "57.129.41.216:80"
-    type: vless
-    server: "57.129.41.216"
-    port: 80
-    uuid: "7d90f043-ed7f-40c9-ac2f-352987904958"
-    network: ws
-    ws-opts:
-      path: "/vless/"
-    udp: true
-  - name: "日本_121403007"
+  - name: "新加坡_121416007"
     type: hysteria2
-    server: "38.207.136.9"
+    server: "66.90.116.144"
     port: 443
-    password: "FuxeHy2_2026Pass"
-    sni: "jp.fuxe-source.top"
-    skip-cert-verify: true
-    udp: true
-  - name: "🇳🇿 新西兰 V2CROSS.COM-1"
-    type: ss
-    server: "202.50.253.36"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇯🇵 日本 东京都亚马逊(Amazon)公司数据中心"
-    type: trojan
-    server: "sclass-c2.catcat321.com"
-    port: 20003
-    password: "ca71cf46-cebd-42f1-8c1f-42f60dac6246"
-    sni: "hk.catxstar.com"
-    udp: true
-  - name: "13.140.56.100:14430"
-    type: vless
-    server: "13.140.56.100"
-    port: 14430
-    uuid: "68512eac-cd53-4de3-8d1e-08f6e04af1a9"
-    network: ws
-    ws-opts:
-      path: "/vless"
+    password: "ff7af332-575f-4078-b4cc-0c6945a90fa6"
+    sni: "app.streamru30.net"
     udp: true
   - name: "152.69.226.63:25555"
     type: vless
@@ -144,34 +118,34 @@ proxies:
     ws-opts:
       path: "/"
     udp: true
-  - name: "新加坡_121403008"
+  - name: "阿联酋_121416003"
     type: hysteria2
-    server: "66.90.116.144"
+    server: "217.60.94.247"
     port: 443
-    password: "ff7af332-575f-4078-b4cc-0c6945a90fa6"
-    sni: "app.streamru30.net"
+    password: "cf4bb54a-7b88-4edf-962b-8068c7ecfffa"
+    sni: "dc1.evilnet.lat"
     udp: true
-  - name: "150.95.109.109:2086"
+  - name: "13.140.56.100:14430"
     type: vless
-    server: "150.95.109.109"
-    port: 2086
-    uuid: "b83faafc-cbb7-4655-99d4-2c4c39a49d1b"
-    network: tcp
+    server: "13.140.56.100"
+    port: 14430
+    uuid: "68512eac-cd53-4de3-8d1e-08f6e04af1a9"
+    network: ws
+    ws-opts:
+      path: "/vless"
+    udp: true
+  - name: "🇯🇵 日本 东京都亚马逊(Amazon)公司数据中心"
+    type: trojan
+    server: "sclass-c2.catcat321.com"
+    port: 20003
+    password: "ca71cf46-cebd-42f1-8c1f-42f60dac6246"
+    sni: "hk.catxstar.com"
     udp: true
   - name: "ov-france1.09vpn.com:80"
     type: vless
     server: "ov-france1.09vpn.com"
     port: 80
     uuid: "25f86cb1-2140-4085-abcb-c3a0ea7a4be0"
-    network: ws
-    ws-opts:
-      path: "/vless/"
-    udp: true
-  - name: "163.172.213.174:80"
-    type: vless
-    server: "163.172.213.174"
-    port: 80
-    uuid: "e73df646-1f62-41bf-8c50-653497d603d0"
     network: ws
     ws-opts:
       path: "/vless/"
@@ -183,28 +157,29 @@ proxies:
     uuid: "6f68a935-9741-4c8a-a776-7552b5c44382"
     network: tcp
     udp: true
+  - name: "ddrr2.tube-cat.com:25476"
+    type: trojan
+    server: "ddrr2.tube-cat.com"
+    port: 25476
+    password: "ca71cf46-cebd-42f1-8c1f-42f60dac6246"
+    sni: "r.KR3.cat.bilibili.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "🇮🇹 意大利(mibei77.com 米贝节点分享)-3"
+    type: ss
+    server: "202.50.253.54"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
   - name: "🇮🇹 意大利(mibei77.com 米贝节点分享)-4"
     type: ss
-    server: "202.50.253.81"
+    server: "202.50.253.90"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇳🇿 新西兰 V2CROSS.COM-2"
-    type: ss
-    server: "202.50.253.99"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇳🇿 新西兰 V2CROSS.COM-3"
-    type: ss
-    server: "202.50.253.63"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "防失效github+SubCrawler俄罗斯联邦_121403001"
+  - name: "防失效github+SubCrawler俄罗斯联邦_121416001"
     type: hysteria2
     server: "188.225.38.181"
     port: 443
@@ -212,14 +187,23 @@ proxies:
     sni: "www.godotengine.org"
     skip-cert-verify: true
     udp: true
-  - name: "'🇳🇱 荷兰 | NLD #3'"
+  - name: "150.95.109.109:2086"
     type: vless
-    server: "196.240.5.28"
-    port: 443
-    uuid: "e9756df6-c789-416d-b264-6d94035b9e17"
-    network: xhttp
+    server: "150.95.109.109"
+    port: 2086
+    uuid: "b83faafc-cbb7-4655-99d4-2c4c39a49d1b"
+    network: tcp
+    udp: true
+  - name: "'🏳[www.v2nodes.com] vless- #5'"
+    type: vless
+    server: "3h-kazakhstan1.09vpn.com"
+    port: 8443
+    uuid: "2424febb-43cb-488d-bdd1-401e923c8e48"
+    network: ws
     tls: true
-    servername: "e9756df6.ferrin.uk"
+    servername: "3h-kazakhstan1.09vpn.com"
+    ws-opts:
+      path: "/vless/"
     udp: true
   - name: "95.174.68.188:14430"
     type: vless
@@ -230,50 +214,38 @@ proxies:
     ws-opts:
       path: "/vless"
     udp: true
-  - name: "'🇱🇻 拉脱维亚 | LVA #2'"
-    type: vless
-    server: "196.240.6.122"
-    port: 443
-    uuid: "96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50"
-    network: xhttp
-    tls: true
-    servername: "96c7d0b7.ferrin.uk"
-    udp: true
 
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
       - AUTO
+      - "日本_121416006"
       - "57.129.131.200:4443"
-      - "🇮🇹 意大利(mibei77.com 米贝节点分享)"
-      - "🇮🇹 意大利(mibei77.com 米贝节点分享)-1"
-      - "🇳🇿 新西兰 V2CROSS.COM"
-      - "🇳🇱 NL荷兰(mibei77.com 米贝节点分享)"
       - "159.195.207.238:49313"
-      - "西班牙_121403001"
-      - "阿联酋_121403004"
-      - "阿联酋_121403003"
-      - "🇮🇹 意大利(mibei77.com 米贝节点分享)-2"
-      - "🇮🇹 意大利(mibei77.com 米贝节点分享)-3"
-      - "57.129.41.216:80"
-      - "日本_121403007"
+      - "🇳🇿 新西兰 V2CROSS.COM"
       - "🇳🇿 新西兰 V2CROSS.COM-1"
-      - "🇯🇵 日本 东京都亚马逊(Amazon)公司数据中心"
-      - "13.140.56.100:14430"
-      - "152.69.226.63:25555"
-      - "新加坡_121403008"
-      - "150.95.109.109:2086"
-      - "ov-france1.09vpn.com:80"
-      - "163.172.213.174:80"
-      - "154.36.144.92:29935"
-      - "🇮🇹 意大利(mibei77.com 米贝节点分享)-4"
       - "🇳🇿 新西兰 V2CROSS.COM-2"
+      - "🇮🇹 意大利(mibei77.com 米贝节点分享)"
+      - "🇳🇱 NL荷兰(mibei77.com 米贝节点分享)"
       - "🇳🇿 新西兰 V2CROSS.COM-3"
-      - "防失效github+SubCrawler俄罗斯联邦_121403001"
-      - "'🇳🇱 荷兰 | NLD #3'"
+      - "🇮🇹 意大利(mibei77.com 米贝节点分享)-1"
+      - "阿联酋_121416004"
+      - "🇮🇹 意大利(mibei77.com 米贝节点分享)-2"
+      - "新加坡_121416007"
+      - "152.69.226.63:25555"
+      - "阿联酋_121416003"
+      - "13.140.56.100:14430"
+      - "🇯🇵 日本 东京都亚马逊(Amazon)公司数据中心"
+      - "ov-france1.09vpn.com:80"
+      - "154.36.144.92:29935"
+      - "ddrr2.tube-cat.com:25476"
+      - "🇮🇹 意大利(mibei77.com 米贝节点分享)-3"
+      - "🇮🇹 意大利(mibei77.com 米贝节点分享)-4"
+      - "防失效github+SubCrawler俄罗斯联邦_121416001"
+      - "150.95.109.109:2086"
+      - "'🏳[www.v2nodes.com] vless- #5'"
       - "95.174.68.188:14430"
-      - "'🇱🇻 拉脱维亚 | LVA #2'"
       - DIRECT
 
   - name: AUTO
@@ -283,35 +255,32 @@ proxy-groups:
     tolerance: 50
     lazy: false
     proxies:
+      - "日本_121416006"
       - "57.129.131.200:4443"
-      - "🇮🇹 意大利(mibei77.com 米贝节点分享)"
-      - "🇮🇹 意大利(mibei77.com 米贝节点分享)-1"
-      - "🇳🇿 新西兰 V2CROSS.COM"
-      - "🇳🇱 NL荷兰(mibei77.com 米贝节点分享)"
       - "159.195.207.238:49313"
-      - "西班牙_121403001"
-      - "阿联酋_121403004"
-      - "阿联酋_121403003"
-      - "🇮🇹 意大利(mibei77.com 米贝节点分享)-2"
-      - "🇮🇹 意大利(mibei77.com 米贝节点分享)-3"
-      - "57.129.41.216:80"
-      - "日本_121403007"
+      - "🇳🇿 新西兰 V2CROSS.COM"
       - "🇳🇿 新西兰 V2CROSS.COM-1"
-      - "🇯🇵 日本 东京都亚马逊(Amazon)公司数据中心"
-      - "13.140.56.100:14430"
-      - "152.69.226.63:25555"
-      - "新加坡_121403008"
-      - "150.95.109.109:2086"
-      - "ov-france1.09vpn.com:80"
-      - "163.172.213.174:80"
-      - "154.36.144.92:29935"
-      - "🇮🇹 意大利(mibei77.com 米贝节点分享)-4"
       - "🇳🇿 新西兰 V2CROSS.COM-2"
+      - "🇮🇹 意大利(mibei77.com 米贝节点分享)"
+      - "🇳🇱 NL荷兰(mibei77.com 米贝节点分享)"
       - "🇳🇿 新西兰 V2CROSS.COM-3"
-      - "防失效github+SubCrawler俄罗斯联邦_121403001"
-      - "'🇳🇱 荷兰 | NLD #3'"
+      - "🇮🇹 意大利(mibei77.com 米贝节点分享)-1"
+      - "阿联酋_121416004"
+      - "🇮🇹 意大利(mibei77.com 米贝节点分享)-2"
+      - "新加坡_121416007"
+      - "152.69.226.63:25555"
+      - "阿联酋_121416003"
+      - "13.140.56.100:14430"
+      - "🇯🇵 日本 东京都亚马逊(Amazon)公司数据中心"
+      - "ov-france1.09vpn.com:80"
+      - "154.36.144.92:29935"
+      - "ddrr2.tube-cat.com:25476"
+      - "🇮🇹 意大利(mibei77.com 米贝节点分享)-3"
+      - "🇮🇹 意大利(mibei77.com 米贝节点分享)-4"
+      - "防失效github+SubCrawler俄罗斯联邦_121416001"
+      - "150.95.109.109:2086"
+      - "'🏳[www.v2nodes.com] vless- #5'"
       - "95.174.68.188:14430"
-      - "'🇱🇻 拉脱维亚 | LVA #2'"
 
 rules:
   - GEOIP,CN,DIRECT
