@@ -1,216 +1,216 @@
 {
- "generated_at": "2026-12-14T14:03:13Z",
+ "generated_at": "2026-12-15T13:56:01Z",
  "meta": {
-  "total_parsed": 188,
-  "alive": 26,
-  "alive_rate": 13.8,
-  "probe_ms": 2511,
+  "total_parsed": 207,
+  "alive": 28,
+  "alive_rate": 13.5,
+  "probe_ms": 2520,
   "min_speed_mbps": 0.1,
-  "speed_tested": 26,
-  "elapsed_ms": 183371,
+  "speed_tested": 28,
+  "elapsed_ms": 61526,
   "tls": {}
  },
- "count": 26,
+ "count": 28,
  "nodes": [
   {
    "scheme": "hysteria2",
    "host": "38.207.136.9",
    "port": 443,
-   "name": "日本_121416006",
-   "latency_ms": 98.3,
-   "speed_mbps": 4.635
+   "name": "日本_121515006",
+   "latency_ms": 105.6,
+   "speed_mbps": 4.278
   },
   {
    "scheme": "vless",
    "host": "57.129.131.200",
    "port": 4443,
    "name": "",
-   "latency_ms": 139.3,
-   "speed_mbps": 3.823
+   "latency_ms": 138.6,
+   "speed_mbps": 3.97
   },
   {
    "scheme": "vless",
    "host": "159.195.207.238",
    "port": 49313,
    "name": "",
-   "latency_ms": 148.9,
-   "speed_mbps": 3.661
+   "latency_ms": 148.8,
+   "speed_mbps": 3.671
   },
   {
    "scheme": "ss",
-   "host": "202.50.253.45",
+   "host": "202.50.253.90",
    "port": 19999,
    "name": "🇳🇿 新西兰 V2CROSS.COM",
-   "latency_ms": 164.0,
-   "speed_mbps": 3.392
-  },
-  {
-   "scheme": "ss",
-   "host": "202.50.253.36",
-   "port": 19999,
-   "name": "🇳🇿 新西兰 V2CROSS.COM",
-   "latency_ms": 163.2,
-   "speed_mbps": 3.373
-  },
-  {
-   "scheme": "ss",
-   "host": "202.50.253.63",
-   "port": 19999,
-   "name": "🇳🇿 新西兰 V2CROSS.COM",
-   "latency_ms": 166.3,
-   "speed_mbps": 3.369
-  },
-  {
-   "scheme": "ss",
-   "host": "202.50.253.18",
-   "port": 19999,
-   "name": "🇮🇹 意大利(mibei77.com 米贝节点分享)",
-   "latency_ms": 166.6,
-   "speed_mbps": 3.352
-  },
-  {
-   "scheme": "ss",
-   "host": "202.50.253.72",
-   "port": 19999,
-   "name": "🇳🇱 NL荷兰(mibei77.com 米贝节点分享)",
-   "latency_ms": 164.2,
-   "speed_mbps": 3.346
+   "latency_ms": 155.8,
+   "speed_mbps": 3.489
   },
   {
    "scheme": "ss",
    "host": "202.50.253.99",
    "port": 19999,
-   "name": "🇳🇿 新西兰 V2CROSS.COM",
-   "latency_ms": 164.1,
-   "speed_mbps": 3.319
+   "name": "🇮🇹 意大利(mibei77.com 米贝节点分享)",
+   "latency_ms": 156.3,
+   "speed_mbps": 3.469
   },
   {
    "scheme": "ss",
    "host": "202.50.253.81",
    "port": 19999,
    "name": "🇮🇹 意大利(mibei77.com 米贝节点分享)",
-   "latency_ms": 164.1,
-   "speed_mbps": 3.169
-  },
-  {
-   "scheme": "hysteria2",
-   "host": "dc1.evilnet.lat",
-   "port": 443,
-   "name": "阿联酋_121416004",
-   "latency_ms": 1421.8,
-   "speed_mbps": 3.096
+   "latency_ms": 155.5,
+   "speed_mbps": 3.438
   },
   {
    "scheme": "ss",
-   "host": "202.50.253.27",
+   "host": "202.50.253.63",
    "port": 19999,
-   "name": "🇮🇹 意大利(mibei77.com 米贝节点分享)",
-   "latency_ms": 164.0,
-   "speed_mbps": 3.064
+   "name": "🇨🇳 TW台湾(mibei77.com 米贝节点分享)",
+   "latency_ms": 161.8,
+   "speed_mbps": 3.422
   },
   {
-   "scheme": "hysteria2",
-   "host": "66.90.116.144",
-   "port": 443,
-   "name": "新加坡_121416007",
-   "latency_ms": 175.1,
-   "speed_mbps": 2.707
-  },
-  {
-   "scheme": "vless",
-   "host": "152.69.226.63",
-   "port": 25555,
-   "name": "",
-   "latency_ms": 155.4,
-   "speed_mbps": 2.189
-  },
-  {
-   "scheme": "hysteria2",
-   "host": "217.60.94.247",
-   "port": 443,
-   "name": "阿联酋_121416003",
-   "latency_ms": 147.3,
-   "speed_mbps": 2.096
-  },
-  {
-   "scheme": "vless",
-   "host": "13.140.56.100",
-   "port": 14430,
-   "name": "",
-   "latency_ms": 1458.5,
-   "speed_mbps": 2.012
-  },
-  {
-   "scheme": "trojan",
-   "host": "sclass-c2.catcat321.com",
-   "port": 20003,
-   "name": "🇯🇵 日本 东京都亚马逊(Amazon)公司数据中心",
-   "latency_ms": 218.5,
-   "speed_mbps": 1.49
-  },
-  {
-   "scheme": "vless",
-   "host": "ov-france1.09vpn.com",
-   "port": 80,
-   "name": "",
-   "latency_ms": 379.7,
-   "speed_mbps": 1.379
-  },
-  {
-   "scheme": "vless",
-   "host": "154.36.144.92",
-   "port": 29935,
-   "name": "",
-   "latency_ms": 139.5,
-   "speed_mbps": 1.166
-  },
-  {
-   "scheme": "trojan",
-   "host": "ddrr2.tube-cat.com",
-   "port": 25476,
-   "name": "",
-   "latency_ms": 1466.8,
-   "speed_mbps": 0.979
+   "scheme": "ss",
+   "host": "202.50.253.72",
+   "port": 19999,
+   "name": "🇳🇱 NL荷兰(mibei77.com 米贝节点分享)",
+   "latency_ms": 160.8,
+   "speed_mbps": 3.4
   },
   {
    "scheme": "ss",
    "host": "202.50.253.54",
    "port": 19999,
    "name": "🇮🇹 意大利(mibei77.com 米贝节点分享)",
-   "latency_ms": 164.0,
-   "speed_mbps": 0.636
+   "latency_ms": 156.9,
+   "speed_mbps": 3.391
   },
   {
    "scheme": "ss",
-   "host": "202.50.253.90",
+   "host": "202.50.253.27",
    "port": 19999,
    "name": "🇮🇹 意大利(mibei77.com 米贝节点分享)",
-   "latency_ms": 165.3,
-   "speed_mbps": 0.636
+   "latency_ms": 155.7,
+   "speed_mbps": 3.378
+  },
+  {
+   "scheme": "ss",
+   "host": "202.50.253.36",
+   "port": 19999,
+   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
+   "latency_ms": 159.7,
+   "speed_mbps": 3.352
+  },
+  {
+   "scheme": "ss",
+   "host": "202.50.253.18",
+   "port": 19999,
+   "name": "🇮🇹 意大利(mibei77.com 米贝节点分享)",
+   "latency_ms": 160.1,
+   "speed_mbps": 3.351
+  },
+  {
+   "scheme": "trojan",
+   "host": "op.bcv1.com",
+   "port": 11000,
+   "name": "",
+   "latency_ms": 786.3,
+   "speed_mbps": 2.912
   },
   {
    "scheme": "hysteria2",
-   "host": "188.225.38.181",
+   "host": "146.103.102.187",
    "port": 443,
-   "name": "防失效github+SubCrawler俄罗斯联邦_121416001",
-   "latency_ms": 190.1,
-   "speed_mbps": 0.636
+   "name": "比利时_121515009",
+   "latency_ms": 142.0,
+   "speed_mbps": 2.879
+  },
+  {
+   "scheme": "hysteria2",
+   "host": "31.58.118.183",
+   "port": 443,
+   "name": "西班牙_121515001",
+   "latency_ms": 148.1,
+   "speed_mbps": 2.836
+  },
+  {
+   "scheme": "hysteria2",
+   "host": "66.90.116.144",
+   "port": 443,
+   "name": "新加坡_121515007",
+   "latency_ms": 165.9,
+   "speed_mbps": 2.83
+  },
+  {
+   "scheme": "hysteria2",
+   "host": "217.60.94.247",
+   "port": 443,
+   "name": "阿联酋_121515003",
+   "latency_ms": 149.0,
+   "speed_mbps": 2.754
+  },
+  {
+   "scheme": "trojan",
+   "host": "f01.fzvip1.com",
+   "port": 27120,
+   "name": "🇭🇰 香港2|@ripaojiedian",
+   "latency_ms": 449.7,
+   "speed_mbps": 2.553
+  },
+  {
+   "scheme": "trojan",
+   "host": "sclass-c2.catcat321.com",
+   "port": 20003,
+   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
+   "latency_ms": 314.7,
+   "speed_mbps": 1.362
+  },
+  {
+   "scheme": "vless",
+   "host": "152.69.226.63",
+   "port": 25555,
+   "name": "",
+   "latency_ms": 2217.0,
+   "speed_mbps": 1.314
+  },
+  {
+   "scheme": "trojan",
+   "host": "f01.fzvip1.com",
+   "port": 27190,
+   "name": "🇰🇷 韩国2|@ripaojiedian",
+   "latency_ms": 450.0,
+   "speed_mbps": 1.18
+  },
+  {
+   "scheme": "ss",
+   "host": "202.50.253.45",
+   "port": 19999,
+   "name": "🇮🇹 意大利(mibei77.com 米贝节点分享)",
+   "latency_ms": 160.8,
+   "speed_mbps": 1.044
+  },
+  {
+   "scheme": "vless",
+   "host": "57.129.41.216",
+   "port": 80,
+   "name": "",
+   "latency_ms": 151.5,
+   "speed_mbps": 0.989
+  },
+  {
+   "scheme": "vless",
+   "host": "13.140.56.100",
+   "port": 14430,
+   "name": "",
+   "latency_ms": 255.8,
+   "speed_mbps": 0.709
   },
   {
    "scheme": "vless",
    "host": "150.95.109.109",
    "port": 2086,
    "name": "",
-   "latency_ms": 198.5,
-   "speed_mbps": 0.582
-  },
-  {
-   "scheme": "vless",
-   "host": "3h-kazakhstan1.09vpn.com",
-   "port": 8443,
-   "name": "'🏳[www.v2nodes.com] vless- #5'",
-   "latency_ms": 581.8,
-   "speed_mbps": 0.273
+   "latency_ms": 189.3,
+   "speed_mbps": 0.305
   },
   {
    "scheme": "vless",
@@ -218,7 +218,23 @@
    "port": 14430,
    "name": "",
    "latency_ms": 247.7,
-   "speed_mbps": 0.138
+   "speed_mbps": 0.174
+  },
+  {
+   "scheme": "vless",
+   "host": "196.240.6.122",
+   "port": 443,
+   "name": "",
+   "latency_ms": 150.1,
+   "speed_mbps": 0.129
+  },
+  {
+   "scheme": "vless",
+   "host": "163.172.213.174",
+   "port": 80,
+   "name": "",
+   "latency_ms": 143.1,
+   "speed_mbps": 0.107
   }
  ]
 }
