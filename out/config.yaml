@@ -1,5 +1,5 @@
-# nodefusion  generated 2026-12-16 08:33:00 UTC
-# alive: 65   speed-tested: 65
+# nodefusion  generated 2026-12-16 21:02:08 UTC
+# alive: 93   speed-tested: 93
 mixed-port: 7890
 allow-lan: false
 mode: rule
@@ -17,9 +17,9 @@ dns:
     - 119.29.29.29
 
 proxies:
-  - name: "38.86.135.210:1270"
+  - name: "🇨🇦 加拿大 | CAN"
     type: vmess
-    server: "38.86.135.210"
+    server: "178.93.212.170"
     port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
@@ -29,23 +29,59 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: true
     udp: true
-  - name: "67.220.74.86:19999"
+  - name: "🇺🇸 美国 | USA 7"
+    type: vmess
+    server: "216.152.155.212"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "67.220.95.246:1270"
+    type: vmess
+    server: "67.220.95.246"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "🇺🇸 美国 | USA"
+    type: vmess
+    server: "169.197.141.74"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "152.233.17.98:19999"
     type: ss
-    server: "67.220.74.86"
+    server: "152.233.17.98"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "176.116.32.18:19999"
+  - name: "152.233.17.88:19999"
     type: ss
-    server: "176.116.32.18"
+    server: "152.233.17.88"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "167.88.62.69:1270"
+  - name: "🇺🇸 美国 | USA 20"
     type: vmess
-    server: "167.88.62.69"
+    server: "169.197.140.227"
     port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
@@ -55,9 +91,9 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: true
     udp: true
-  - name: "67.220.74.86:1270"
+  - name: "38.107.226.154:1270"
     type: vmess
-    server: "67.220.74.86"
+    server: "38.107.226.154"
     port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
@@ -67,28 +103,221 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: true
     udp: true
-  - name: "64.50.179.17:1270"
-    type: vmess
-    server: "64.50.179.17"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    network: tcp
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: true
-    udp: true
-  - name: "185.116.172.18:19999"
+  - name: "68.67.199.108:19999"
     type: ss
-    server: "185.116.172.18"
+    server: "68.67.199.108"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "216.122.186.18:19999"
+    type: ss
+    server: "216.122.186.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "162.251.61.62:1270"
+    type: vmess
+    server: "162.251.61.62"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "172.111.36.189:19999"
+    type: ss
+    server: "172.111.36.189"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "38.110.1.135:19999"
+    type: ss
+    server: "38.110.1.135"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "167.88.63.35:1270"
+    type: vmess
+    server: "167.88.63.35"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "38.121.43.181:19999"
+    type: ss
+    server: "38.121.43.181"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "172.111.38.196:11371"
+    type: vmess
+    server: "172.111.38.196"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "38.121.43.235:1270"
+    type: vmess
+    server: "38.121.43.235"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "🇺🇸 美国 | USA 6"
+    type: vmess
+    server: "157.254.251.17"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "🇺🇸 美国 | USA 15"
+    type: vmess
+    server: "38.22.17.16"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "169.197.141.139:19999"
+    type: ss
+    server: "169.197.141.139"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "173.232.182.123:11371"
+    type: vmess
+    server: "173.232.182.123"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "🇺🇸 美国 | USA 5"
+    type: vmess
+    server: "172.111.36.149"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "🇺🇸 美国 | USA 12"
+    type: vmess
+    server: "185.215.133.15"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "38.68.134.29:19999"
+    type: ss
+    server: "38.68.134.29"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇺🇸 美国 | USA 21"
+    type: vmess
+    server: "173.208.207.210"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "178.93.212.141:11371"
+    type: vmess
+    server: "178.93.212.141"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "66.163.114.236:19999"
+    type: ss
+    server: "66.163.114.236"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇺🇸 美国 | USA 14"
+    type: vmess
+    server: "38.91.107.11"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "139.64.165.146:1270"
+    type: vmess
+    server: "139.64.165.146"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
     udp: true
   - name: "🇺🇸 美国 | USA 10"
     type: vmess
-    server: "23.157.40.85"
+    server: "162.251.60.11"
     port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
@@ -98,29 +327,160 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: true
     udp: true
-  - name: "185.116.172.17:1270"
-    type: vmess
-    server: "185.116.172.17"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    network: tcp
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: true
-    udp: true
-  - name: "176.116.34.18:19999"
+  - name: "38.22.17.215:19999"
     type: ss
-    server: "176.116.34.18"
+    server: "38.22.17.215"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "188.208.51.15:11371"
+  - name: "62.93.176.10:1270"
     type: vmess
-    server: "188.208.51.15"
+    server: "62.93.176.10"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "162.251.61.109:19999"
+    type: ss
+    server: "162.251.61.109"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "45.43.206.35:1270"
+    type: vmess
+    server: "45.43.206.35"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "38.68.134.111:1270"
+    type: vmess
+    server: "38.68.134.111"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "172.111.36.27:19999"
+    type: ss
+    server: "172.111.36.27"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "38.22.17.130:19999"
+    type: ss
+    server: "38.22.17.130"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇺🇸 美国 | USA 13"
+    type: vmess
+    server: "95.173.217.122"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "🇺🇸 美国 | USA 18"
+    type: vmess
+    server: "172.252.128.42"
     port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "169.197.141.169:11371"
+    type: vmess
+    server: "169.197.141.169"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "🇺🇸 美国 | USA 17"
+    type: vmess
+    server: "92.113.194.8"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "🇺🇸 美国 | USA 3"
+    type: vmess
+    server: "66.163.114.233"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "178.83.96.15:11371"
+    type: vmess
+    server: "178.83.96.15"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "149.22.94.213:19999"
+    type: ss
+    server: "149.22.94.213"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "38.128.66.211:19999"
+    type: ss
+    server: "38.128.66.211"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇺🇸 美国 | USA 11"
+    type: vmess
+    server: "38.91.101.201"
+    port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
     cipher: "auto"
@@ -136,16 +496,9 @@ proxies:
     uuid: "d300b913-0df9-47f9-a3eb-fec6bb879872"
     network: tcp
     udp: true
-  - name: "169.150.221.193:19999"
-    type: ss
-    server: "169.150.221.193"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇬🇧 英国 | GBR"
+  - name: "🇺🇸 美国 | USA 30"
     type: vmess
-    server: "161.123.241.15"
+    server: "38.64.138.84"
     port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
@@ -155,35 +508,16 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: true
     udp: true
-  - name: "178.94.213.9:19999"
+  - name: "38.107.226.88:19999"
     type: ss
-    server: "178.94.213.9"
+    server: "38.107.226.88"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "159.195.207.238:49313"
-    type: vless
-    server: "159.195.207.238"
-    port: 49313
-    uuid: "855c7aaa-e7d6-463e-971e-d36032744428"
-    network: tcp
-    udp: true
-  - name: "🇱🇻 拉脱维亚 | LVA"
+  - name: "🇨🇴 哥伦比亚 | COL"
     type: vmess
-    server: "87.82.206.17"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    network: tcp
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: true
-    udp: true
-  - name: "🇱🇻 拉脱维亚 | LVA 2"
-    type: vmess
-    server: "87.82.206.15"
+    server: "78.105.114.15"
     port: 11371
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
@@ -193,9 +527,16 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: true
     udp: true
-  - name: "158.173.196.72:1270"
+  - name: "169.197.141.57:19999"
+    type: ss
+    server: "169.197.141.57"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "158.173.134.208:1270"
     type: vmess
-    server: "158.173.196.72"
+    server: "158.173.134.208"
     port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
@@ -205,71 +546,201 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: true
     udp: true
-  - name: "🇮🇹 意大利(mibei77.com 米贝节点分享)"
+  - name: "151.242.31.171:19999"
+    type: ss
+    server: "151.242.31.171"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇺🇸 美国 | USA 8"
+    type: vmess
+    server: "172.111.36.205"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "🇫🇷 法国 | FRA 3"
+    type: vmess
+    server: "91.134.35.106"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "🇮🇪 爱尔兰 | IRL"
+    type: vmess
+    server: "151.245.149.15"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "🇳🇱 荷兰 | NLD"
+    type: vmess
+    server: "89.222.112.196"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "159.195.207.238:49313"
+    type: vless
+    server: "159.195.207.238"
+    port: 49313
+    uuid: "855c7aaa-e7d6-463e-971e-d36032744428"
+    network: tcp
+    udp: true
+  - name: "🇫🇷 法国 | FRA 2"
+    type: vmess
+    server: "91.134.35.39"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "🇱🇺 卢森堡 | LUX"
+    type: vmess
+    server: "158.173.198.6"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "🇮🇪 爱尔兰 | IRL-1"
+    type: vmess
+    server: "149.34.243.244"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "64.204.147.150:11371"
+    type: vmess
+    server: "64.204.147.150"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "🇩🇪 德国 | DEU 2"
+    type: vmess
+    server: "82.153.62.35"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "173.232.182.168:11371"
+    type: vmess
+    server: "173.232.182.168"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "🇹🇲 TM_1999"
+    type: vmess
+    server: "212.60.154.15"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "95.155.131.99:19999"
+    type: ss
+    server: "95.155.131.99"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "TJ_144"
+    type: vmess
+    server: "186.241.190.6"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "178.208.186.6:11371"
+    type: vmess
+    server: "178.208.186.6"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "🇳🇿 新西兰 V2CROSS.COM"
     type: ss
     server: "202.50.253.54"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇮🇹 意大利(mibei77.com 米贝节点分享)-1"
-    type: ss
-    server: "202.50.253.99"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "TJ_155"
-    type: vmess
-    server: "186.241.190.8"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    network: tcp
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: true
-    udp: true
-  - name: "🇮🇹 意大利(mibei77.com 米贝节点分享)-2"
-    type: ss
-    server: "202.50.253.45"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇮🇹 意大利(mibei77.com 米贝节点分享)-3"
-    type: ss
-    server: "202.50.253.27"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇳🇿 新西兰 V2CROSS.COM"
-    type: ss
-    server: "202.50.253.90"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇮🇹 意大利(mibei77.com 米贝节点分享)-4"
-    type: ss
-    server: "202.50.253.18"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇮🇹 意大利(mibei77.com 米贝节点分享)-5"
+  - name: "🇮🇹 意大利(mibei77.com 米贝节点分享)"
     type: ss
     server: "202.50.253.81"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇧🇪 比利时 | BEL"
+  - name: "🇺🇸 美国 | USA 29"
     type: vmess
-    server: "195.86.42.144"
-    port: 1270
+    server: "40.160.12.168"
+    port: 11371
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
     cipher: "auto"
@@ -278,9 +749,16 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: true
     udp: true
-  - name: "🇺🇸 US美国(mibei77.com 米贝节点分享)"
+  - name: "🇮🇹 意大利(mibei77.com 米贝节点分享)-1"
     type: ss
-    server: "202.50.253.36"
+    server: "202.50.253.27"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "167.17.64.128:19999"
+    type: ss
+    server: "167.17.64.128"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -292,45 +770,9 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "82.47.142.6:11371"
+  - name: "🇩🇪 德国 | DEU 5"
     type: vmess
-    server: "82.47.142.6"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    network: tcp
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: true
-    udp: true
-  - name: "🇵🇱 波兰 | POL"
-    type: vmess
-    server: "178.95.224.6"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    network: tcp
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: true
-    udp: true
-  - name: "82.40.51.15:11371"
-    type: vmess
-    server: "82.40.51.15"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    network: tcp
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: true
-    udp: true
-  - name: "🇵🇱 波兰 | POL 2"
-    type: vmess
-    server: "178.95.224.8"
+    server: "152.233.20.225"
     port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
@@ -340,268 +782,118 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: true
     udp: true
-  - name: "45.159.13.8:1270"
-    type: vmess
-    server: "45.159.13.8"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    network: tcp
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: true
-    udp: true
-  - name: "🇧🇬 保加利亚 | BGR"
-    type: vmess
-    server: "82.22.99.6"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    network: tcp
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: true
-    udp: true
-  - name: "西班牙_121515001"
-    type: hysteria2
-    server: "31.58.118.183"
-    port: 443
-    password: "cf4bb54a-7b88-4edf-962b-8068c7ecfffa"
-    sni: "dc1.evilnet.lat"
-    udp: true
-  - name: "🇧🇷 巴西 | BRA"
-    type: vmess
-    server: "103.14.27.239"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    network: tcp
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: true
-    udp: true
-  - name: "🇨🇳 TW台湾(mibei77.com 米贝节点分享)"
+  - name: "🇳🇿 新西兰 V2CROSS.COM-1"
     type: ss
-    server: "202.50.253.63"
+    server: "202.50.253.90"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "阿联酋_121515003"
+  - name: "202.50.253.45:2999"
+    type: ss
+    server: "202.50.253.45"
+    port: 2999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇮🇹 意大利 | ITA"
+    type: vmess
+    server: "202.50.253.33"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "🇬🇧 英国 | GBR 5"
+    type: vmess
+    server: "38.114.120.212"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "38.109.228.232:1270"
+    type: vmess
+    server: "38.109.228.232"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "🇪🇬 埃及 | EGY"
+    type: vmess
+    server: "87.83.235.8"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "🇫🇷 法国 | FRA"
+    type: vmess
+    server: "91.134.54.237"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "82.152.192.250:19999"
+    type: ss
+    server: "82.152.192.250"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "阿联酋_121623002"
     type: hysteria2
     server: "217.60.94.247"
     port: 443
     password: "cf4bb54a-7b88-4edf-962b-8068c7ecfffa"
     sni: "dc1.evilnet.lat"
     udp: true
-  - name: "🇮🇹 意大利 | ITA 3"
-    type: vmess
-    server: "149.22.91.238"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    network: tcp
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: true
-    udp: true
-  - name: "178.94.237.9:19999"
-    type: ss
-    server: "178.94.237.9"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "212.11.29.35:1270"
-    type: vmess
-    server: "212.11.29.35"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    network: tcp
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: true
-    udp: true
-  - name: "🇹🇷 土耳其 | TUR"
-    type: vmess
-    server: "168.222.66.15"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    network: tcp
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: true
-    udp: true
-  - name: "82.47.179.24:11371"
-    type: vmess
-    server: "82.47.179.24"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    network: tcp
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: true
-    udp: true
-  - name: "163.8.44.9:19999"
-    type: ss
-    server: "163.8.44.9"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "136.176.200.6:11371"
-    type: vmess
-    server: "136.176.200.6"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    network: tcp
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: true
-    udp: true
-  - name: "185.222.203.6:11371"
-    type: vmess
-    server: "185.222.203.6"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    network: tcp
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: true
-    udp: true
-  - name: "🇰🇷 韩国 | KOR 2"
-    type: vmess
-    server: "141.164.34.105"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    network: tcp
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: true
-    udp: true
-  - name: "152.233.3.33:19999"
-    type: ss
-    server: "152.233.3.33"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇵🇱 波兰 | POL 3"
-    type: vmess
-    server: "147.136.86.6"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    network: tcp
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: true
-    udp: true
-  - name: "87.229.48.6:11371"
-    type: vmess
-    server: "87.229.48.6"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    network: tcp
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: true
-    udp: true
-  - name: "158.173.246.98:11371"
-    type: vmess
-    server: "158.173.246.98"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    network: tcp
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: true
-    udp: true
-  - name: "🇵🇭 菲律宾 | PHL"
-    type: vmess
-    server: "217.119.143.10"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    network: tcp
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: true
-    udp: true
-  - name: "新加坡_121515007"
+  - name: "西班牙_121623001"
     type: hysteria2
-    server: "66.90.116.144"
+    server: "31.58.118.183"
     port: 443
-    password: "ff7af332-575f-4078-b4cc-0c6945a90fa6"
-    sni: "app.streamru30.net"
+    password: "cf4bb54a-7b88-4edf-962b-8068c7ecfffa"
+    sni: "dc1.evilnet.lat"
     udp: true
-  - name: "150.95.109.109:2086"
-    type: vless
-    server: "150.95.109.109"
-    port: 2086
-    uuid: "b83faafc-cbb7-4655-99d4-2c4c39a49d1b"
-    network: tcp
-    udp: true
-  - name: "防失效github+SubCrawler俄罗斯联邦_121515319"
-    type: hysteria2
-    server: "188.225.38.181"
-    port: 443
-    password: "0xJ5rAQVkpnQxcwec26DWh"
-    sni: "www.godotengine.org"
-    skip-cert-verify: true
-    udp: true
-  - name: "'🇩🇪[www.v2nodes.com] vless-DE-1... #1'"
-    type: vless
-    server: "lay-prairie-corporation-lines.trycloudflare.com"
-    port: 443
-    uuid: "73cb2e66-0fe3-463d-96b5-ddc2ffbb7050"
-    network: ws
-    tls: true
-    servername: "lay-prairie-corporation-lines.trycloudflare.com"
-    ws-opts:
-      path: "/AXiiovrXQp"
-    udp: true
-  - name: "比利时_121515009"
+  - name: "比利时_121623010"
     type: hysteria2
     server: "146.103.102.187"
     port: 443
     password: "9acefc01-f649-42f8-a09e-9d62414f140b"
     sni: "docs.blog-forme.ru"
     udp: true
-  - name: "13.140.56.100:14430"
-    type: vless
-    server: "13.140.56.100"
-    port: 14430
-    uuid: "68512eac-cd53-4de3-8d1e-08f6e04af1a9"
-    network: ws
-    ws-opts:
-      path: "/vless"
+  - name: "199.189.85.67:19999"
+    type: ss
+    server: "199.189.85.67"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "157.254.251.17:1270"
+  - name: "🇺🇸 美国 | USA 2"
     type: vmess
-    server: "157.254.251.17"
+    server: "38.86.135.159"
     port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
@@ -611,9 +903,9 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: true
     udp: true
-  - name: "176.116.32.17:1270"
+  - name: "185.242.5.218:1270"
     type: vmess
-    server: "176.116.32.17"
+    server: "185.242.5.218"
     port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
@@ -623,30 +915,48 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: true
     udp: true
-  - name: "152.69.226.63:25555"
-    type: vless
-    server: "152.69.226.63"
-    port: 25555
-    uuid: "27c5483f-17f4-48ae-9a04-def53d88440d"
-    network: ws
-    ws-opts:
-      path: "/"
+  - name: "🇨🇭 瑞士 | CHE"
+    type: vmess
+    server: "178.94.213.8"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
     udp: true
-  - name: "🇺🇸 US美国(mibei77.com 米贝节点分享)-1"
-    type: trojan
-    server: "sclass-c2.catcat321.com"
-    port: 20003
-    password: "ca71cf46-cebd-42f1-8c1f-42f60dac6246"
-    sni: "hk.catxstar.com"
+  - name: "82.152.192.183:11371"
+    type: vmess
+    server: "82.152.192.183"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
     udp: true
-  - name: "95.174.68.188:14430"
-    type: vless
-    server: "95.174.68.188"
-    port: 14430
-    uuid: "965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0"
-    network: ws
-    ws-opts:
-      path: "/vless"
+  - name: "162.251.60.45:19999"
+    type: ss
+    server: "162.251.60.45"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "91.134.35.19:11371"
+    type: vmess
+    server: "91.134.35.19"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
     udp: true
 
 proxy-groups:
@@ -654,71 +964,86 @@ proxy-groups:
     type: select
     proxies:
       - AUTO
-      - "38.86.135.210:1270"
-      - "67.220.74.86:19999"
-      - "176.116.32.18:19999"
-      - "167.88.62.69:1270"
-      - "67.220.74.86:1270"
-      - "64.50.179.17:1270"
-      - "185.116.172.18:19999"
+      - "🇨🇦 加拿大 | CAN"
+      - "🇺🇸 美国 | USA 7"
+      - "67.220.95.246:1270"
+      - "🇺🇸 美国 | USA"
+      - "152.233.17.98:19999"
+      - "152.233.17.88:19999"
+      - "🇺🇸 美国 | USA 20"
+      - "38.107.226.154:1270"
+      - "68.67.199.108:19999"
+      - "216.122.186.18:19999"
+      - "162.251.61.62:1270"
+      - "172.111.36.189:19999"
+      - "38.110.1.135:19999"
+      - "167.88.63.35:1270"
+      - "38.121.43.181:19999"
+      - "172.111.38.196:11371"
+      - "38.121.43.235:1270"
+      - "🇺🇸 美国 | USA 6"
+      - "🇺🇸 美国 | USA 15"
+      - "169.197.141.139:19999"
+      - "173.232.182.123:11371"
+      - "🇺🇸 美国 | USA 5"
+      - "🇺🇸 美国 | USA 12"
+      - "38.68.134.29:19999"
+      - "🇺🇸 美国 | USA 21"
+      - "178.93.212.141:11371"
+      - "66.163.114.236:19999"
+      - "🇺🇸 美国 | USA 14"
+      - "139.64.165.146:1270"
       - "🇺🇸 美国 | USA 10"
-      - "185.116.172.17:1270"
-      - "176.116.34.18:19999"
-      - "188.208.51.15:11371"
+      - "38.22.17.215:19999"
+      - "62.93.176.10:1270"
+      - "162.251.61.109:19999"
+      - "45.43.206.35:1270"
+      - "38.68.134.111:1270"
+      - "172.111.36.27:19999"
+      - "38.22.17.130:19999"
+      - "🇺🇸 美国 | USA 13"
+      - "🇺🇸 美国 | USA 18"
+      - "169.197.141.169:11371"
+      - "🇺🇸 美国 | USA 17"
+      - "🇺🇸 美国 | USA 3"
+      - "178.83.96.15:11371"
+      - "149.22.94.213:19999"
+      - "38.128.66.211:19999"
+      - "🇺🇸 美国 | USA 11"
       - "57.129.131.200:4443"
-      - "169.150.221.193:19999"
-      - "🇬🇧 英国 | GBR"
-      - "178.94.213.9:19999"
+      - "🇺🇸 美国 | USA 30"
+      - "38.107.226.88:19999"
+      - "🇨🇴 哥伦比亚 | COL"
+      - "169.197.141.57:19999"
+      - "158.173.134.208:1270"
+      - "151.242.31.171:19999"
+      - "🇺🇸 美国 | USA 8"
+      - "🇫🇷 法国 | FRA 3"
+      - "🇮🇪 爱尔兰 | IRL"
+      - "🇳🇱 荷兰 | NLD"
       - "159.195.207.238:49313"
-      - "🇱🇻 拉脱维亚 | LVA"
-      - "🇱🇻 拉脱维亚 | LVA 2"
-      - "158.173.196.72:1270"
-      - "🇮🇹 意大利(mibei77.com 米贝节点分享)"
-      - "🇮🇹 意大利(mibei77.com 米贝节点分享)-1"
-      - "TJ_155"
-      - "🇮🇹 意大利(mibei77.com 米贝节点分享)-2"
-      - "🇮🇹 意大利(mibei77.com 米贝节点分享)-3"
+      - "🇫🇷 法国 | FRA 2"
+      - "🇱🇺 卢森堡 | LUX"
+      - "🇮🇪 爱尔兰 | IRL-1"
+      - "64.204.147.150:11371"
+      - "🇩🇪 德国 | DEU 2"
+      - "173.232.182.168:11371"
+      - "🇹🇲 TM_1999"
+      - "95.155.131.99:19999"
+      - "TJ_144"
+      - "178.208.186.6:11371"
       - "🇳🇿 新西兰 V2CROSS.COM"
-      - "🇮🇹 意大利(mibei77.com 米贝节点分享)-4"
-      - "🇮🇹 意大利(mibei77.com 米贝节点分享)-5"
-      - "🇧🇪 比利时 | BEL"
-      - "🇺🇸 US美国(mibei77.com 米贝节点分享)"
+      - "🇮🇹 意大利(mibei77.com 米贝节点分享)"
+      - "🇺🇸 美国 | USA 29"
+      - "🇮🇹 意大利(mibei77.com 米贝节点分享)-1"
+      - "167.17.64.128:19999"
       - "🇳🇱 NL荷兰(mibei77.com 米贝节点分享)"
-      - "82.47.142.6:11371"
-      - "🇵🇱 波兰 | POL"
-      - "82.40.51.15:11371"
-      - "🇵🇱 波兰 | POL 2"
-      - "45.159.13.8:1270"
-      - "🇧🇬 保加利亚 | BGR"
-      - "西班牙_121515001"
-      - "🇧🇷 巴西 | BRA"
-      - "🇨🇳 TW台湾(mibei77.com 米贝节点分享)"
-      - "阿联酋_121515003"
-      - "🇮🇹 意大利 | ITA 3"
-      - "178.94.237.9:19999"
-      - "212.11.29.35:1270"
-      - "🇹🇷 土耳其 | TUR"
-      - "82.47.179.24:11371"
-      - "163.8.44.9:19999"
-      - "136.176.200.6:11371"
-      - "185.222.203.6:11371"
-      - "🇰🇷 韩国 | KOR 2"
-      - "152.233.3.33:19999"
-      - "🇵🇱 波兰 | POL 3"
-      - "87.229.48.6:11371"
-      - "158.173.246.98:11371"
-      - "🇵🇭 菲律宾 | PHL"
-      - "新加坡_121515007"
-      - "150.95.109.109:2086"
-      - "防失效github+SubCrawler俄罗斯联邦_121515319"
-      - "'🇩🇪[www.v2nodes.com] vless-DE-1... #1'"
-      - "比利时_121515009"
-      - "13.140.56.100:14430"
-      - "157.254.251.17:1270"
-      - "176.116.32.17:1270"
-      - "152.69.226.63:25555"
-      - "🇺🇸 US美国(mibei77.com 米贝节点分享)-1"
-      - "95.174.68.188:14430"
+      - "🇩🇪 德国 | DEU 5"
+      - "🇳🇿 新西兰 V2CROSS.COM-1"
+      - "202.50.253.45:2999"
+      - "🇮🇹 意大利 | ITA"
+      - "🇬🇧 英国 | GBR 5"
+      - "38.109.228.232:1270"
       - DIRECT
 
   - name: AUTO
@@ -728,71 +1053,99 @@ proxy-groups:
     tolerance: 50
     lazy: false
     proxies:
-      - "38.86.135.210:1270"
-      - "67.220.74.86:19999"
-      - "176.116.32.18:19999"
-      - "167.88.62.69:1270"
-      - "67.220.74.86:1270"
-      - "64.50.179.17:1270"
-      - "185.116.172.18:19999"
+      - "🇨🇦 加拿大 | CAN"
+      - "🇺🇸 美国 | USA 7"
+      - "67.220.95.246:1270"
+      - "🇺🇸 美国 | USA"
+      - "152.233.17.98:19999"
+      - "152.233.17.88:19999"
+      - "🇺🇸 美国 | USA 20"
+      - "38.107.226.154:1270"
+      - "68.67.199.108:19999"
+      - "216.122.186.18:19999"
+      - "162.251.61.62:1270"
+      - "172.111.36.189:19999"
+      - "38.110.1.135:19999"
+      - "167.88.63.35:1270"
+      - "38.121.43.181:19999"
+      - "172.111.38.196:11371"
+      - "38.121.43.235:1270"
+      - "🇺🇸 美国 | USA 6"
+      - "🇺🇸 美国 | USA 15"
+      - "169.197.141.139:19999"
+      - "173.232.182.123:11371"
+      - "🇺🇸 美国 | USA 5"
+      - "🇺🇸 美国 | USA 12"
+      - "38.68.134.29:19999"
+      - "🇺🇸 美国 | USA 21"
+      - "178.93.212.141:11371"
+      - "66.163.114.236:19999"
+      - "🇺🇸 美国 | USA 14"
+      - "139.64.165.146:1270"
       - "🇺🇸 美国 | USA 10"
-      - "185.116.172.17:1270"
-      - "176.116.34.18:19999"
-      - "188.208.51.15:11371"
+      - "38.22.17.215:19999"
+      - "62.93.176.10:1270"
+      - "162.251.61.109:19999"
+      - "45.43.206.35:1270"
+      - "38.68.134.111:1270"
+      - "172.111.36.27:19999"
+      - "38.22.17.130:19999"
+      - "🇺🇸 美国 | USA 13"
+      - "🇺🇸 美国 | USA 18"
+      - "169.197.141.169:11371"
+      - "🇺🇸 美国 | USA 17"
+      - "🇺🇸 美国 | USA 3"
+      - "178.83.96.15:11371"
+      - "149.22.94.213:19999"
+      - "38.128.66.211:19999"
+      - "🇺🇸 美国 | USA 11"
       - "57.129.131.200:4443"
-      - "169.150.221.193:19999"
-      - "🇬🇧 英国 | GBR"
-      - "178.94.213.9:19999"
+      - "🇺🇸 美国 | USA 30"
+      - "38.107.226.88:19999"
+      - "🇨🇴 哥伦比亚 | COL"
+      - "169.197.141.57:19999"
+      - "158.173.134.208:1270"
+      - "151.242.31.171:19999"
+      - "🇺🇸 美国 | USA 8"
+      - "🇫🇷 法国 | FRA 3"
+      - "🇮🇪 爱尔兰 | IRL"
+      - "🇳🇱 荷兰 | NLD"
       - "159.195.207.238:49313"
-      - "🇱🇻 拉脱维亚 | LVA"
-      - "🇱🇻 拉脱维亚 | LVA 2"
-      - "158.173.196.72:1270"
-      - "🇮🇹 意大利(mibei77.com 米贝节点分享)"
-      - "🇮🇹 意大利(mibei77.com 米贝节点分享)-1"
-      - "TJ_155"
-      - "🇮🇹 意大利(mibei77.com 米贝节点分享)-2"
-      - "🇮🇹 意大利(mibei77.com 米贝节点分享)-3"
+      - "🇫🇷 法国 | FRA 2"
+      - "🇱🇺 卢森堡 | LUX"
+      - "🇮🇪 爱尔兰 | IRL-1"
+      - "64.204.147.150:11371"
+      - "🇩🇪 德国 | DEU 2"
+      - "173.232.182.168:11371"
+      - "🇹🇲 TM_1999"
+      - "95.155.131.99:19999"
+      - "TJ_144"
+      - "178.208.186.6:11371"
       - "🇳🇿 新西兰 V2CROSS.COM"
-      - "🇮🇹 意大利(mibei77.com 米贝节点分享)-4"
-      - "🇮🇹 意大利(mibei77.com 米贝节点分享)-5"
-      - "🇧🇪 比利时 | BEL"
-      - "🇺🇸 US美国(mibei77.com 米贝节点分享)"
+      - "🇮🇹 意大利(mibei77.com 米贝节点分享)"
+      - "🇺🇸 美国 | USA 29"
+      - "🇮🇹 意大利(mibei77.com 米贝节点分享)-1"
+      - "167.17.64.128:19999"
       - "🇳🇱 NL荷兰(mibei77.com 米贝节点分享)"
-      - "82.47.142.6:11371"
-      - "🇵🇱 波兰 | POL"
-      - "82.40.51.15:11371"
-      - "🇵🇱 波兰 | POL 2"
-      - "45.159.13.8:1270"
-      - "🇧🇬 保加利亚 | BGR"
-      - "西班牙_121515001"
-      - "🇧🇷 巴西 | BRA"
-      - "🇨🇳 TW台湾(mibei77.com 米贝节点分享)"
-      - "阿联酋_121515003"
-      - "🇮🇹 意大利 | ITA 3"
-      - "178.94.237.9:19999"
-      - "212.11.29.35:1270"
-      - "🇹🇷 土耳其 | TUR"
-      - "82.47.179.24:11371"
-      - "163.8.44.9:19999"
-      - "136.176.200.6:11371"
-      - "185.222.203.6:11371"
-      - "🇰🇷 韩国 | KOR 2"
-      - "152.233.3.33:19999"
-      - "🇵🇱 波兰 | POL 3"
-      - "87.229.48.6:11371"
-      - "158.173.246.98:11371"
-      - "🇵🇭 菲律宾 | PHL"
-      - "新加坡_121515007"
-      - "150.95.109.109:2086"
-      - "防失效github+SubCrawler俄罗斯联邦_121515319"
-      - "'🇩🇪[www.v2nodes.com] vless-DE-1... #1'"
-      - "比利时_121515009"
-      - "13.140.56.100:14430"
-      - "157.254.251.17:1270"
-      - "176.116.32.17:1270"
-      - "152.69.226.63:25555"
-      - "🇺🇸 US美国(mibei77.com 米贝节点分享)-1"
-      - "95.174.68.188:14430"
+      - "🇩🇪 德国 | DEU 5"
+      - "🇳🇿 新西兰 V2CROSS.COM-1"
+      - "202.50.253.45:2999"
+      - "🇮🇹 意大利 | ITA"
+      - "🇬🇧 英国 | GBR 5"
+      - "38.109.228.232:1270"
+      - "🇪🇬 埃及 | EGY"
+      - "🇫🇷 法国 | FRA"
+      - "82.152.192.250:19999"
+      - "阿联酋_121623002"
+      - "西班牙_121623001"
+      - "比利时_121623010"
+      - "199.189.85.67:19999"
+      - "🇺🇸 美国 | USA 2"
+      - "185.242.5.218:1270"
+      - "🇨🇭 瑞士 | CHE"
+      - "82.152.192.183:11371"
+      - "162.251.60.45:19999"
+      - "91.134.35.19:11371"
 
 rules:
   - GEOIP,CN,DIRECT
