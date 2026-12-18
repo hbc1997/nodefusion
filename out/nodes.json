@@ -1,800 +1,768 @@
 {
- "generated_at": "2026-12-18T12:42:10Z",
+ "generated_at": "2026-12-18T21:57:50Z",
  "meta": {
-  "total_parsed": 427,
-  "alive": 98,
-  "alive_rate": 23.0,
-  "probe_ms": 2521,
+  "total_parsed": 378,
+  "alive": 94,
+  "alive_rate": 24.9,
+  "probe_ms": 2534,
   "min_speed_mbps": 0.1,
-  "speed_tested": 98,
-  "elapsed_ms": 15041,
+  "speed_tested": 94,
+  "elapsed_ms": 15078,
   "tls": {}
  },
- "count": 98,
+ "count": 94,
  "nodes": [
-  {
-   "scheme": "ss",
-   "host": "158.173.4.209",
-   "port": 19999,
-   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
-   "latency_ms": 35.3,
-   "speed_mbps": 15.66
-  },
-  {
-   "scheme": "ss",
-   "host": "82.102.30.34",
-   "port": 19999,
-   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
-   "latency_ms": 35.7,
-   "speed_mbps": 15.609
-  },
-  {
-   "scheme": "vmess",
-   "host": "45.43.206.17",
-   "port": 1270,
-   "name": "🇺🇸 美国 | USA 12",
-   "latency_ms": 33.9,
-   "speed_mbps": 15.324
-  },
-  {
-   "scheme": "ss",
-   "host": "167.88.61.61",
-   "port": 19999,
-   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
-   "latency_ms": 30.3,
-   "speed_mbps": 15.27
-  },
-  {
-   "scheme": "vmess",
-   "host": "45.43.206.150",
-   "port": 11371,
-   "name": "🇺🇸 美国 | USA 5",
-   "latency_ms": 32.7,
-   "speed_mbps": 15.164
-  },
-  {
-   "scheme": "ss",
-   "host": "167.88.61.58",
-   "port": 19999,
-   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
-   "latency_ms": 30.2,
-   "speed_mbps": 14.942
-  },
-  {
-   "scheme": "ss",
-   "host": "167.88.61.6",
-   "port": 19999,
-   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
-   "latency_ms": 28.2,
-   "speed_mbps": 14.815
-  },
-  {
-   "scheme": "vmess",
-   "host": "45.43.206.60",
-   "port": 11371,
-   "name": "🇺🇸 美国 | USA 21",
-   "latency_ms": 34.1,
-   "speed_mbps": 14.67
-  },
-  {
-   "scheme": "vmess",
-   "host": "188.208.51.8",
-   "port": 1270,
-   "name": "🇺🇸 美国 | USA 16",
-   "latency_ms": 32.7,
-   "speed_mbps": 14.344
-  },
-  {
-   "scheme": "vmess",
-   "host": "185.242.5.234",
-   "port": 1270,
-   "name": "🇺🇸 美国 | USA 23",
-   "latency_ms": 31.2,
-   "speed_mbps": 14.204
-  },
-  {
-   "scheme": "ss",
-   "host": "176.126.194.27",
-   "port": 19999,
-   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
-   "latency_ms": 31.9,
-   "speed_mbps": 13.952
-  },
-  {
-   "scheme": "ss",
-   "host": "31.59.70.18",
-   "port": 19999,
-   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
-   "latency_ms": 39.8,
-   "speed_mbps": 13.361
-  },
-  {
-   "scheme": "ss",
-   "host": "76.9.109.9",
-   "port": 19999,
-   "name": "🇺🇸 美国 联合航空通信网络(北部通用)",
-   "latency_ms": 47.9,
-   "speed_mbps": 11.791
-  },
-  {
-   "scheme": "ss",
-   "host": "38.68.134.239",
-   "port": 19999,
-   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
-   "latency_ms": 48.0,
-   "speed_mbps": 11.533
-  },
-  {
-   "scheme": "ss",
-   "host": "38.68.134.17",
-   "port": 19999,
-   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
-   "latency_ms": 44.7,
-   "speed_mbps": 11.518
-  },
-  {
-   "scheme": "ss",
-   "host": "38.68.134.131",
-   "port": 19999,
-   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
-   "latency_ms": 45.3,
-   "speed_mbps": 11.461
-  },
-  {
-   "scheme": "ss",
-   "host": "173.232.182.36",
-   "port": 19999,
-   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
-   "latency_ms": 49.7,
-   "speed_mbps": 11.282
-  },
-  {
-   "scheme": "ss",
-   "host": "167.88.62.7",
-   "port": 19999,
-   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
-   "latency_ms": 47.8,
-   "speed_mbps": 11.266
-  },
-  {
-   "scheme": "ss",
-   "host": "38.68.134.53",
-   "port": 19999,
-   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
-   "latency_ms": 48.1,
-   "speed_mbps": 11.227
-  },
-  {
-   "scheme": "ss",
-   "host": "76.9.109.63",
-   "port": 19999,
-   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
-   "latency_ms": 43.7,
-   "speed_mbps": 11.174
-  },
-  {
-   "scheme": "ss",
-   "host": "38.68.135.212",
-   "port": 19999,
-   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
-   "latency_ms": 47.3,
-   "speed_mbps": 11.155
-  },
-  {
-   "scheme": "ss",
-   "host": "139.64.164.90",
-   "port": 19999,
-   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
-   "latency_ms": 45.5,
-   "speed_mbps": 10.903
-  },
-  {
-   "scheme": "ss",
-   "host": "167.88.62.39",
-   "port": 19999,
-   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
-   "latency_ms": 44.9,
-   "speed_mbps": 10.81
-  },
-  {
-   "scheme": "ss",
-   "host": "38.68.135.46",
-   "port": 19999,
-   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
-   "latency_ms": 47.2,
-   "speed_mbps": 10.601
-  },
-  {
-   "scheme": "ss",
-   "host": "167.17.67.179",
-   "port": 19999,
-   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
-   "latency_ms": 47.2,
-   "speed_mbps": 10.588
-  },
-  {
-   "scheme": "vmess",
-   "host": "76.9.109.17",
-   "port": 1270,
-   "name": "🇺🇸 美国 | USA 3",
-   "latency_ms": 48.7,
-   "speed_mbps": 10.525
-  },
-  {
-   "scheme": "ss",
-   "host": "38.68.134.96",
-   "port": 19999,
-   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
-   "latency_ms": 49.1,
-   "speed_mbps": 10.465
-  },
-  {
-   "scheme": "ss",
-   "host": "38.114.121.185",
-   "port": 19999,
-   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
-   "latency_ms": 52.5,
-   "speed_mbps": 10.115
-  },
-  {
-   "scheme": "ss",
-   "host": "139.64.164.78",
-   "port": 19999,
-   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
-   "latency_ms": 47.4,
-   "speed_mbps": 9.986
-  },
-  {
-   "scheme": "ss",
-   "host": "216.106.178.230",
-   "port": 19999,
-   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
-   "latency_ms": 53.7,
-   "speed_mbps": 9.967
-  },
-  {
-   "scheme": "ss",
-   "host": "216.106.178.221",
-   "port": 19999,
-   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
-   "latency_ms": 51.3,
-   "speed_mbps": 9.951
-  },
-  {
-   "scheme": "ss",
-   "host": "38.114.121.2",
-   "port": 19999,
-   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
-   "latency_ms": 50.6,
-   "speed_mbps": 9.924
-  },
-  {
-   "scheme": "ss",
-   "host": "38.114.121.171",
-   "port": 19999,
-   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
-   "latency_ms": 50.7,
-   "speed_mbps": 9.896
-  },
-  {
-   "scheme": "ss",
-   "host": "216.106.178.233",
-   "port": 19999,
-   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
-   "latency_ms": 50.0,
-   "speed_mbps": 9.886
-  },
   {
    "scheme": "ss",
    "host": "216.152.155.208",
    "port": 19999,
    "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
-   "latency_ms": 52.4,
-   "speed_mbps": 9.798
-  },
-  {
-   "scheme": "ss",
-   "host": "15.204.106.165",
-   "port": 19999,
-   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
-   "latency_ms": 14.9,
-   "speed_mbps": 9.747
-  },
-  {
-   "scheme": "ss",
-   "host": "216.152.155.204",
-   "port": 19999,
-   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
-   "latency_ms": 50.4,
-   "speed_mbps": 9.641
-  },
-  {
-   "scheme": "ss",
-   "host": "162.251.60.31",
-   "port": 19999,
-   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
-   "latency_ms": 54.0,
-   "speed_mbps": 9.626
-  },
-  {
-   "scheme": "ss",
-   "host": "162.251.60.117",
-   "port": 19999,
-   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
-   "latency_ms": 51.0,
-   "speed_mbps": 9.577
-  },
-  {
-   "scheme": "ss",
-   "host": "38.114.121.31",
-   "port": 19999,
-   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
-   "latency_ms": 52.0,
-   "speed_mbps": 9.527
-  },
-  {
-   "scheme": "ss",
-   "host": "38.83.113.73",
-   "port": 19999,
-   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
-   "latency_ms": 55.7,
-   "speed_mbps": 9.495
+   "latency_ms": 28.9,
+   "speed_mbps": 26.673
   },
   {
    "scheme": "ss",
    "host": "38.83.113.51",
    "port": 19999,
    "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
-   "latency_ms": 54.9,
-   "speed_mbps": 9.482
+   "latency_ms": 29.0,
+   "speed_mbps": 24.625
   },
   {
    "scheme": "ss",
-   "host": "169.197.142.83",
+   "host": "38.83.113.73",
    "port": 19999,
    "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
-   "latency_ms": 30.2,
-   "speed_mbps": 9.229
+   "latency_ms": 26.4,
+   "speed_mbps": 23.815
   },
   {
    "scheme": "ss",
-   "host": "139.64.165.22",
+   "host": "216.106.178.221",
    "port": 19999,
    "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
-   "latency_ms": 44.4,
-   "speed_mbps": 9.184
+   "latency_ms": 27.1,
+   "speed_mbps": 22.215
   },
   {
    "scheme": "ss",
-   "host": "23.150.248.187",
+   "host": "38.107.226.37",
    "port": 19999,
    "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
-   "latency_ms": 45.0,
-   "speed_mbps": 9.089
+   "latency_ms": 26.3,
+   "speed_mbps": 20.577
   },
   {
    "scheme": "ss",
-   "host": "167.88.62.121",
+   "host": "193.151.163.9",
    "port": 19999,
    "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
-   "latency_ms": 45.2,
-   "speed_mbps": 9.075
-  },
-  {
-   "scheme": "ss",
-   "host": "216.106.178.235",
-   "port": 19999,
-   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
-   "latency_ms": 52.7,
-   "speed_mbps": 9.073
-  },
-  {
-   "scheme": "ss",
-   "host": "167.88.62.120",
-   "port": 19999,
-   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
-   "latency_ms": 46.6,
-   "speed_mbps": 9.059
-  },
-  {
-   "scheme": "ss",
-   "host": "216.106.178.224",
-   "port": 19999,
-   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
-   "latency_ms": 49.4,
-   "speed_mbps": 9.011
-  },
-  {
-   "scheme": "ss",
-   "host": "38.64.138.103",
-   "port": 19999,
-   "name": "",
-   "latency_ms": 51.7,
-   "speed_mbps": 8.885
-  },
-  {
-   "scheme": "ss",
-   "host": "23.150.248.116",
-   "port": 19999,
-   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
-   "latency_ms": 48.2,
-   "speed_mbps": 8.837
-  },
-  {
-   "scheme": "vmess",
-   "host": "162.251.61.16",
-   "port": 1270,
-   "name": "🇺🇸 美国 | USA 37",
-   "latency_ms": 51.2,
-   "speed_mbps": 8.654
-  },
-  {
-   "scheme": "vmess",
-   "host": "178.93.212.35",
-   "port": 1270,
-   "name": "",
-   "latency_ms": 57.9,
-   "speed_mbps": 8.504
-  },
-  {
-   "scheme": "ss",
-   "host": "167.88.62.67",
-   "port": 19999,
-   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
-   "latency_ms": 49.0,
-   "speed_mbps": 8.458
-  },
-  {
-   "scheme": "ss",
-   "host": "38.114.121.53",
-   "port": 19999,
-   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
-   "latency_ms": 52.3,
-   "speed_mbps": 8.301
-  },
-  {
-   "scheme": "ss",
-   "host": "208.110.83.234",
-   "port": 19999,
-   "name": "",
-   "latency_ms": 59.2,
-   "speed_mbps": 8.252
-  },
-  {
-   "scheme": "ss",
-   "host": "38.68.134.19",
-   "port": 19999,
-   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
-   "latency_ms": 46.8,
-   "speed_mbps": 8.228
-  },
-  {
-   "scheme": "ss",
-   "host": "162.251.60.26",
-   "port": 19999,
-   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
-   "latency_ms": 51.9,
-   "speed_mbps": 8.164
-  },
-  {
-   "scheme": "ss",
-   "host": "172.111.36.67",
-   "port": 19999,
-   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
-   "latency_ms": 59.9,
-   "speed_mbps": 8.14
-  },
-  {
-   "scheme": "ss",
-   "host": "38.83.114.98",
-   "port": 19999,
-   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
-   "latency_ms": 60.1,
-   "speed_mbps": 8.067
-  },
-  {
-   "scheme": "ss",
-   "host": "38.22.17.148",
-   "port": 19999,
-   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
-   "latency_ms": 60.0,
-   "speed_mbps": 8.053
-  },
-  {
-   "scheme": "ss",
-   "host": "173.232.182.90",
-   "port": 19999,
-   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
-   "latency_ms": 47.1,
-   "speed_mbps": 8.049
-  },
-  {
-   "scheme": "ss",
-   "host": "167.88.62.35",
-   "port": 19999,
-   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
-   "latency_ms": 46.0,
-   "speed_mbps": 8.028
-  },
-  {
-   "scheme": "ss",
-   "host": "38.121.43.47",
-   "port": 19999,
-   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
-   "latency_ms": 61.0,
-   "speed_mbps": 8.006
-  },
-  {
-   "scheme": "ss",
-   "host": "38.68.134.64",
-   "port": 19999,
-   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
-   "latency_ms": 47.4,
-   "speed_mbps": 7.863
-  },
-  {
-   "scheme": "vmess",
-   "host": "67.220.71.172",
-   "port": 1270,
-   "name": "",
-   "latency_ms": 60.7,
-   "speed_mbps": 7.652
-  },
-  {
-   "scheme": "ss",
-   "host": "38.68.135.157",
-   "port": 19999,
-   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
-   "latency_ms": 47.1,
-   "speed_mbps": 7.641
-  },
-  {
-   "scheme": "ss",
-   "host": "38.68.135.243",
-   "port": 19999,
-   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
-   "latency_ms": 45.5,
-   "speed_mbps": 7.541
-  },
-  {
-   "scheme": "ss",
-   "host": "38.68.134.217",
-   "port": 19999,
-   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
-   "latency_ms": 47.1,
-   "speed_mbps": 7.503
-  },
-  {
-   "scheme": "ss",
-   "host": "38.121.43.140",
-   "port": 19999,
-   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
-   "latency_ms": 60.9,
-   "speed_mbps": 7.483
-  },
-  {
-   "scheme": "ss",
-   "host": "139.64.164.103",
-   "port": 19999,
-   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
-   "latency_ms": 46.6,
-   "speed_mbps": 7.414
-  },
-  {
-   "scheme": "ss",
-   "host": "167.88.62.27",
-   "port": 19999,
-   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
-   "latency_ms": 49.9,
-   "speed_mbps": 7.18
-  },
-  {
-   "scheme": "ss",
-   "host": "169.197.142.38",
-   "port": 19999,
-   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
-   "latency_ms": 28.1,
-   "speed_mbps": 7.057
-  },
-  {
-   "scheme": "ss",
-   "host": "38.68.134.222",
-   "port": 19999,
-   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
-   "latency_ms": 45.7,
-   "speed_mbps": 6.883
-  },
-  {
-   "scheme": "ss",
-   "host": "38.121.43.139",
-   "port": 19999,
-   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
-   "latency_ms": 60.8,
-   "speed_mbps": 6.84
-  },
-  {
-   "scheme": "ss",
-   "host": "216.152.155.240",
-   "port": 19999,
-   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
-   "latency_ms": 51.4,
-   "speed_mbps": 6.754
+   "latency_ms": 29.9,
+   "speed_mbps": 20.334
   },
   {
    "scheme": "ss",
    "host": "173.232.182.9",
    "port": 19999,
    "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
-   "latency_ms": 45.8,
-   "speed_mbps": 6.354
+   "latency_ms": 30.6,
+   "speed_mbps": 19.643
   },
   {
    "scheme": "ss",
-   "host": "38.83.113.67",
+   "host": "216.106.178.235",
    "port": 19999,
    "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
-   "latency_ms": 50.5,
-   "speed_mbps": 6.323
+   "latency_ms": 26.1,
+   "speed_mbps": 19.122
   },
   {
    "scheme": "ss",
-   "host": "38.121.43.37",
+   "host": "139.64.165.22",
    "port": 19999,
    "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
-   "latency_ms": 60.3,
-   "speed_mbps": 6.109
+   "latency_ms": 27.3,
+   "speed_mbps": 19.101
   },
   {
    "scheme": "ss",
-   "host": "38.68.135.30",
+   "host": "162.251.60.31",
    "port": 19999,
    "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
-   "latency_ms": 46.7,
-   "speed_mbps": 5.99
+   "latency_ms": 21.4,
+   "speed_mbps": 18.725
   },
   {
    "scheme": "ss",
-   "host": "167.88.62.154",
+   "host": "139.64.164.78",
    "port": 19999,
    "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
-   "latency_ms": 46.5,
-   "speed_mbps": 5.979
-  },
-  {
-   "scheme": "ss",
-   "host": "216.106.178.79",
-   "port": 19999,
-   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
-   "latency_ms": 53.3,
-   "speed_mbps": 5.928
-  },
-  {
-   "scheme": "vmess",
-   "host": "173.232.182.87",
-   "port": 11371,
-   "name": "",
-   "latency_ms": 46.1,
-   "speed_mbps": 5.532
-  },
-  {
-   "scheme": "vmess",
-   "host": "157.254.251.6",
-   "port": 11371,
-   "name": "🇺🇸 美国 | USA 19",
-   "latency_ms": 58.6,
-   "speed_mbps": 5.395
-  },
-  {
-   "scheme": "ss",
-   "host": "38.68.134.139",
-   "port": 19999,
-   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
-   "latency_ms": 47.0,
-   "speed_mbps": 5.249
-  },
-  {
-   "scheme": "ss",
-   "host": "15.204.106.185",
-   "port": 19999,
-   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
-   "latency_ms": 17.9,
-   "speed_mbps": 5.24
-  },
-  {
-   "scheme": "ss",
-   "host": "167.88.62.42",
-   "port": 19999,
-   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
-   "latency_ms": 46.5,
-   "speed_mbps": 5.04
-  },
-  {
-   "scheme": "ss",
-   "host": "38.121.43.147",
-   "port": 19999,
-   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
-   "latency_ms": 60.5,
-   "speed_mbps": 4.862
-  },
-  {
-   "scheme": "ss",
-   "host": "38.114.121.182",
-   "port": 19999,
-   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
-   "latency_ms": 52.9,
-   "speed_mbps": 4.779
-  },
-  {
-   "scheme": "ss",
-   "host": "38.68.135.229",
-   "port": 19999,
-   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
-   "latency_ms": 46.3,
-   "speed_mbps": 4.597
+   "latency_ms": 26.7,
+   "speed_mbps": 18.58
   },
   {
    "scheme": "ss",
    "host": "76.9.109.18",
    "port": 19999,
    "name": "🇺🇸 美国 联合航空通信网络(北部通用)",
-   "latency_ms": 43.6,
-   "speed_mbps": 4.275
+   "latency_ms": 34.8,
+   "speed_mbps": 18.554
   },
   {
    "scheme": "ss",
-   "host": "167.88.62.4",
+   "host": "167.88.62.120",
    "port": 19999,
    "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
-   "latency_ms": 46.1,
-   "speed_mbps": 4.122
+   "latency_ms": 27.5,
+   "speed_mbps": 18.282
   },
   {
    "scheme": "ss",
-   "host": "38.114.121.145",
+   "host": "38.114.121.182",
    "port": 19999,
    "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
-   "latency_ms": 53.2,
-   "speed_mbps": 3.909
+   "latency_ms": 21.2,
+   "speed_mbps": 18.222
+  },
+  {
+   "scheme": "ss",
+   "host": "162.251.60.26",
+   "port": 19999,
+   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
+   "latency_ms": 28.9,
+   "speed_mbps": 17.99
   },
   {
    "scheme": "ss",
    "host": "139.64.165.174",
    "port": 19999,
    "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
-   "latency_ms": 43.8,
-   "speed_mbps": 3.044
+   "latency_ms": 26.7,
+   "speed_mbps": 17.975
   },
   {
    "scheme": "ss",
-   "host": "38.68.134.228",
+   "host": "167.88.62.4",
    "port": 19999,
    "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
-   "latency_ms": 48.7,
-   "speed_mbps": 1.509
+   "latency_ms": 30.2,
+   "speed_mbps": 17.75
+  },
+  {
+   "scheme": "ss",
+   "host": "38.83.113.67",
+   "port": 19999,
+   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
+   "latency_ms": 26.7,
+   "speed_mbps": 17.351
+  },
+  {
+   "scheme": "ss",
+   "host": "216.106.178.79",
+   "port": 19999,
+   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
+   "latency_ms": 24.0,
+   "speed_mbps": 17.211
+  },
+  {
+   "scheme": "ss",
+   "host": "216.152.155.240",
+   "port": 19999,
+   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
+   "latency_ms": 29.9,
+   "speed_mbps": 16.98
+  },
+  {
+   "scheme": "ss",
+   "host": "216.106.176.197",
+   "port": 19999,
+   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
+   "latency_ms": 28.8,
+   "speed_mbps": 16.889
+  },
+  {
+   "scheme": "ss",
+   "host": "38.99.82.160",
+   "port": 19999,
+   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
+   "latency_ms": 26.4,
+   "speed_mbps": 15.996
+  },
+  {
+   "scheme": "ss",
+   "host": "38.114.121.171",
+   "port": 19999,
+   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
+   "latency_ms": 23.9,
+   "speed_mbps": 15.71
+  },
+  {
+   "scheme": "ss",
+   "host": "76.9.109.63",
+   "port": 19999,
+   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
+   "latency_ms": 25.7,
+   "speed_mbps": 15.531
+  },
+  {
+   "scheme": "ss",
+   "host": "173.232.182.36",
+   "port": 19999,
+   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
+   "latency_ms": 26.8,
+   "speed_mbps": 15.425
   },
   {
    "scheme": "ss",
    "host": "38.68.134.65",
    "port": 19999,
    "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
-   "latency_ms": 47.7,
-   "speed_mbps": 1.453
+   "latency_ms": 25.6,
+   "speed_mbps": 15.016
+  },
+  {
+   "scheme": "ss",
+   "host": "216.152.155.204",
+   "port": 19999,
+   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
+   "latency_ms": 22.4,
+   "speed_mbps": 14.777
+  },
+  {
+   "scheme": "ss",
+   "host": "139.64.164.103",
+   "port": 19999,
+   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
+   "latency_ms": 28.2,
+   "speed_mbps": 14.745
+  },
+  {
+   "scheme": "ss",
+   "host": "67.220.95.130",
+   "port": 19999,
+   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
+   "latency_ms": 23.7,
+   "speed_mbps": 14.705
+  },
+  {
+   "scheme": "ss",
+   "host": "38.121.43.37",
+   "port": 19999,
+   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
+   "latency_ms": 29.9,
+   "speed_mbps": 13.726
+  },
+  {
+   "scheme": "ss",
+   "host": "173.232.182.90",
+   "port": 19999,
+   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
+   "latency_ms": 26.2,
+   "speed_mbps": 13.617
+  },
+  {
+   "scheme": "ss",
+   "host": "172.111.36.89",
+   "port": 19999,
+   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
+   "latency_ms": 31.2,
+   "speed_mbps": 13.579
+  },
+  {
+   "scheme": "ss",
+   "host": "38.68.134.239",
+   "port": 19999,
+   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
+   "latency_ms": 26.5,
+   "speed_mbps": 13.549
+  },
+  {
+   "scheme": "ss",
+   "host": "38.121.43.48",
+   "port": 19999,
+   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
+   "latency_ms": 31.3,
+   "speed_mbps": 13.44
+  },
+  {
+   "scheme": "ss",
+   "host": "68.67.199.234",
+   "port": 19999,
+   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
+   "latency_ms": 28.9,
+   "speed_mbps": 13.228
+  },
+  {
+   "scheme": "ss",
+   "host": "216.106.178.230",
+   "port": 19999,
+   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
+   "latency_ms": 24.6,
+   "speed_mbps": 13.213
+  },
+  {
+   "scheme": "ss",
+   "host": "68.67.199.216",
+   "port": 19999,
+   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
+   "latency_ms": 32.5,
+   "speed_mbps": 13.143
+  },
+  {
+   "scheme": "ss",
+   "host": "68.67.199.45",
+   "port": 19999,
+   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
+   "latency_ms": 31.5,
+   "speed_mbps": 12.917
+  },
+  {
+   "scheme": "ss",
+   "host": "172.111.36.238",
+   "port": 19999,
+   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
+   "latency_ms": 29.9,
+   "speed_mbps": 12.87
+  },
+  {
+   "scheme": "ss",
+   "host": "38.83.114.97",
+   "port": 19999,
+   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
+   "latency_ms": 33.3,
+   "speed_mbps": 12.818
+  },
+  {
+   "scheme": "ss",
+   "host": "38.121.43.208",
+   "port": 19999,
+   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
+   "latency_ms": 32.0,
+   "speed_mbps": 12.81
+  },
+  {
+   "scheme": "ss",
+   "host": "167.88.63.50",
+   "port": 19999,
+   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
+   "latency_ms": 32.3,
+   "speed_mbps": 12.803
   },
   {
    "scheme": "vmess",
-   "host": "45.43.206.123",
+   "host": "64.50.179.6",
    "port": 11371,
-   "name": "",
-   "latency_ms": 35.4,
-   "speed_mbps": 1.173
+   "name": "🇺🇸 美国 | USA 4",
+   "latency_ms": 27.8,
+   "speed_mbps": 12.764
+  },
+  {
+   "scheme": "ss",
+   "host": "38.121.43.139",
+   "port": 19999,
+   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
+   "latency_ms": 31.4,
+   "speed_mbps": 12.719
+  },
+  {
+   "scheme": "ss",
+   "host": "66.163.123.20",
+   "port": 19999,
+   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
+   "latency_ms": 26.3,
+   "speed_mbps": 12.668
+  },
+  {
+   "scheme": "ss",
+   "host": "172.111.36.9",
+   "port": 19999,
+   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
+   "latency_ms": 32.4,
+   "speed_mbps": 12.55
+  },
+  {
+   "scheme": "ss",
+   "host": "38.83.114.98",
+   "port": 19999,
+   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
+   "latency_ms": 34.4,
+   "speed_mbps": 12.515
+  },
+  {
+   "scheme": "ss",
+   "host": "172.111.36.222",
+   "port": 19999,
+   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
+   "latency_ms": 31.7,
+   "speed_mbps": 12.471
+  },
+  {
+   "scheme": "ss",
+   "host": "172.111.36.159",
+   "port": 19999,
+   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
+   "latency_ms": 33.2,
+   "speed_mbps": 12.412
+  },
+  {
+   "scheme": "ss",
+   "host": "38.22.17.94",
+   "port": 19999,
+   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
+   "latency_ms": 31.2,
+   "speed_mbps": 12.315
+  },
+  {
+   "scheme": "ss",
+   "host": "38.114.121.2",
+   "port": 19999,
+   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
+   "latency_ms": 22.7,
+   "speed_mbps": 12.243
+  },
+  {
+   "scheme": "ss",
+   "host": "162.251.60.117",
+   "port": 19999,
+   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
+   "latency_ms": 29.6,
+   "speed_mbps": 12.174
+  },
+  {
+   "scheme": "ss",
+   "host": "139.64.164.90",
+   "port": 19999,
+   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
+   "latency_ms": 27.5,
+   "speed_mbps": 12.14
+  },
+  {
+   "scheme": "ss",
+   "host": "38.114.121.145",
+   "port": 19999,
+   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
+   "latency_ms": 23.7,
+   "speed_mbps": 11.979
+  },
+  {
+   "scheme": "ss",
+   "host": "38.83.114.39",
+   "port": 19999,
+   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
+   "latency_ms": 33.2,
+   "speed_mbps": 11.975
+  },
+  {
+   "scheme": "ss",
+   "host": "68.67.199.36",
+   "port": 19999,
+   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
+   "latency_ms": 32.6,
+   "speed_mbps": 11.941
+  },
+  {
+   "scheme": "ss",
+   "host": "38.83.114.104",
+   "port": 19999,
+   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
+   "latency_ms": 33.1,
+   "speed_mbps": 11.87
+  },
+  {
+   "scheme": "ss",
+   "host": "38.83.114.26",
+   "port": 19999,
+   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
+   "latency_ms": 32.5,
+   "speed_mbps": 11.839
+  },
+  {
+   "scheme": "ss",
+   "host": "38.91.101.15",
+   "port": 19999,
+   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
+   "latency_ms": 24.6,
+   "speed_mbps": 11.559
+  },
+  {
+   "scheme": "ss",
+   "host": "67.220.85.45",
+   "port": 19999,
+   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
+   "latency_ms": 26.0,
+   "speed_mbps": 11.468
+  },
+  {
+   "scheme": "ss",
+   "host": "38.107.226.39",
+   "port": 19999,
+   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
+   "latency_ms": 30.8,
+   "speed_mbps": 11.421
+  },
+  {
+   "scheme": "ss",
+   "host": "167.88.62.39",
+   "port": 19999,
+   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
+   "latency_ms": 28.6,
+   "speed_mbps": 11.077
+  },
+  {
+   "scheme": "ss",
+   "host": "38.107.226.46",
+   "port": 19999,
+   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
+   "latency_ms": 23.4,
+   "speed_mbps": 10.69
+  },
+  {
+   "scheme": "ss",
+   "host": "149.88.105.198",
+   "port": 19999,
+   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
+   "latency_ms": 34.1,
+   "speed_mbps": 10.6
+  },
+  {
+   "scheme": "vmess",
+   "host": "162.251.62.27",
+   "port": 1270,
+   "name": "🇺🇸 美国 | USA 11",
+   "latency_ms": 33.7,
+   "speed_mbps": 10.34
+  },
+  {
+   "scheme": "ss",
+   "host": "67.220.85.175",
+   "port": 19999,
+   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
+   "latency_ms": 30.4,
+   "speed_mbps": 9.666
+  },
+  {
+   "scheme": "ss",
+   "host": "38.22.17.112",
+   "port": 19999,
+   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
+   "latency_ms": 29.6,
+   "speed_mbps": 9.558
+  },
+  {
+   "scheme": "ss",
+   "host": "67.220.85.159",
+   "port": 19999,
+   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
+   "latency_ms": 25.7,
+   "speed_mbps": 9.419
+  },
+  {
+   "scheme": "ss",
+   "host": "167.88.62.121",
+   "port": 19999,
+   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
+   "latency_ms": 27.0,
+   "speed_mbps": 9.281
+  },
+  {
+   "scheme": "ss",
+   "host": "38.121.43.82",
+   "port": 19999,
+   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
+   "latency_ms": 33.9,
+   "speed_mbps": 9.198
+  },
+  {
+   "scheme": "ss",
+   "host": "38.99.82.48",
+   "port": 19999,
+   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
+   "latency_ms": 25.8,
+   "speed_mbps": 8.865
+  },
+  {
+   "scheme": "vmess",
+   "host": "38.91.101.71",
+   "port": 1270,
+   "name": "🇺🇸 美国 | USA 15",
+   "latency_ms": 20.0,
+   "speed_mbps": 8.846
+  },
+  {
+   "scheme": "ss",
+   "host": "38.86.135.243",
+   "port": 19999,
+   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
+   "latency_ms": 30.7,
+   "speed_mbps": 8.722
+  },
+  {
+   "scheme": "ss",
+   "host": "38.114.121.185",
+   "port": 19999,
+   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
+   "latency_ms": 21.0,
+   "speed_mbps": 8.721
+  },
+  {
+   "scheme": "ss",
+   "host": "38.114.121.31",
+   "port": 19999,
+   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
+   "latency_ms": 19.6,
+   "speed_mbps": 8.664
+  },
+  {
+   "scheme": "ss",
+   "host": "38.91.101.150",
+   "port": 19999,
+   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
+   "latency_ms": 25.7,
+   "speed_mbps": 8.249
+  },
+  {
+   "scheme": "ss",
+   "host": "38.68.134.64",
+   "port": 19999,
+   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
+   "latency_ms": 26.1,
+   "speed_mbps": 8.085
+  },
+  {
+   "scheme": "ss",
+   "host": "38.68.134.131",
+   "port": 19999,
+   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
+   "latency_ms": 26.6,
+   "speed_mbps": 7.55
+  },
+  {
+   "scheme": "ss",
+   "host": "38.121.43.112",
+   "port": 19999,
+   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
+   "latency_ms": 32.6,
+   "speed_mbps": 7.464
+  },
+  {
+   "scheme": "ss",
+   "host": "167.88.62.67",
+   "port": 19999,
+   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
+   "latency_ms": 26.0,
+   "speed_mbps": 7.362
+  },
+  {
+   "scheme": "ss",
+   "host": "38.121.43.165",
+   "port": 19999,
+   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
+   "latency_ms": 33.1,
+   "speed_mbps": 7.067
+  },
+  {
+   "scheme": "vmess",
+   "host": "142.202.48.52",
+   "port": 1270,
+   "name": "🇺🇸 美国 | USA 14",
+   "latency_ms": 20.5,
+   "speed_mbps": 6.678
   },
   {
    "scheme": "ss",
    "host": "216.152.155.211",
    "port": 19999,
    "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
-   "latency_ms": 51.7,
-   "speed_mbps": 0.971
+   "latency_ms": 28.0,
+   "speed_mbps": 6.31
+  },
+  {
+   "scheme": "ss",
+   "host": "38.114.121.53",
+   "port": 19999,
+   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
+   "latency_ms": 24.9,
+   "speed_mbps": 5.74
+  },
+  {
+   "scheme": "ss",
+   "host": "167.88.62.7",
+   "port": 19999,
+   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
+   "latency_ms": 27.9,
+   "speed_mbps": 5.395
+  },
+  {
+   "scheme": "ss",
+   "host": "216.106.176.109",
+   "port": 19999,
+   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
+   "latency_ms": 26.0,
+   "speed_mbps": 4.461
+  },
+  {
+   "scheme": "ss",
+   "host": "38.91.100.224",
+   "port": 19999,
+   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
+   "latency_ms": 25.0,
+   "speed_mbps": 4.198
+  },
+  {
+   "scheme": "ss",
+   "host": "38.99.82.131",
+   "port": 19999,
+   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
+   "latency_ms": 25.6,
+   "speed_mbps": 3.902
+  },
+  {
+   "scheme": "ss",
+   "host": "38.91.101.116",
+   "port": 19999,
+   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
+   "latency_ms": 26.1,
+   "speed_mbps": 3.855
+  },
+  {
+   "scheme": "ss",
+   "host": "38.86.135.127",
+   "port": 19999,
+   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
+   "latency_ms": 28.2,
+   "speed_mbps": 3.261
+  },
+  {
+   "scheme": "ss",
+   "host": "216.106.178.233",
+   "port": 19999,
+   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
+   "latency_ms": 26.2,
+   "speed_mbps": 3.188
+  },
+  {
+   "scheme": "vmess",
+   "host": "172.111.38.55",
+   "port": 1270,
+   "name": "🇺🇸 美国 | USA 9",
+   "latency_ms": 17.3,
+   "speed_mbps": 2.75
+  },
+  {
+   "scheme": "ss",
+   "host": "38.68.134.139",
+   "port": 19999,
+   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
+   "latency_ms": 26.1,
+   "speed_mbps": 2.616
+  },
+  {
+   "scheme": "ss",
+   "host": "216.106.178.224",
+   "port": 19999,
+   "name": "🇺🇸 US美国(mibei77.com 米贝节点分享)",
+   "latency_ms": 30.4,
+   "speed_mbps": 1.609
   }
  ]
 }
