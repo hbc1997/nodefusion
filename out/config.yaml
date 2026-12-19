@@ -1,5 +1,5 @@
-# nodefusion  generated 2026-12-19 05:08:53 UTC
-# alive: 64   speed-tested: 64
+# nodefusion  generated 2026-12-19 12:01:38 UTC
+# alive: 67   speed-tested: 67
 mixed-port: 7890
 allow-lan: false
 mode: rule
@@ -19,20 +19,6 @@ dns:
 proxies:
   - name: "🇬🇧 GB英国(mibei77.com 米贝节点分享)"
     type: ss
-    server: "172.111.38.151"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇬🇧 GB英国(mibei77.com 米贝节点分享)-1"
-    type: ss
-    server: "172.111.38.103"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇬🇧 GB英国(mibei77.com 米贝节点分享)-2"
-    type: ss
     server: "23.154.136.117"
     port: 19999
     cipher: "aes-256-gcm"
@@ -40,42 +26,35 @@ proxies:
     udp: true
   - name: "🇺🇸 US美国(mibei77.com 米贝节点分享)"
     type: ss
-    server: "31.56.102.18"
+    server: "67.220.85.159"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇺🇸 US美国(mibei77.com 米贝节点分享)-1"
     type: ss
-    server: "31.56.102.27"
+    server: "31.56.102.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇬🇧 GB英国(mibei77.com 米贝节点分享)-1"
+    type: ss
+    server: "23.175.145.21"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇺🇸 US美国(mibei77.com 米贝节点分享)-2"
     type: ss
-    server: "31.56.102.36"
+    server: "40.27.216.9"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇨🇦 CA加拿大(mibei77.com 米贝节点分享)"
     type: ss
-    server: "178.93.212.234"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇨🇦 CA加拿大(mibei77.com 米贝节点分享)-1"
-    type: ss
-    server: "178.93.212.144"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇺🇦 乌克兰(mibei77.com 米贝节点分享)"
-    type: ss
-    server: "178.93.212.225"
+    server: "178.93.212.45"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -87,37 +66,70 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇨🇦 CA加拿大(mibei77.com 米贝节点分享)-2"
+  - name: "40.27.216.45:19999"
+    type: ss
+    server: "40.27.216.45"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇨🇦 CA加拿大(mibei77.com 米贝节点分享)-1"
     type: ss
     server: "178.93.212.171"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇺🇸 US美国(mibei77.com 米贝节点分享)-4"
+  - name: "🇺🇦 乌克兰(mibei77.com 米贝节点分享)"
     type: ss
-    server: "40.27.216.9"
+    server: "178.93.212.189"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇨🇦 CA加拿大(mibei77.com 米贝节点分享)-3"
+  - name: "🇬🇧 GB英国(mibei77.com 米贝节点分享)-2"
     type: ss
-    server: "178.93.212.81"
+    server: "169.197.141.213"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇺🇸 US美国(mibei77.com 米贝节点分享)-4"
+    type: ss
+    server: "140.150.199.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇺🇸 美国 | USA 11"
+    type: vmess
+    server: "38.91.100.98"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "🇬🇧 GB英国(mibei77.com 米贝节点分享)-3"
+    type: ss
+    server: "62.169.132.9"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇺🇸 US美国(mibei77.com 米贝节点分享)-5"
     type: ss
-    server: "40.27.216.63"
+    server: "185.155.103.9"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇬🇧 GB英国(mibei77.com 米贝节点分享)-3"
+  - name: "🇸🇪 瑞典(mibei77.com 米贝节点分享)"
     type: ss
-    server: "62.169.132.9"
+    server: "140.150.199.50"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -129,210 +141,9 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇺🇸 美国 | USA 4"
-    type: vmess
-    server: "64.50.179.6"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    network: tcp
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: true
-    udp: true
-  - name: "🇨🇿 捷克(mibei77.com 米贝节点分享)"
+  - name: "🇨🇦 CA加拿大(mibei77.com 米贝节点分享)-2"
     type: ss
-    server: "79.127.248.74"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "40.27.216.45:19999"
-    type: ss
-    server: "40.27.216.45"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇺🇸 US美国(mibei77.com 米贝节点分享)-7"
-    type: ss
-    server: "140.150.199.18"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇨🇦 CA加拿大(mibei77.com 米贝节点分享)-4"
-    type: ss
-    server: "178.93.212.45"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "45.129.133.208:1270"
-    type: vmess
-    server: "45.129.133.208"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    network: tcp
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: true
-    udp: true
-  - name: "🇺🇸 美国 | USA 5"
-    type: vmess
-    server: "40.27.216.26"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    network: tcp
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: true
-    udp: true
-  - name: "🇺🇸 美国 | USA 15"
-    type: vmess
-    server: "38.91.101.71"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    network: tcp
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: true
-    udp: true
-  - name: "🇺🇸 美国 | USA 13"
-    type: vmess
-    server: "173.232.182.168"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    network: tcp
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: true
-    udp: true
-  - name: "🇺🇸 US美国(mibei77.com 米贝节点分享)-8"
-    type: ss
-    server: "76.9.109.81"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇺🇸 美国 | USA 16"
-    type: vmess
-    server: "193.151.161.15"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    network: tcp
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: true
-    udp: true
-  - name: "🇺🇸 US美国(mibei77.com 米贝节点分享)-9"
-    type: ss
-    server: "76.9.109.18"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇬🇧 GB英国(mibei77.com 米贝节点分享)-4"
-    type: ss
-    server: "169.197.141.29"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇺🇸 US美国(mibei77.com 米贝节点分享)-10"
-    type: ss
-    server: "140.150.199.42"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇺🇦 乌克兰(mibei77.com 米贝节点分享)-1"
-    type: ss
-    server: "178.93.212.189"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇺🇸 US美国(mibei77.com 米贝节点分享)-11"
-    type: ss
-    server: "76.9.109.72"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇺🇸 US美国(mibei77.com 米贝节点分享)-12"
-    type: ss
-    server: "38.86.135.112"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇺🇸 US美国(mibei77.com 米贝节点分享)-13"
-    type: ss
-    server: "76.9.109.9"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇺🇸 US美国(mibei77.com 米贝节点分享)-14"
-    type: ss
-    server: "76.9.109.54"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇺🇸 US美国(mibei77.com 米贝节点分享)-15"
-    type: ss
-    server: "67.220.85.159"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇺🇸 美国 | USA 11"
-    type: vmess
-    server: "162.251.62.27"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    network: tcp
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: true
-    udp: true
-  - name: "🇺🇸 US美国(mibei77.com 米贝节点分享)-16"
-    type: ss
-    server: "40.27.216.54"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "68.67.199.222:11371"
-    type: vmess
-    server: "68.67.199.222"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    network: tcp
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: true
-    udp: true
-  - name: "🇸🇪 瑞典(mibei77.com 米贝节点分享)"
-    type: ss
-    server: "140.150.199.50"
+    server: "178.93.212.81"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -349,31 +160,12 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: true
     udp: true
-  - name: "151.242.20.36:19999"
+  - name: "🇬🇧 GB英国(mibei77.com 米贝节点分享)-4"
     type: ss
-    server: "151.242.20.36"
+    server: "172.111.38.103"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇺🇸 美国 联合航空通信网络(北部通用)"
-    type: ss
-    server: "76.9.109.63"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "45.43.192.24:11371"
-    type: vmess
-    server: "45.43.192.24"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    network: tcp
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: true
     udp: true
   - name: "173.232.182.143:1270"
     type: vmess
@@ -387,10 +179,10 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: true
     udp: true
-  - name: "🇺🇸 美国 | USA 23"
+  - name: "🇺🇸 美国 | USA 16"
     type: vmess
-    server: "45.43.206.125"
-    port: 1270
+    server: "193.151.161.15"
+    port: 11371
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
     cipher: "auto"
@@ -399,17 +191,17 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: true
     udp: true
-  - name: "🇺🇸 US美国(mibei77.com 米贝节点分享)-17"
+  - name: "🇺🇸 US美国(mibei77.com 米贝节点分享)-7"
     type: ss
-    server: "79.110.53.42"
+    server: "66.185.30.186"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇺🇸 美国 | USA 14"
+  - name: "68.67.199.222:11371"
     type: vmess
-    server: "142.202.48.52"
-    port: 1270
+    server: "68.67.199.222"
+    port: 11371
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
     cipher: "auto"
@@ -418,36 +210,16 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: true
     udp: true
-  - name: "169.197.140.219:1270"
-    type: vmess
-    server: "169.197.140.219"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    network: tcp
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: true
-    udp: true
-  - name: "🇺🇸 US美国(mibei77.com 米贝节点分享)-18"
+  - name: "68.67.199.225:19999"
     type: ss
-    server: "23.175.145.150"
+    server: "68.67.199.225"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "美国_1219034595"
-    type: hysteria2
-    server: "129.153.202.120"
-    port: 443
-    password: "7afc60e328294e377a62701d4678e4d0"
-    sni: "www.bing.com"
-    skip-cert-verify: true
-    udp: true
-  - name: "🇺🇸 美国 | USA 11-1"
+  - name: "🇺🇸 美国 | USA 5"
     type: vmess
-    server: "38.91.100.98"
+    server: "40.27.216.26"
     port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
@@ -456,6 +228,123 @@ proxies:
     tls: true
     servername: "xmfhlpy.com"
     skip-cert-verify: true
+    udp: true
+  - name: "🇺🇸 US美国(mibei77.com 米贝节点分享)-8"
+    type: ss
+    server: "40.27.216.54"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇺🇸 US美国(mibei77.com 米贝节点分享)-9"
+    type: ss
+    server: "140.150.199.42"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇺🇦 乌克兰(mibei77.com 米贝节点分享)-1"
+    type: ss
+    server: "178.93.212.225"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇬🇧 GB英国(mibei77.com 米贝节点分享)-5"
+    type: ss
+    server: "169.197.141.29"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇺🇸 美国 联合航空通信网络(北部通用)"
+    type: ss
+    server: "76.9.109.63"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇺🇸 US美国(mibei77.com 米贝节点分享)-10"
+    type: ss
+    server: "31.56.102.36"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇺🇸 US美国(mibei77.com 米贝节点分享)-11"
+    type: ss
+    server: "40.27.216.63"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇺🇸 US美国(mibei77.com 米贝节点分享)-12"
+    type: ss
+    server: "76.9.109.54"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇺🇸 US美国(mibei77.com 米贝节点分享)-13"
+    type: ss
+    server: "76.9.109.72"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇺🇸 美国 | USA 10"
+    type: vmess
+    server: "76.9.109.6"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "🇺🇸 US美国(mibei77.com 米贝节点分享)-14"
+    type: ss
+    server: "76.9.109.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇺🇸 US美国(mibei77.com 米贝节点分享)-15"
+    type: ss
+    server: "76.9.109.81"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇨🇦 CA加拿大(mibei77.com 米贝节点分享)-3"
+    type: ss
+    server: "178.93.212.234"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇺🇸 US美国(mibei77.com 米贝节点分享)-16"
+    type: ss
+    server: "76.9.109.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "76.9.109.45:19999"
+    type: ss
+    server: "76.9.109.45"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇨🇦 CA加拿大(mibei77.com 米贝节点分享)-4"
+    type: ss
+    server: "178.93.212.144"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "45.86.48.6:11371"
     type: vmess
@@ -469,22 +358,151 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: true
     udp: true
-  - name: "🇬🇧 GB英国(mibei77.com 米贝节点分享)-5"
+  - name: "🇺🇸 美国 | USA 12"
+    type: vmess
+    server: "173.232.182.179"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "🇲🇽 墨西哥 | MEX"
+    type: vmess
+    server: "151.242.20.15"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "🇺🇸 US美国(mibei77.com 米贝节点分享)-17"
     type: ss
-    server: "169.197.141.213"
+    server: "84.20.18.99"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "美国_1219034614"
+  - name: "🇺🇸 US美国(mibei77.com 米贝节点分享)-18"
+    type: ss
+    server: "40.27.216.81"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇺🇸 美国 | USA 23"
+    type: vmess
+    server: "45.43.206.125"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "🇺🇸 美国 | USA 14"
+    type: vmess
+    server: "45.43.206.89"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "45.43.192.24:11371"
+    type: vmess
+    server: "45.43.192.24"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "🇺🇸 美国 | USA 2"
+    type: vmess
+    server: "68.67.199.197"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "151.242.20.36:19999"
+    type: ss
+    server: "151.242.20.36"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇺🇸 美国 | USA 8"
+    type: vmess
+    server: "95.215.201.8"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "🇬🇧 英国 | GBR 3"
+    type: vmess
+    server: "176.126.194.6"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "🇩🇰 丹麦(mibei77.com 米贝节点分享)"
+    type: ss
+    server: "158.173.6.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "169.197.140.219:1270"
+    type: vmess
+    server: "169.197.140.219"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "美国_1219114616"
     type: hysteria2
-    server: "129.146.93.145"
+    server: "129.153.202.120"
     port: 443
-    password: "2621ab20b7e37eedec887eb440063566"
+    password: "7afc60e328294e377a62701d4678e4d0"
     sni: "www.bing.com"
     skip-cert-verify: true
     udp: true
-  - name: "美国_1219034475"
+  - name: "美国_1219114520"
     type: hysteria2
     server: "129.153.220.80"
     port: 443
@@ -492,26 +510,50 @@ proxies:
     sni: "www.bing.com"
     skip-cert-verify: true
     udp: true
+  - name: "🇬🇧 GB英国(mibei77.com 米贝节点分享)-6"
+    type: ss
+    server: "172.111.38.151"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇺🇸 美国 | USA 13"
+    type: vmess
+    server: "173.232.182.168"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+    udp: true
   - name: "🇺🇸 US美国(mibei77.com 米贝节点分享)-19"
     type: ss
-    server: "84.20.18.99"
+    server: "79.110.53.42"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇺🇸 US美国(mibei77.com 米贝节点分享)-20"
     type: ss
-    server: "40.27.216.81"
+    server: "23.175.145.150"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "76.9.109.45:19999"
-    type: ss
-    server: "76.9.109.45"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "45.129.133.208:1270"
+    type: vmess
+    server: "45.129.133.208"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
     udp: true
   - name: "🇨🇦 CA加拿大(mibei77.com 米贝节点分享)-5"
     type: ss
@@ -522,28 +564,21 @@ proxies:
     udp: true
   - name: "🇺🇸 US美国(mibei77.com 米贝节点分享)-21"
     type: ss
-    server: "66.185.30.186"
+    server: "38.86.135.112"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇺🇸 US美国(mibei77.com 米贝节点分享)-22"
     type: ss
-    server: "185.155.103.9"
+    server: "31.56.102.27"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇬🇧 GB英国(mibei77.com 米贝节点分享)-6"
+  - name: "🇨🇿 捷克(mibei77.com 米贝节点分享)"
     type: ss
-    server: "23.175.145.21"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "68.67.199.225:19999"
-    type: ss
-    server: "68.67.199.225"
+    server: "79.127.248.74"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -555,69 +590,72 @@ proxy-groups:
     proxies:
       - AUTO
       - "🇬🇧 GB英国(mibei77.com 米贝节点分享)"
-      - "🇬🇧 GB英国(mibei77.com 米贝节点分享)-1"
-      - "🇬🇧 GB英国(mibei77.com 米贝节点分享)-2"
       - "🇺🇸 US美国(mibei77.com 米贝节点分享)"
       - "🇺🇸 US美国(mibei77.com 米贝节点分享)-1"
+      - "🇬🇧 GB英国(mibei77.com 米贝节点分享)-1"
       - "🇺🇸 US美国(mibei77.com 米贝节点分享)-2"
       - "🇨🇦 CA加拿大(mibei77.com 米贝节点分享)"
+      - "🇺🇸 US美国(mibei77.com 米贝节点分享)-3"
+      - "40.27.216.45:19999"
       - "🇨🇦 CA加拿大(mibei77.com 米贝节点分享)-1"
       - "🇺🇦 乌克兰(mibei77.com 米贝节点分享)"
-      - "🇺🇸 US美国(mibei77.com 米贝节点分享)-3"
-      - "🇨🇦 CA加拿大(mibei77.com 米贝节点分享)-2"
+      - "🇬🇧 GB英国(mibei77.com 米贝节点分享)-2"
       - "🇺🇸 US美国(mibei77.com 米贝节点分享)-4"
-      - "🇨🇦 CA加拿大(mibei77.com 米贝节点分享)-3"
-      - "🇺🇸 US美国(mibei77.com 米贝节点分享)-5"
+      - "🇺🇸 美国 | USA 11"
       - "🇬🇧 GB英国(mibei77.com 米贝节点分享)-3"
+      - "🇺🇸 US美国(mibei77.com 米贝节点分享)-5"
+      - "🇸🇪 瑞典(mibei77.com 米贝节点分享)"
       - "🇺🇸 US美国(mibei77.com 米贝节点分享)-6"
-      - "🇺🇸 美国 | USA 4"
-      - "🇨🇿 捷克(mibei77.com 米贝节点分享)"
-      - "40.27.216.45:19999"
-      - "🇺🇸 US美国(mibei77.com 米贝节点分享)-7"
-      - "🇨🇦 CA加拿大(mibei77.com 米贝节点分享)-4"
-      - "45.129.133.208:1270"
-      - "🇺🇸 美国 | USA 5"
-      - "🇺🇸 美国 | USA 15"
-      - "🇺🇸 美国 | USA 13"
-      - "🇺🇸 US美国(mibei77.com 米贝节点分享)-8"
-      - "🇺🇸 美国 | USA 16"
-      - "🇺🇸 US美国(mibei77.com 米贝节点分享)-9"
+      - "🇨🇦 CA加拿大(mibei77.com 米贝节点分享)-2"
+      - "🇺🇸 美国 | USA 6"
       - "🇬🇧 GB英国(mibei77.com 米贝节点分享)-4"
-      - "🇺🇸 US美国(mibei77.com 米贝节点分享)-10"
+      - "173.232.182.143:1270"
+      - "🇺🇸 美国 | USA 16"
+      - "🇺🇸 US美国(mibei77.com 米贝节点分享)-7"
+      - "68.67.199.222:11371"
+      - "68.67.199.225:19999"
+      - "🇺🇸 美国 | USA 5"
+      - "🇺🇸 US美国(mibei77.com 米贝节点分享)-8"
+      - "🇺🇸 US美国(mibei77.com 米贝节点分享)-9"
       - "🇺🇦 乌克兰(mibei77.com 米贝节点分享)-1"
+      - "🇬🇧 GB英国(mibei77.com 米贝节点分享)-5"
+      - "🇺🇸 美国 联合航空通信网络(北部通用)"
+      - "🇺🇸 US美国(mibei77.com 米贝节点分享)-10"
       - "🇺🇸 US美国(mibei77.com 米贝节点分享)-11"
       - "🇺🇸 US美国(mibei77.com 米贝节点分享)-12"
       - "🇺🇸 US美国(mibei77.com 米贝节点分享)-13"
+      - "🇺🇸 美国 | USA 10"
       - "🇺🇸 US美国(mibei77.com 米贝节点分享)-14"
       - "🇺🇸 US美国(mibei77.com 米贝节点分享)-15"
-      - "🇺🇸 美国 | USA 11"
+      - "🇨🇦 CA加拿大(mibei77.com 米贝节点分享)-3"
       - "🇺🇸 US美国(mibei77.com 米贝节点分享)-16"
-      - "68.67.199.222:11371"
-      - "🇸🇪 瑞典(mibei77.com 米贝节点分享)"
-      - "🇺🇸 美国 | USA 6"
-      - "151.242.20.36:19999"
-      - "🇺🇸 美国 联合航空通信网络(北部通用)"
-      - "45.43.192.24:11371"
-      - "173.232.182.143:1270"
-      - "🇺🇸 美国 | USA 23"
-      - "🇺🇸 US美国(mibei77.com 米贝节点分享)-17"
-      - "🇺🇸 美国 | USA 14"
-      - "169.197.140.219:1270"
-      - "🇺🇸 US美国(mibei77.com 米贝节点分享)-18"
-      - "美国_1219034595"
-      - "🇺🇸 美国 | USA 11-1"
+      - "76.9.109.45:19999"
+      - "🇨🇦 CA加拿大(mibei77.com 米贝节点分享)-4"
       - "45.86.48.6:11371"
-      - "🇬🇧 GB英国(mibei77.com 米贝节点分享)-5"
-      - "美国_1219034614"
-      - "美国_1219034475"
+      - "🇺🇸 美国 | USA 12"
+      - "🇲🇽 墨西哥 | MEX"
+      - "🇺🇸 US美国(mibei77.com 米贝节点分享)-17"
+      - "🇺🇸 US美国(mibei77.com 米贝节点分享)-18"
+      - "🇺🇸 美国 | USA 23"
+      - "🇺🇸 美国 | USA 14"
+      - "45.43.192.24:11371"
+      - "🇺🇸 美国 | USA 2"
+      - "151.242.20.36:19999"
+      - "🇺🇸 美国 | USA 8"
+      - "🇬🇧 英国 | GBR 3"
+      - "🇩🇰 丹麦(mibei77.com 米贝节点分享)"
+      - "169.197.140.219:1270"
+      - "美国_1219114616"
+      - "美国_1219114520"
+      - "🇬🇧 GB英国(mibei77.com 米贝节点分享)-6"
+      - "🇺🇸 美国 | USA 13"
       - "🇺🇸 US美国(mibei77.com 米贝节点分享)-19"
       - "🇺🇸 US美国(mibei77.com 米贝节点分享)-20"
-      - "76.9.109.45:19999"
+      - "45.129.133.208:1270"
       - "🇨🇦 CA加拿大(mibei77.com 米贝节点分享)-5"
       - "🇺🇸 US美国(mibei77.com 米贝节点分享)-21"
       - "🇺🇸 US美国(mibei77.com 米贝节点分享)-22"
-      - "🇬🇧 GB英国(mibei77.com 米贝节点分享)-6"
-      - "68.67.199.225:19999"
+      - "🇨🇿 捷克(mibei77.com 米贝节点分享)"
       - DIRECT
 
   - name: AUTO
@@ -628,69 +666,72 @@ proxy-groups:
     lazy: false
     proxies:
       - "🇬🇧 GB英国(mibei77.com 米贝节点分享)"
-      - "🇬🇧 GB英国(mibei77.com 米贝节点分享)-1"
-      - "🇬🇧 GB英国(mibei77.com 米贝节点分享)-2"
       - "🇺🇸 US美国(mibei77.com 米贝节点分享)"
       - "🇺🇸 US美国(mibei77.com 米贝节点分享)-1"
+      - "🇬🇧 GB英国(mibei77.com 米贝节点分享)-1"
       - "🇺🇸 US美国(mibei77.com 米贝节点分享)-2"
       - "🇨🇦 CA加拿大(mibei77.com 米贝节点分享)"
+      - "🇺🇸 US美国(mibei77.com 米贝节点分享)-3"
+      - "40.27.216.45:19999"
       - "🇨🇦 CA加拿大(mibei77.com 米贝节点分享)-1"
       - "🇺🇦 乌克兰(mibei77.com 米贝节点分享)"
-      - "🇺🇸 US美国(mibei77.com 米贝节点分享)-3"
-      - "🇨🇦 CA加拿大(mibei77.com 米贝节点分享)-2"
+      - "🇬🇧 GB英国(mibei77.com 米贝节点分享)-2"
       - "🇺🇸 US美国(mibei77.com 米贝节点分享)-4"
-      - "🇨🇦 CA加拿大(mibei77.com 米贝节点分享)-3"
-      - "🇺🇸 US美国(mibei77.com 米贝节点分享)-5"
+      - "🇺🇸 美国 | USA 11"
       - "🇬🇧 GB英国(mibei77.com 米贝节点分享)-3"
+      - "🇺🇸 US美国(mibei77.com 米贝节点分享)-5"
+      - "🇸🇪 瑞典(mibei77.com 米贝节点分享)"
       - "🇺🇸 US美国(mibei77.com 米贝节点分享)-6"
-      - "🇺🇸 美国 | USA 4"
-      - "🇨🇿 捷克(mibei77.com 米贝节点分享)"
-      - "40.27.216.45:19999"
-      - "🇺🇸 US美国(mibei77.com 米贝节点分享)-7"
-      - "🇨🇦 CA加拿大(mibei77.com 米贝节点分享)-4"
-      - "45.129.133.208:1270"
-      - "🇺🇸 美国 | USA 5"
-      - "🇺🇸 美国 | USA 15"
-      - "🇺🇸 美国 | USA 13"
-      - "🇺🇸 US美国(mibei77.com 米贝节点分享)-8"
-      - "🇺🇸 美国 | USA 16"
-      - "🇺🇸 US美国(mibei77.com 米贝节点分享)-9"
+      - "🇨🇦 CA加拿大(mibei77.com 米贝节点分享)-2"
+      - "🇺🇸 美国 | USA 6"
       - "🇬🇧 GB英国(mibei77.com 米贝节点分享)-4"
-      - "🇺🇸 US美国(mibei77.com 米贝节点分享)-10"
+      - "173.232.182.143:1270"
+      - "🇺🇸 美国 | USA 16"
+      - "🇺🇸 US美国(mibei77.com 米贝节点分享)-7"
+      - "68.67.199.222:11371"
+      - "68.67.199.225:19999"
+      - "🇺🇸 美国 | USA 5"
+      - "🇺🇸 US美国(mibei77.com 米贝节点分享)-8"
+      - "🇺🇸 US美国(mibei77.com 米贝节点分享)-9"
       - "🇺🇦 乌克兰(mibei77.com 米贝节点分享)-1"
+      - "🇬🇧 GB英国(mibei77.com 米贝节点分享)-5"
+      - "🇺🇸 美国 联合航空通信网络(北部通用)"
+      - "🇺🇸 US美国(mibei77.com 米贝节点分享)-10"
       - "🇺🇸 US美国(mibei77.com 米贝节点分享)-11"
       - "🇺🇸 US美国(mibei77.com 米贝节点分享)-12"
       - "🇺🇸 US美国(mibei77.com 米贝节点分享)-13"
+      - "🇺🇸 美国 | USA 10"
       - "🇺🇸 US美国(mibei77.com 米贝节点分享)-14"
       - "🇺🇸 US美国(mibei77.com 米贝节点分享)-15"
-      - "🇺🇸 美国 | USA 11"
+      - "🇨🇦 CA加拿大(mibei77.com 米贝节点分享)-3"
       - "🇺🇸 US美国(mibei77.com 米贝节点分享)-16"
-      - "68.67.199.222:11371"
-      - "🇸🇪 瑞典(mibei77.com 米贝节点分享)"
-      - "🇺🇸 美国 | USA 6"
-      - "151.242.20.36:19999"
-      - "🇺🇸 美国 联合航空通信网络(北部通用)"
-      - "45.43.192.24:11371"
-      - "173.232.182.143:1270"
-      - "🇺🇸 美国 | USA 23"
-      - "🇺🇸 US美国(mibei77.com 米贝节点分享)-17"
-      - "🇺🇸 美国 | USA 14"
-      - "169.197.140.219:1270"
-      - "🇺🇸 US美国(mibei77.com 米贝节点分享)-18"
-      - "美国_1219034595"
-      - "🇺🇸 美国 | USA 11-1"
+      - "76.9.109.45:19999"
+      - "🇨🇦 CA加拿大(mibei77.com 米贝节点分享)-4"
       - "45.86.48.6:11371"
-      - "🇬🇧 GB英国(mibei77.com 米贝节点分享)-5"
-      - "美国_1219034614"
-      - "美国_1219034475"
+      - "🇺🇸 美国 | USA 12"
+      - "🇲🇽 墨西哥 | MEX"
+      - "🇺🇸 US美国(mibei77.com 米贝节点分享)-17"
+      - "🇺🇸 US美国(mibei77.com 米贝节点分享)-18"
+      - "🇺🇸 美国 | USA 23"
+      - "🇺🇸 美国 | USA 14"
+      - "45.43.192.24:11371"
+      - "🇺🇸 美国 | USA 2"
+      - "151.242.20.36:19999"
+      - "🇺🇸 美国 | USA 8"
+      - "🇬🇧 英国 | GBR 3"
+      - "🇩🇰 丹麦(mibei77.com 米贝节点分享)"
+      - "169.197.140.219:1270"
+      - "美国_1219114616"
+      - "美国_1219114520"
+      - "🇬🇧 GB英国(mibei77.com 米贝节点分享)-6"
+      - "🇺🇸 美国 | USA 13"
       - "🇺🇸 US美国(mibei77.com 米贝节点分享)-19"
       - "🇺🇸 US美国(mibei77.com 米贝节点分享)-20"
-      - "76.9.109.45:19999"
+      - "45.129.133.208:1270"
       - "🇨🇦 CA加拿大(mibei77.com 米贝节点分享)-5"
       - "🇺🇸 US美国(mibei77.com 米贝节点分享)-21"
       - "🇺🇸 US美国(mibei77.com 米贝节点分享)-22"
-      - "🇬🇧 GB英国(mibei77.com 米贝节点分享)-6"
-      - "68.67.199.225:19999"
+      - "🇨🇿 捷克(mibei77.com 米贝节点分享)"
 
 rules:
   - GEOIP,CN,DIRECT
