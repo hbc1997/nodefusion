@@ -1,5 +1,5 @@
-# nodefusion  generated 2026-12-27 05:42:41 UTC
-# alive: 30   speed-tested: 30
+# nodefusion  generated 2026-12-27 13:13:24 UTC
+# alive: 16   speed-tested: 16
 mixed-port: 7890
 allow-lan: false
 mode: rule
@@ -26,26 +26,10 @@ proxies:
     ws-opts:
       path: "/"
     udp: true
-  - name: "146.235.213.231:8443"
-    type: vless
-    server: "146.235.213.231"
-    port: 8443
-    uuid: "1a7bd342-f410-4d08-bd52-124ac97f01df"
-    network: ws
-    ws-opts:
-      path: "/"
-    udp: true
-  - name: "185.116.173.18:19999"
-    type: ss
-    server: "185.116.173.18"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇺🇸 美国 | USA 5"
+  - name: "🇬🇧 英国 | GBR 3"
     type: vmess
-    server: "38.86.135.39"
-    port: 1270
+    server: "176.126.192.15"
+    port: 11371
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
     cipher: "auto"
@@ -54,12 +38,16 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: true
     udp: true
-  - name: "美国3|@ripaojiedian"
-    type: ss
-    server: "188.208.49.18"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "76.9.109.15:11371"
+    type: vmess
+    server: "76.9.109.15"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
     udp: true
   - name: "🇺🇸 美国4|@ripaojiedian"
     type: vmess
@@ -73,19 +61,12 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: true
     udp: true
-  - name: "57.129.131.200:4443"
-    type: vless
-    server: "57.129.131.200"
-    port: 4443
-    uuid: "d300b913-0df9-47f9-a3eb-fec6bb879872"
-    network: tcp
-    udp: true
-  - name: "3.79.185.165:443"
+  - name: "🇺🇸 美国3|@ripaojiedian"
     type: ss
-    server: "3.79.185.165"
-    port: 443
-    cipher: "2022-blake3-chacha20-poly1305"
-    password: "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+    server: "188.208.49.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇸🇬 新加坡|@ripaojiedian 2"
     type: vmess
@@ -99,41 +80,53 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: true
     udp: true
-  - name: "8.211.31.20:443"
+  - name: "🇮🇷 伊朗 V2CROSS.COM"
     type: ss
-    server: "8.211.31.20"
-    port: 443
-    cipher: "2022-blake3-chacha20-poly1305"
-    password: "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
-    udp: true
-  - name: "🇧🇷 巴西(mibei77.com 米贝节点分享)"
-    type: ss
-    server: "151.244.213.54"
+    server: "151.244.213.27"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "168.110.215.172:8443"
-    type: vless
-    server: "168.110.215.172"
-    port: 8443
-    uuid: "00f9eb23-97a7-45c2-84f5-2e977eb61a51"
-    network: ws
-    ws-opts:
-      path: "/"
+  - name: "🇮🇷 伊朗 V2CROSS.COM-1"
+    type: ss
+    server: "151.244.213.45"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "213.35.126.38:443"
-    type: vless
-    server: "213.35.126.38"
-    port: 443
-    uuid: "9744a73b-359d-4524-818d-0935f015692c"
-    network: ws
-    ws-opts:
-      path: "/"
-    udp: true
-  - name: "151.244.213.33:11371"
+  - name: "151.244.213.17:1270"
     type: vmess
-    server: "151.244.213.33"
+    server: "151.244.213.17"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "151.244.213.62:1270"
+    type: vmess
+    server: "151.244.213.62"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
+    udp: true
+  - name: "150.95.109.109:2086"
+    type: vless
+    server: "150.95.109.109"
+    port: 2086
+    uuid: "b83faafc-cbb7-4655-99d4-2c4c39a49d1b"
+    network: tcp
+    udp: true
+  - name: "31.57.98.15:11371"
+    type: vmess
+    server: "31.57.98.15"
     port: 11371
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
@@ -142,14 +135,7 @@ proxies:
     tls: true
     servername: "xmfhlpy.com"
     udp: true
-  - name: "🇮🇷 伊朗 V2CROSS.COM"
-    type: ss
-    server: "151.244.213.45"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "151.244.213.44:1270"
+  - name: "🇧🇷BR_1|2.4MB/s"
     type: vmess
     server: "151.244.213.44"
     port: 1270
@@ -161,115 +147,31 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: true
     udp: true
-  - name: "🇧🇷 巴西(mibei77.com 米贝节点分享)-1"
-    type: ss
-    server: "151.244.213.9"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "sclass-c2.catcat321.com:20003"
-    type: trojan
-    server: "sclass-c2.catcat321.com"
-    port: 20003
-    password: "ca71cf46-cebd-42f1-8c1f-42f60dac6246"
+  - name: "151.244.213.8:1270"
+    type: vmess
+    server: "151.244.213.8"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
     skip-cert-verify: true
     udp: true
-  - name: "🇮🇷 伊朗 V2CROSS.COM-1"
+  - name: "54.246.249.138:443"
     type: ss
-    server: "151.244.213.27"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "防失效github+SubCrawler新加坡_122703001"
-    type: hysteria2
-    server: "66.90.116.144"
-    port: 443
-    password: "ff7af332-575f-4078-b4cc-0c6945a90fa6"
-    sni: "app.streamru30.net"
-    udp: true
-  - name: "203.57.51.177:8443"
-    type: vless
-    server: "203.57.51.177"
-    port: 8443
-    uuid: "cc6d1712-d08a-4462-b468-772f3aa772d9"
-    network: ws
-    ws-opts:
-      path: "/"
-    udp: true
-  - name: "🇬🇧 英国 V2CROSS.COM"
-    type: ss
-    server: "82.153.62.145"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "217.142.185.237:2053"
-    type: vless
-    server: "217.142.185.237"
-    port: 2053
-    uuid: "5c03c190-b7e7-40ee-bdff-df71a1be8e29"
-    network: ws
-    ws-opts:
-      path: "/"
-    udp: true
-  - name: "ov-france1.09vpn.com:80"
-    type: vless
-    server: "ov-france1.09vpn.com"
-    port: 80
-    uuid: "25f86cb1-2140-4085-abcb-c3a0ea7a4be0"
-    network: ws
-    ws-opts:
-      path: "/vless/"
-    udp: true
-  - name: "54.36.209.221:22"
-    type: ss
-    server: "54.36.209.221"
-    port: 22
-    cipher: "chacha20-ietf-poly1305"
-    password: "rvwD6ST56X0IqCVxinkkz7"
-    udp: true
-  - name: "152.69.226.63:25555"
-    type: vless
-    server: "152.69.226.63"
-    port: 25555
-    uuid: "27c5483f-17f4-48ae-9a04-def53d88440d"
-    network: ws
-    ws-opts:
-      path: "/"
-    udp: true
-  - name: "🇩🇪DE_6|2.1MB/s"
-    type: vless
-    server: "37.120.188.7"
-    port: 443
-    uuid: "64e6830d-b8f2-47bf-9cf2-3145daa7d4ff"
-    network: ws
-    ws-opts:
-      path: "/"
-    udp: true
-  - name: "47.245.170.82:443"
-    type: ss
-    server: "47.245.170.82"
+    server: "54.246.249.138"
     port: 443
     cipher: "2022-blake3-chacha20-poly1305"
-    password: "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+    password: "yywAuxulgiNO1T6I2RxtGmRPFATLYHfjg+D9a8PIK20="
     udp: true
-  - name: "95.174.68.188:14430"
-    type: vless
-    server: "95.174.68.188"
-    port: 14430
-    uuid: "965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0"
-    network: ws
-    ws-opts:
-      path: "/vless"
-    udp: true
-  - name: "150.95.109.109:2086"
-    type: vless
-    server: "150.95.109.109"
-    port: 2086
-    uuid: "b83faafc-cbb7-4655-99d4-2c4c39a49d1b"
-    network: tcp
+  - name: "49.51.39.148:443"
+    type: ss
+    server: "49.51.39.148"
+    port: 443
+    cipher: "chacha20-ietf-poly1305"
+    password: "LCvps-199-168-136-193-bak8443"
     udp: true
 
 proxy-groups:
@@ -278,35 +180,21 @@ proxy-groups:
     proxies:
       - AUTO
       - "152.67.255.223:443"
-      - "146.235.213.231:8443"
-      - "185.116.173.18:19999"
-      - "🇺🇸 美国 | USA 5"
-      - "美国3|@ripaojiedian"
+      - "🇬🇧 英国 | GBR 3"
+      - "76.9.109.15:11371"
       - "🇺🇸 美国4|@ripaojiedian"
-      - "57.129.131.200:4443"
-      - "3.79.185.165:443"
+      - "🇺🇸 美国3|@ripaojiedian"
       - "🇸🇬 新加坡|@ripaojiedian 2"
-      - "8.211.31.20:443"
-      - "🇧🇷 巴西(mibei77.com 米贝节点分享)"
-      - "168.110.215.172:8443"
-      - "213.35.126.38:443"
-      - "151.244.213.33:11371"
       - "🇮🇷 伊朗 V2CROSS.COM"
-      - "151.244.213.44:1270"
-      - "🇧🇷 巴西(mibei77.com 米贝节点分享)-1"
-      - "sclass-c2.catcat321.com:20003"
       - "🇮🇷 伊朗 V2CROSS.COM-1"
-      - "防失效github+SubCrawler新加坡_122703001"
-      - "203.57.51.177:8443"
-      - "🇬🇧 英国 V2CROSS.COM"
-      - "217.142.185.237:2053"
-      - "ov-france1.09vpn.com:80"
-      - "54.36.209.221:22"
-      - "152.69.226.63:25555"
-      - "🇩🇪DE_6|2.1MB/s"
-      - "47.245.170.82:443"
-      - "95.174.68.188:14430"
+      - "151.244.213.17:1270"
+      - "151.244.213.62:1270"
       - "150.95.109.109:2086"
+      - "31.57.98.15:11371"
+      - "🇧🇷BR_1|2.4MB/s"
+      - "151.244.213.8:1270"
+      - "54.246.249.138:443"
+      - "49.51.39.148:443"
       - DIRECT
 
   - name: AUTO
@@ -317,35 +205,21 @@ proxy-groups:
     lazy: false
     proxies:
       - "152.67.255.223:443"
-      - "146.235.213.231:8443"
-      - "185.116.173.18:19999"
-      - "🇺🇸 美国 | USA 5"
-      - "美国3|@ripaojiedian"
+      - "🇬🇧 英国 | GBR 3"
+      - "76.9.109.15:11371"
       - "🇺🇸 美国4|@ripaojiedian"
-      - "57.129.131.200:4443"
-      - "3.79.185.165:443"
+      - "🇺🇸 美国3|@ripaojiedian"
       - "🇸🇬 新加坡|@ripaojiedian 2"
-      - "8.211.31.20:443"
-      - "🇧🇷 巴西(mibei77.com 米贝节点分享)"
-      - "168.110.215.172:8443"
-      - "213.35.126.38:443"
-      - "151.244.213.33:11371"
       - "🇮🇷 伊朗 V2CROSS.COM"
-      - "151.244.213.44:1270"
-      - "🇧🇷 巴西(mibei77.com 米贝节点分享)-1"
-      - "sclass-c2.catcat321.com:20003"
       - "🇮🇷 伊朗 V2CROSS.COM-1"
-      - "防失效github+SubCrawler新加坡_122703001"
-      - "203.57.51.177:8443"
-      - "🇬🇧 英国 V2CROSS.COM"
-      - "217.142.185.237:2053"
-      - "ov-france1.09vpn.com:80"
-      - "54.36.209.221:22"
-      - "152.69.226.63:25555"
-      - "🇩🇪DE_6|2.1MB/s"
-      - "47.245.170.82:443"
-      - "95.174.68.188:14430"
+      - "151.244.213.17:1270"
+      - "151.244.213.62:1270"
       - "150.95.109.109:2086"
+      - "31.57.98.15:11371"
+      - "🇧🇷BR_1|2.4MB/s"
+      - "151.244.213.8:1270"
+      - "54.246.249.138:443"
+      - "49.51.39.148:443"
 
 rules:
   - GEOIP,CN,DIRECT

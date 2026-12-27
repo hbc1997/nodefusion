@@ -1,256 +1,144 @@
 {
- "generated_at": "2026-12-27T05:42:41Z",
+ "generated_at": "2026-12-27T13:13:24Z",
  "meta": {
-  "total_parsed": 169,
-  "alive": 30,
-  "alive_rate": 17.8,
-  "probe_ms": 2509,
+  "total_parsed": 190,
+  "alive": 16,
+  "alive_rate": 8.4,
+  "probe_ms": 2513,
   "min_speed_mbps": 0.1,
-  "speed_tested": 30,
-  "elapsed_ms": 52845,
+  "speed_tested": 16,
+  "elapsed_ms": 22023,
   "tls": {}
  },
- "count": 30,
+ "count": 16,
  "nodes": [
   {
    "scheme": "vless",
    "host": "152.67.255.223",
    "port": 443,
    "name": "",
-   "latency_ms": 24.6,
-   "speed_mbps": 17.416
-  },
-  {
-   "scheme": "vless",
-   "host": "146.235.213.231",
-   "port": 8443,
-   "name": "",
-   "latency_ms": 23.0,
-   "speed_mbps": 16.137
-  },
-  {
-   "scheme": "ss",
-   "host": "185.116.173.18",
-   "port": 19999,
-   "name": "",
-   "latency_ms": 32.8,
-   "speed_mbps": 12.607
+   "latency_ms": 6.4,
+   "speed_mbps": 37.522
   },
   {
    "scheme": "vmess",
-   "host": "38.86.135.39",
-   "port": 1270,
-   "name": "🇺🇸 美国 | USA 5",
-   "latency_ms": 60.7,
-   "speed_mbps": 6.837
+   "host": "176.126.192.15",
+   "port": 11371,
+   "name": "🇬🇧 英国 | GBR 3",
+   "latency_ms": 9.5,
+   "speed_mbps": 27.248
   },
   {
-   "scheme": "ss",
-   "host": "188.208.49.18",
-   "port": 19999,
-   "name": "美国3|@ripaojiedian",
-   "latency_ms": 82.4,
-   "speed_mbps": 6.335
+   "scheme": "vmess",
+   "host": "76.9.109.15",
+   "port": 11371,
+   "name": "",
+   "latency_ms": 27.2,
+   "speed_mbps": 10.672
   },
   {
    "scheme": "vmess",
    "host": "188.208.49.15",
    "port": 11371,
    "name": "🇺🇸 美国4|@ripaojiedian",
-   "latency_ms": 73.5,
-   "speed_mbps": 6.14
-  },
-  {
-   "scheme": "vless",
-   "host": "57.129.131.200",
-   "port": 4443,
-   "name": "",
-   "latency_ms": 136.4,
-   "speed_mbps": 4.003
+   "latency_ms": 71.2,
+   "speed_mbps": 6.768
   },
   {
    "scheme": "ss",
-   "host": "3.79.185.165",
-   "port": 443,
-   "name": "",
-   "latency_ms": 146.2,
-   "speed_mbps": 3.282
+   "host": "188.208.49.18",
+   "port": 19999,
+   "name": "🇺🇸 美国3|@ripaojiedian",
+   "latency_ms": 71.5,
+   "speed_mbps": 5.872
   },
   {
    "scheme": "vmess",
    "host": "91.124.168.6",
    "port": 11371,
    "name": "🇸🇬 新加坡|@ripaojiedian 2",
-   "latency_ms": 162.0,
-   "speed_mbps": 3.258
-  },
-  {
-   "scheme": "ss",
-   "host": "8.211.31.20",
-   "port": 443,
-   "name": "",
-   "latency_ms": 150.8,
-   "speed_mbps": 3.225
-  },
-  {
-   "scheme": "ss",
-   "host": "151.244.213.54",
-   "port": 19999,
-   "name": "🇧🇷 巴西(mibei77.com 米贝节点分享)",
-   "latency_ms": 191.2,
-   "speed_mbps": 3.031
-  },
-  {
-   "scheme": "vless",
-   "host": "168.110.215.172",
-   "port": 8443,
-   "name": "",
-   "latency_ms": 174.7,
-   "speed_mbps": 2.929
-  },
-  {
-   "scheme": "vless",
-   "host": "213.35.126.38",
-   "port": 443,
-   "name": "",
-   "latency_ms": 174.9,
-   "speed_mbps": 2.908
-  },
-  {
-   "scheme": "vmess",
-   "host": "151.244.213.33",
-   "port": 11371,
-   "name": "",
-   "latency_ms": 184.4,
-   "speed_mbps": 2.895
-  },
-  {
-   "scheme": "ss",
-   "host": "151.244.213.45",
-   "port": 19999,
-   "name": "🇮🇷 伊朗 V2CROSS.COM",
-   "latency_ms": 180.4,
-   "speed_mbps": 2.737
-  },
-  {
-   "scheme": "vmess",
-   "host": "151.244.213.44",
-   "port": 1270,
-   "name": "",
-   "latency_ms": 186.2,
-   "speed_mbps": 2.614
-  },
-  {
-   "scheme": "ss",
-   "host": "151.244.213.9",
-   "port": 19999,
-   "name": "🇧🇷 巴西(mibei77.com 米贝节点分享)",
-   "latency_ms": 179.4,
-   "speed_mbps": 2.53
-  },
-  {
-   "scheme": "trojan",
-   "host": "sclass-c2.catcat321.com",
-   "port": 20003,
-   "name": "",
-   "latency_ms": 149.6,
-   "speed_mbps": 2.421
+   "latency_ms": 169.7,
+   "speed_mbps": 3.153
   },
   {
    "scheme": "ss",
    "host": "151.244.213.27",
    "port": 19999,
    "name": "🇮🇷 伊朗 V2CROSS.COM",
-   "latency_ms": 184.8,
-   "speed_mbps": 2.37
-  },
-  {
-   "scheme": "hysteria2",
-   "host": "66.90.116.144",
-   "port": 443,
-   "name": "防失效github+SubCrawler新加坡_122703001",
-   "latency_ms": 181.9,
-   "speed_mbps": 2.293
-  },
-  {
-   "scheme": "vless",
-   "host": "203.57.51.177",
-   "port": 8443,
-   "name": "",
-   "latency_ms": 178.6,
-   "speed_mbps": 1.18
+   "latency_ms": 174.1,
+   "speed_mbps": 3.12
   },
   {
    "scheme": "ss",
-   "host": "82.153.62.145",
+   "host": "151.244.213.45",
    "port": 19999,
-   "name": "🇬🇧 英国 V2CROSS.COM",
-   "latency_ms": 150.8,
-   "speed_mbps": 1.132
+   "name": "🇮🇷 伊朗 V2CROSS.COM",
+   "latency_ms": 178.5,
+   "speed_mbps": 3.107
   },
   {
-   "scheme": "vless",
-   "host": "217.142.185.237",
-   "port": 2053,
+   "scheme": "vmess",
+   "host": "151.244.213.17",
+   "port": 1270,
    "name": "",
-   "latency_ms": 174.6,
-   "speed_mbps": 0.792
+   "latency_ms": 174.4,
+   "speed_mbps": 2.996
   },
   {
-   "scheme": "vless",
-   "host": "ov-france1.09vpn.com",
-   "port": 80,
+   "scheme": "vmess",
+   "host": "151.244.213.62",
+   "port": 1270,
    "name": "",
-   "latency_ms": 191.9,
-   "speed_mbps": 0.75
-  },
-  {
-   "scheme": "ss",
-   "host": "54.36.209.221",
-   "port": 22,
-   "name": "",
-   "latency_ms": 146.6,
-   "speed_mbps": 0.747
-  },
-  {
-   "scheme": "vless",
-   "host": "152.69.226.63",
-   "port": 25555,
-   "name": "",
-   "latency_ms": 136.2,
-   "speed_mbps": 0.74
-  },
-  {
-   "scheme": "vless",
-   "host": "37.120.188.7",
-   "port": 443,
-   "name": "🇩🇪DE_6|2.1MB/s",
-   "latency_ms": 154.4,
-   "speed_mbps": 0.647
-  },
-  {
-   "scheme": "ss",
-   "host": "47.245.170.82",
-   "port": 443,
-   "name": "",
-   "latency_ms": 151.6,
-   "speed_mbps": 0.636
-  },
-  {
-   "scheme": "vless",
-   "host": "95.174.68.188",
-   "port": 14430,
-   "name": "",
-   "latency_ms": 245.8,
-   "speed_mbps": 0.156
+   "latency_ms": 171.7,
+   "speed_mbps": 2.97
   },
   {
    "scheme": "vless",
    "host": "150.95.109.109",
    "port": 2086,
    "name": "",
-   "latency_ms": 184.3,
-   "speed_mbps": 0.125
+   "latency_ms": 191.6,
+   "speed_mbps": 2.343
+  },
+  {
+   "scheme": "vmess",
+   "host": "31.57.98.15",
+   "port": 11371,
+   "name": "",
+   "latency_ms": 232.0,
+   "speed_mbps": 2.069
+  },
+  {
+   "scheme": "vmess",
+   "host": "151.244.213.44",
+   "port": 1270,
+   "name": "🇧🇷BR_1|2.4MB/s",
+   "latency_ms": 179.1,
+   "speed_mbps": 2.011
+  },
+  {
+   "scheme": "vmess",
+   "host": "151.244.213.8",
+   "port": 1270,
+   "name": "",
+   "latency_ms": 174.6,
+   "speed_mbps": 2.008
+  },
+  {
+   "scheme": "ss",
+   "host": "54.246.249.138",
+   "port": 443,
+   "name": "",
+   "latency_ms": 144.7,
+   "speed_mbps": 1.034
+  },
+  {
+   "scheme": "ss",
+   "host": "49.51.39.148",
+   "port": 443,
+   "name": "",
+   "latency_ms": 2.9,
+   "speed_mbps": 0.32
   }
  ]
 }
