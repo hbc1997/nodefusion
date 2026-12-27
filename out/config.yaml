@@ -1,5 +1,5 @@
-# nodefusion  generated 2026-12-27 13:13:24 UTC
-# alive: 16   speed-tested: 16
+# nodefusion  generated 2026-12-27 22:15:31 UTC
+# alive: 21   speed-tested: 21
 mixed-port: 7890
 allow-lan: false
 mode: rule
@@ -17,38 +17,6 @@ dns:
     - 119.29.29.29
 
 proxies:
-  - name: "152.67.255.223:443"
-    type: vless
-    server: "152.67.255.223"
-    port: 443
-    uuid: "21c3e20d-f0e2-4d6c-b489-bc8801686fed"
-    network: ws
-    ws-opts:
-      path: "/"
-    udp: true
-  - name: "🇬🇧 英国 | GBR 3"
-    type: vmess
-    server: "176.126.192.15"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    network: tcp
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: true
-    udp: true
-  - name: "76.9.109.15:11371"
-    type: vmess
-    server: "76.9.109.15"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    network: tcp
-    tls: true
-    servername: "xmfhlpy.com"
-    udp: true
   - name: "🇺🇸 美国4|@ripaojiedian"
     type: vmess
     server: "188.208.49.15"
@@ -68,9 +36,9 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇸🇬 新加坡|@ripaojiedian 2"
+  - name: "🇬🇧 英国 | GBR 3"
     type: vmess
-    server: "91.124.168.6"
+    server: "176.126.192.15"
     port: 11371
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
@@ -80,23 +48,32 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: true
     udp: true
-  - name: "🇮🇷 伊朗 V2CROSS.COM"
+  - name: "152.67.255.223:443"
+    type: vless
+    server: "152.67.255.223"
+    port: 443
+    uuid: "21c3e20d-f0e2-4d6c-b489-bc8801686fed"
+    network: ws
+    ws-opts:
+      path: "/"
+    udp: true
+  - name: "82.153.62.181:19999"
     type: ss
-    server: "151.244.213.27"
+    server: "82.153.62.181"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇮🇷 伊朗 V2CROSS.COM-1"
-    type: ss
-    server: "151.244.213.45"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "57.129.131.200:4443"
+    type: vless
+    server: "57.129.131.200"
+    port: 4443
+    uuid: "d300b913-0df9-47f9-a3eb-fec6bb879872"
+    network: tcp
     udp: true
-  - name: "151.244.213.17:1270"
+  - name: "151.247.78.62:1270"
     type: vmess
-    server: "151.244.213.17"
+    server: "151.247.78.62"
     port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
@@ -105,6 +82,17 @@ proxies:
     tls: true
     servername: "xmfhlpy.com"
     skip-cert-verify: true
+    udp: true
+  - name: "76.9.109.15:11371"
+    type: vmess
+    server: "76.9.109.15"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
     udp: true
   - name: "151.244.213.62:1270"
     type: vmess
@@ -117,12 +105,12 @@ proxies:
     tls: true
     servername: "xmfhlpy.com"
     udp: true
-  - name: "150.95.109.109:2086"
-    type: vless
-    server: "150.95.109.109"
-    port: 2086
-    uuid: "b83faafc-cbb7-4655-99d4-2c4c39a49d1b"
-    network: tcp
+  - name: "🇧🇷 巴西(mibei77.com 米贝节点分享)"
+    type: ss
+    server: "151.244.213.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "31.57.98.15:11371"
     type: vmess
@@ -135,10 +123,19 @@ proxies:
     tls: true
     servername: "xmfhlpy.com"
     udp: true
-  - name: "🇧🇷BR_1|2.4MB/s"
+  - name: "203.57.51.177:8443"
+    type: vless
+    server: "203.57.51.177"
+    port: 8443
+    uuid: "cc6d1712-d08a-4462-b468-772f3aa772d9"
+    network: ws
+    ws-opts:
+      path: "/"
+    udp: true
+  - name: "🇸🇬 新加坡|@ripaojiedian 2"
     type: vmess
-    server: "151.244.213.44"
-    port: 1270
+    server: "91.124.168.6"
+    port: 11371
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
     cipher: "auto"
@@ -146,6 +143,22 @@ proxies:
     tls: true
     servername: "xmfhlpy.com"
     skip-cert-verify: true
+    udp: true
+  - name: "168.110.215.172:8443"
+    type: vless
+    server: "168.110.215.172"
+    port: 8443
+    uuid: "00f9eb23-97a7-45c2-84f5-2e977eb61a51"
+    network: ws
+    ws-opts:
+      path: "/"
+    udp: true
+  - name: "150.95.109.109:2086"
+    type: vless
+    server: "150.95.109.109"
+    port: 2086
+    uuid: "b83faafc-cbb7-4655-99d4-2c4c39a49d1b"
+    network: tcp
     udp: true
   - name: "151.244.213.8:1270"
     type: vmess
@@ -159,12 +172,53 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: true
     udp: true
-  - name: "54.246.249.138:443"
-    type: ss
-    server: "54.246.249.138"
-    port: 443
-    cipher: "2022-blake3-chacha20-poly1305"
-    password: "yywAuxulgiNO1T6I2RxtGmRPFATLYHfjg+D9a8PIK20="
+  - name: "🇧🇷BR_1|2.4MB/s"
+    type: vmess
+    server: "151.244.213.44"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "151.244.213.17:1270"
+    type: vmess
+    server: "151.244.213.17"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "188.114.97.6:8443"
+    type: vmess
+    server: "188.114.97.6"
+    port: 8443
+    uuid: "60441548-b68e-43b2-8191-e3b884be4b3c"
+    alterId: 0
+    cipher: "auto"
+    network: ws
+    tls: true
+    servername: "v2ray1.dozapp.xyz"
+    ws-opts:
+      path: "/lMnsZUN4/"
+      headers:
+        Host: "v2ray1.dozapp.xyz"
+    udp: true
+  - name: "🇨🇿 捷克 | CZE"
+    type: vless
+    server: "arubcheck2.footballfantasyforum.com"
+    port: 8443
+    uuid: "01446051-b2fc-4f3d-a85c-7c211e6d5da9"
+    network: tcp
+    tls: true
+    servername: "arubcheck2.footballfantasyforum.com"
     udp: true
   - name: "49.51.39.148:443"
     type: ss
@@ -179,21 +233,26 @@ proxy-groups:
     type: select
     proxies:
       - AUTO
-      - "152.67.255.223:443"
-      - "🇬🇧 英国 | GBR 3"
-      - "76.9.109.15:11371"
       - "🇺🇸 美国4|@ripaojiedian"
       - "🇺🇸 美国3|@ripaojiedian"
-      - "🇸🇬 新加坡|@ripaojiedian 2"
-      - "🇮🇷 伊朗 V2CROSS.COM"
-      - "🇮🇷 伊朗 V2CROSS.COM-1"
-      - "151.244.213.17:1270"
+      - "🇬🇧 英国 | GBR 3"
+      - "152.67.255.223:443"
+      - "82.153.62.181:19999"
+      - "57.129.131.200:4443"
+      - "151.247.78.62:1270"
+      - "76.9.109.15:11371"
       - "151.244.213.62:1270"
-      - "150.95.109.109:2086"
+      - "🇧🇷 巴西(mibei77.com 米贝节点分享)"
       - "31.57.98.15:11371"
-      - "🇧🇷BR_1|2.4MB/s"
+      - "203.57.51.177:8443"
+      - "🇸🇬 新加坡|@ripaojiedian 2"
+      - "168.110.215.172:8443"
+      - "150.95.109.109:2086"
       - "151.244.213.8:1270"
-      - "54.246.249.138:443"
+      - "🇧🇷BR_1|2.4MB/s"
+      - "151.244.213.17:1270"
+      - "188.114.97.6:8443"
+      - "🇨🇿 捷克 | CZE"
       - "49.51.39.148:443"
       - DIRECT
 
@@ -204,21 +263,26 @@ proxy-groups:
     tolerance: 50
     lazy: false
     proxies:
-      - "152.67.255.223:443"
-      - "🇬🇧 英国 | GBR 3"
-      - "76.9.109.15:11371"
       - "🇺🇸 美国4|@ripaojiedian"
       - "🇺🇸 美国3|@ripaojiedian"
-      - "🇸🇬 新加坡|@ripaojiedian 2"
-      - "🇮🇷 伊朗 V2CROSS.COM"
-      - "🇮🇷 伊朗 V2CROSS.COM-1"
-      - "151.244.213.17:1270"
+      - "🇬🇧 英国 | GBR 3"
+      - "152.67.255.223:443"
+      - "82.153.62.181:19999"
+      - "57.129.131.200:4443"
+      - "151.247.78.62:1270"
+      - "76.9.109.15:11371"
       - "151.244.213.62:1270"
-      - "150.95.109.109:2086"
+      - "🇧🇷 巴西(mibei77.com 米贝节点分享)"
       - "31.57.98.15:11371"
-      - "🇧🇷BR_1|2.4MB/s"
+      - "203.57.51.177:8443"
+      - "🇸🇬 新加坡|@ripaojiedian 2"
+      - "168.110.215.172:8443"
+      - "150.95.109.109:2086"
       - "151.244.213.8:1270"
-      - "54.246.249.138:443"
+      - "🇧🇷BR_1|2.4MB/s"
+      - "151.244.213.17:1270"
+      - "188.114.97.6:8443"
+      - "🇨🇿 捷克 | CZE"
       - "49.51.39.148:443"
 
 rules:
