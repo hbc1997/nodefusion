@@ -1,5 +1,5 @@
-# nodefusion  generated 2026-12-29 19:57:21 UTC
-# alive: 15   speed-tested: 15
+# nodefusion  generated 2026-12-30 06:22:03 UTC
+# alive: 32   speed-tested: 32
 mixed-port: 7890
 allow-lan: false
 mode: rule
@@ -17,6 +17,15 @@ dns:
     - 119.29.29.29
 
 proxies:
+  - name: "129.146.20.52:52709"
+    type: vless
+    server: "129.146.20.52"
+    port: 52709
+    uuid: "53f28446-c866-4e3a-ba8e-be9e888d90a8"
+    network: ws
+    ws-opts:
+      path: "/"
+    udp: true
   - name: "76.9.109.15:11371"
     type: vmess
     server: "76.9.109.15"
@@ -28,15 +37,6 @@ proxies:
     tls: true
     servername: "xmfhlpy.com"
     udp: true
-  - name: "129.146.20.52:52709"
-    type: vless
-    server: "129.146.20.52"
-    port: 52709
-    uuid: "53f28446-c866-4e3a-ba8e-be9e888d90a8"
-    network: ws
-    ws-opts:
-      path: "/"
-    udp: true
   - name: "57.129.131.200:4443"
     type: vless
     server: "57.129.131.200"
@@ -44,30 +44,9 @@ proxies:
     uuid: "d300b913-0df9-47f9-a3eb-fec6bb879872"
     network: tcp
     udp: true
-  - name: "🇺🇸 US美国(mibei77.com 米贝节点分享)"
-    type: ss
-    server: "64.204.147.90"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "'🇪🇸 西班牙 | ESP #1'"
-    type: vless
-    server: "51.49.159.228"
-    port: 80
-    uuid: "ff1c539d-1ec9-43c6-855e-46167eed6a46"
-    network: tcp
-    udp: true
-  - name: "🇬🇧 GB英国(mibei77.com 米贝节点分享)"
-    type: ss
-    server: "82.153.62.181"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇩🇪 德国 | DEU 10"
+  - name: "🇩🇪 德国 | DEU 11"
     type: vmess
-    server: "82.153.62.171"
+    server: "64.204.147.62"
     port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
@@ -77,6 +56,103 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: true
     udp: true
+  - name: "43.114.183.175:443"
+    type: ss
+    server: "43.114.183.175"
+    port: 443
+    cipher: "2022-blake3-chacha20-poly1305"
+    password: "qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI="
+    udp: true
+  - name: "47.87.184.48:443"
+    type: ss
+    server: "47.87.184.48"
+    port: 443
+    cipher: "2022-blake3-chacha20-poly1305"
+    password: "qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI="
+    udp: true
+  - name: "🇩🇪 德国 | DEU 7"
+    type: vmess
+    server: "151.242.31.35"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "47.87.178.216:443"
+    type: ss
+    server: "47.87.178.216"
+    port: 443
+    cipher: "2022-blake3-chacha20-poly1305"
+    password: "qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI="
+    udp: true
+  - name: "'🇮🇹 意大利 | ITA #10'"
+    type: vmess
+    server: "202.50.253.87"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
+    udp: true
+  - name: "🇮🇹 意大利 | ITA 2"
+    type: vmess
+    server: "185.164.175.44"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "185.229.221.61:443"
+    type: vless
+    server: "185.229.221.61"
+    port: 443
+    uuid: "109bf263-84ae-4383-a535-9aa3afc41fea"
+    network: tcp
+    tls: true
+    servername: "app.mediarice.com"
+    flow: "xtls-rprx-vision"
+    udp: true
+  - name: "🇮🇹 意大利 | ITA 8"
+    type: vmess
+    server: "185.164.175.80"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "🇮🇹 意大利 | ITA 7"
+    type: vmess
+    server: "202.50.253.60"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "🇧🇷 巴西(mibei77.com 米贝节点分享)"
+    type: ss
+    server: "151.244.213.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
   - name: "62.210.124.146:22000"
     type: hysteria2
     server: "62.210.124.146"
@@ -85,14 +161,46 @@ proxies:
     sni: "www.microsoft.com"
     skip-cert-verify: true
     udp: true
-  - name: "132.145.119.56:21467"
+  - name: "138.2.102.168:45119"
     type: vless
-    server: "132.145.119.56"
-    port: 21467
-    uuid: "551bfb4b-7658-4126-a79b-4da0e11e9c92"
+    server: "138.2.102.168"
+    port: 45119
+    uuid: "61d839a8-2bc8-4739-a737-585d8fa38350"
     network: ws
     ws-opts:
       path: "/"
+    udp: true
+  - name: "🇮🇹 意大利 | ITA 11"
+    type: vmess
+    server: "202.50.253.78"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "'🇱🇻 拉脱维亚 | LVA #1'"
+    type: vless
+    server: "31.76.104.19"
+    port: 2083
+    uuid: "c41d4411-a8d7-4ac4-83ed-4f0398f171ed"
+    network: ws
+    tls: true
+    servername: "onecloudstream.com"
+    ws-opts:
+      path: "/vless-ws"
+    udp: true
+  - name: "🇨🇿[www.v2nodes.com] vless-CZ-1..."
+    type: vless
+    server: "arubcheck2.footballfantasyforum.com"
+    port: 8443
+    uuid: "01446051-b2fc-4f3d-a85c-7c211e6d5da9"
+    network: tcp
+    tls: true
+    servername: "arubcheck2.footballfantasyforum.com"
     udp: true
   - name: "31.57.98.15:11371"
     type: vmess
@@ -105,23 +213,12 @@ proxies:
     tls: true
     servername: "xmfhlpy.com"
     udp: true
-  - name: "129.150.32.12:20499"
-    type: vless
-    server: "129.150.32.12"
-    port: 20499
-    uuid: "6e1af121-e1a6-4970-8c03-541c89b02d95"
-    network: ws
-    ws-opts:
-      path: "/"
-    udp: true
-  - name: "138.2.102.168:45119"
-    type: vless
-    server: "138.2.102.168"
-    port: 45119
-    uuid: "61d839a8-2bc8-4739-a737-585d8fa38350"
-    network: ws
-    ws-opts:
-      path: "/"
+  - name: "172.238.113.152:443"
+    type: ss
+    server: "172.238.113.152"
+    port: 443
+    cipher: "chacha20-ietf-poly1305"
+    password: "yb8c8s5gpblyhia7"
     udp: true
   - name: "150.95.109.109:2086"
     type: vless
@@ -130,21 +227,85 @@ proxies:
     uuid: "b83faafc-cbb7-4655-99d4-2c4c39a49d1b"
     network: tcp
     udp: true
-  - name: "🇧🇷 巴西(mibei77.com 米贝节点分享)"
+  - name: "43.114.144.5:443"
     type: ss
-    server: "151.244.213.54"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    server: "43.114.144.5"
+    port: 443
+    cipher: "2022-blake3-chacha20-poly1305"
+    password: "qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI="
     udp: true
-  - name: "🇨🇿[www.v2nodes.com] vless-CZ-1..."
+  - name: "8.211.48.66:443"
+    type: ss
+    server: "8.211.48.66"
+    port: 443
+    cipher: "2022-blake3-chacha20-poly1305"
+    password: "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+    udp: true
+  - name: "3.252.250.91:443"
+    type: ss
+    server: "3.252.250.91"
+    port: 443
+    cipher: "2022-blake3-chacha20-poly1305"
+    password: "baBXuW0Z8T38K2Hk7a8LV5kVNX2Shpgqo5mUFJ3bFa4="
+    udp: true
+  - name: "152.69.226.63:25555"
     type: vless
-    server: "arubcheck2.footballfantasyforum.com"
+    server: "152.69.226.63"
+    port: 25555
+    uuid: "27c5483f-17f4-48ae-9a04-def53d88440d"
+    network: ws
+    ws-opts:
+      path: "/"
+    udp: true
+  - name: "172.238.113.152:8443"
+    type: ss
+    server: "172.238.113.152"
     port: 8443
-    uuid: "01446051-b2fc-4f3d-a85c-7c211e6d5da9"
-    network: tcp
+    cipher: "chacha20-ietf-poly1305"
+    password: "yb8c8s5gpblyhia7"
+    udp: true
+  - name: "43.130.226.85:443"
+    type: ss
+    server: "43.130.226.85"
+    port: 443
+    cipher: "aes-256-gcm"
+    password: "Asd1234567@"
+    udp: true
+  - name: "89.44.193.52:443"
+    type: vmess
+    server: "89.44.193.52"
+    port: 443
+    uuid: "34417210-fdd7-4168-f99f-9b68e8874a7d"
+    alterId: 0
+    cipher: "auto"
+    network: ws
     tls: true
-    servername: "arubcheck2.footballfantasyforum.com"
+    ws-opts:
+      path: "/7788/secret"
+    skip-cert-verify: true
+    udp: true
+  - name: "8.211.61.230:443"
+    type: ss
+    server: "8.211.61.230"
+    port: 443
+    cipher: "2022-blake3-chacha20-poly1305"
+    password: "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+    udp: true
+  - name: "ov-france1.09vpn.com:80"
+    type: vless
+    server: "ov-france1.09vpn.com"
+    port: 80
+    uuid: "25f86cb1-2140-4085-abcb-c3a0ea7a4be0"
+    network: ws
+    ws-opts:
+      path: "/vless/"
+    udp: true
+  - name: "47.87.184.38:443"
+    type: ss
+    server: "47.87.184.38"
+    port: 443
+    cipher: "2022-blake3-chacha20-poly1305"
+    password: "qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI="
     udp: true
 
 proxy-groups:
@@ -152,21 +313,38 @@ proxy-groups:
     type: select
     proxies:
       - AUTO
-      - "76.9.109.15:11371"
       - "129.146.20.52:52709"
+      - "76.9.109.15:11371"
       - "57.129.131.200:4443"
-      - "🇺🇸 US美国(mibei77.com 米贝节点分享)"
-      - "'🇪🇸 西班牙 | ESP #1'"
-      - "🇬🇧 GB英国(mibei77.com 米贝节点分享)"
-      - "🇩🇪 德国 | DEU 10"
-      - "62.210.124.146:22000"
-      - "132.145.119.56:21467"
-      - "31.57.98.15:11371"
-      - "129.150.32.12:20499"
-      - "138.2.102.168:45119"
-      - "150.95.109.109:2086"
+      - "🇩🇪 德国 | DEU 11"
+      - "43.114.183.175:443"
+      - "47.87.184.48:443"
+      - "🇩🇪 德国 | DEU 7"
+      - "47.87.178.216:443"
+      - "'🇮🇹 意大利 | ITA #10'"
+      - "🇮🇹 意大利 | ITA 2"
+      - "185.229.221.61:443"
+      - "🇮🇹 意大利 | ITA 8"
+      - "🇮🇹 意大利 | ITA 7"
       - "🇧🇷 巴西(mibei77.com 米贝节点分享)"
+      - "62.210.124.146:22000"
+      - "138.2.102.168:45119"
+      - "🇮🇹 意大利 | ITA 11"
+      - "'🇱🇻 拉脱维亚 | LVA #1'"
       - "🇨🇿[www.v2nodes.com] vless-CZ-1..."
+      - "31.57.98.15:11371"
+      - "172.238.113.152:443"
+      - "150.95.109.109:2086"
+      - "43.114.144.5:443"
+      - "8.211.48.66:443"
+      - "3.252.250.91:443"
+      - "152.69.226.63:25555"
+      - "172.238.113.152:8443"
+      - "43.130.226.85:443"
+      - "89.44.193.52:443"
+      - "8.211.61.230:443"
+      - "ov-france1.09vpn.com:80"
+      - "47.87.184.38:443"
       - DIRECT
 
   - name: AUTO
@@ -176,21 +354,38 @@ proxy-groups:
     tolerance: 50
     lazy: false
     proxies:
-      - "76.9.109.15:11371"
       - "129.146.20.52:52709"
+      - "76.9.109.15:11371"
       - "57.129.131.200:4443"
-      - "🇺🇸 US美国(mibei77.com 米贝节点分享)"
-      - "'🇪🇸 西班牙 | ESP #1'"
-      - "🇬🇧 GB英国(mibei77.com 米贝节点分享)"
-      - "🇩🇪 德国 | DEU 10"
-      - "62.210.124.146:22000"
-      - "132.145.119.56:21467"
-      - "31.57.98.15:11371"
-      - "129.150.32.12:20499"
-      - "138.2.102.168:45119"
-      - "150.95.109.109:2086"
+      - "🇩🇪 德国 | DEU 11"
+      - "43.114.183.175:443"
+      - "47.87.184.48:443"
+      - "🇩🇪 德国 | DEU 7"
+      - "47.87.178.216:443"
+      - "'🇮🇹 意大利 | ITA #10'"
+      - "🇮🇹 意大利 | ITA 2"
+      - "185.229.221.61:443"
+      - "🇮🇹 意大利 | ITA 8"
+      - "🇮🇹 意大利 | ITA 7"
       - "🇧🇷 巴西(mibei77.com 米贝节点分享)"
+      - "62.210.124.146:22000"
+      - "138.2.102.168:45119"
+      - "🇮🇹 意大利 | ITA 11"
+      - "'🇱🇻 拉脱维亚 | LVA #1'"
       - "🇨🇿[www.v2nodes.com] vless-CZ-1..."
+      - "31.57.98.15:11371"
+      - "172.238.113.152:443"
+      - "150.95.109.109:2086"
+      - "43.114.144.5:443"
+      - "8.211.48.66:443"
+      - "3.252.250.91:443"
+      - "152.69.226.63:25555"
+      - "172.238.113.152:8443"
+      - "43.130.226.85:443"
+      - "89.44.193.52:443"
+      - "8.211.61.230:443"
+      - "ov-france1.09vpn.com:80"
+      - "47.87.184.38:443"
 
 rules:
   - GEOIP,CN,DIRECT
