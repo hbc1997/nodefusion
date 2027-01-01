@@ -1,5 +1,5 @@
-# nodefusion  generated 2026-12-31 06:18:53 UTC
-# alive: 15   speed-tested: 15
+# nodefusion  generated 2027-01-01 06:50:50 UTC
+# alive: 38   speed-tested: 38
 mixed-port: 7890
 allow-lan: false
 mode: rule
@@ -17,6 +17,27 @@ dns:
     - 119.29.29.29
 
 proxies:
+  - name: "45.43.192.24:11371"
+    type: vmess
+    server: "45.43.192.24"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "129.146.20.52:52709"
+    type: vless
+    server: "129.146.20.52"
+    port: 52709
+    uuid: "53f28446-c866-4e3a-ba8e-be9e888d90a8"
+    network: ws
+    ws-opts:
+      path: "/"
+    udp: true
   - name: "76.9.109.15:11371"
     type: vmess
     server: "76.9.109.15"
@@ -28,16 +49,34 @@ proxies:
     tls: true
     servername: "xmfhlpy.com"
     udp: true
-  - name: "129.146.20.52:52709"
-    type: vless
-    server: "129.146.20.52"
-    port: 52709
-    uuid: "53f28446-c866-4e3a-ba8e-be9e888d90a8"
-    network: ws
-    ws-opts:
-      path: "/"
+  - name: "美国_0101055936"
+    type: hysteria2
+    server: "129.153.202.120"
+    port: 443
+    password: "7afc60e328294e377a62701d4678e4d0"
+    sni: "www.bing.com"
+    skip-cert-verify: true
     udp: true
-  - name: "美国4|@ripaojiedian"
+  - name: "🇺🇸 美国 华盛顿Cogent通信公司"
+    type: ss
+    server: "38.91.101.118"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "38.91.100.217:1270"
+    type: vmess
+    server: "38.91.100.217"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "guanwang.awsno.com:443"
     type: vmess
     server: "guanwang.awsno.com"
     port: 443
@@ -49,23 +88,32 @@ proxies:
     servername: "guanwang.awsno.com"
     ws-opts:
       path: "/hls/cctv5phd.m3u8"
+      headers:
+        Host: "guanwang.awsno.com"
+    udp: true
+  - name: "🇺🇸US_27|4.0MB/s"
+    type: trojan
+    server: "216.167.38.175"
+    port: 443
+    password: "dc59711e-f5c9-4c4f-a5e7-502a0c785561"
+    sni: "216-167-38-175.sslip.io"
+    udp: true
+  - name: "美国_0101055854"
+    type: hysteria2
+    server: "129.153.220.80"
+    port: 443
+    password: "a1af96a453698e684a4837a5112cb1b2"
+    sni: "www.bing.com"
     skip-cert-verify: true
     udp: true
-  - name: "🇺🇸 美国 V2CROSS.COM"
-    type: ss
-    server: "172.99.190.111"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇬🇧GB_2|3.1MB/s"
+  - name: "8.220.219.254:443"
     type: vless
-    server: "18.239.83.73"
+    server: "8.220.219.254"
     port: 443
-    uuid: "3021ba56-3ed4-40b4-93a1-d5f4cee3d119"
-    network: xhttp
-    tls: true
-    servername: "uk.marzex-special.sbs"
+    uuid: "dc764d09-375d-4697-99cf-ffe6b3b01f96"
+    network: ws
+    ws-opts:
+      path: "/ws"
     udp: true
   - name: "57.129.131.200:4443"
     type: vless
@@ -74,14 +122,17 @@ proxies:
     uuid: "d300b913-0df9-47f9-a3eb-fec6bb879872"
     network: tcp
     udp: true
-  - name: "152.69.226.63:25555"
-    type: vless
-    server: "152.69.226.63"
-    port: 25555
-    uuid: "27c5483f-17f4-48ae-9a04-def53d88440d"
-    network: ws
-    ws-opts:
-      path: "/"
+  - name: "🇳🇱NL_5|1.2MB/s"
+    type: vmess
+    server: "95.155.131.132"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
     udp: true
   - name: "🇳🇱 NL荷兰(mibei77.com 米贝节点分享)"
     type: ss
@@ -90,12 +141,45 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇩🇪 德国|@ripaojiedian"
-    type: ss
-    server: "a-3f5364904830.cuivert.ir"
+  - name: "🇩🇪DE_7|2.6MB/s"
+    type: vless
+    server: "45.147.159.56"
     port: 443
-    cipher: "chacha20-ietf-poly1305"
-    password: "gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo"
+    uuid: "7ab616b5-0872-442e-9593-b9522ddf251d"
+    network: xhttp
+    tls: true
+    servername: "mama1a.baklajann.ru"
+    udp: true
+  - name: "151.247.78.17:1270"
+    type: vmess
+    server: "151.247.78.17"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "🇮🇹 意大利 | ITA"
+    type: vmess
+    server: "202.50.253.60"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "91.110.234.25:8443"
+    type: ss
+    server: "91.110.234.25"
+    port: 8443
+    cipher: "2022-blake3-aes-128-gcm"
+    password: "bKIHb0CgTGgMgRsBOqI02w=="
     udp: true
   - name: "138.2.102.168:45119"
     type: vless
@@ -115,28 +199,23 @@ proxies:
     ws-opts:
       path: "/vless/"
     udp: true
-  - name: "🇷🇴RO_2|3.2MB/s"
+  - name: "🇱🇻[www.v2nodes.com] vless-LV-1..."
     type: vless
-    server: "82.148.239.211"
-    port: 443
-    uuid: "bbc9327b-666a-42c2-b6df-0e41f4ca2322"
+    server: "31.76.104.19"
+    port: 2083
+    uuid: "c41d4411-a8d7-4ac4-83ed-4f0398f171ed"
     network: ws
     tls: true
-    servername: "de10-ru.node.aleque-cdn.net"
+    servername: "onecloudstream.com"
     ws-opts:
-      path: "/entry/aleque/de10"
+      path: "/vless-ws"
     udp: true
-  - name: "🇮🇹 意大利 | ITA"
-    type: vmess
-    server: "202.50.253.60"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
+  - name: "150.95.109.109:2086"
+    type: vless
+    server: "150.95.109.109"
+    port: 2086
+    uuid: "b83faafc-cbb7-4655-99d4-2c4c39a49d1b"
     network: tcp
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: true
     udp: true
   - name: "31.57.98.15:11371"
     type: vmess
@@ -149,12 +228,157 @@ proxies:
     tls: true
     servername: "xmfhlpy.com"
     udp: true
-  - name: "150.95.109.109:2086"
-    type: vless
-    server: "150.95.109.109"
-    port: 2086
-    uuid: "b83faafc-cbb7-4655-99d4-2c4c39a49d1b"
+  - name: "38.109.228.106:1270"
+    type: vmess
+    server: "38.109.228.106"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
     network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "🇮🇹 意大利 | ITA 2"
+    type: vmess
+    server: "202.50.253.87"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "🇬🇧GB_8|1022KB/s"
+    type: vless
+    server: "18.239.83.87"
+    port: 443
+    uuid: "3021ba56-3ed4-40b4-93a1-d5f4cee3d119"
+    network: xhttp
+    tls: true
+    servername: "uk.marzex-special.sbs"
+    udp: true
+  - name: "18.239.83.153:443"
+    type: vless
+    server: "18.239.83.153"
+    port: 443
+    uuid: "3021ba56-3ed4-40b4-93a1-d5f4cee3d119"
+    network: xhttp
+    tls: true
+    servername: "uk.marzex-special.sbs"
+    udp: true
+  - name: "🇬🇧GB_1|2.4MB/s"
+    type: vless
+    server: "18.239.83.25"
+    port: 443
+    uuid: "3021ba56-3ed4-40b4-93a1-d5f4cee3d119"
+    network: xhttp
+    tls: true
+    servername: "uk.marzex-special.sbs"
+    udp: true
+  - name: "79.127.134.243:19999"
+    type: ss
+    server: "79.127.134.243"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "79.127.134.243:1270"
+    type: vmess
+    server: "79.127.134.243"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "18.239.83.151:443"
+    type: vless
+    server: "18.239.83.151"
+    port: 443
+    uuid: "3021ba56-3ed4-40b4-93a1-d5f4cee3d119"
+    network: xhttp
+    tls: true
+    servername: "uk.marzex-special.sbs"
+    udp: true
+  - name: "🇬🇧GB_3|2.1MB/s"
+    type: vless
+    server: "18.239.83.34"
+    port: 443
+    uuid: "3021ba56-3ed4-40b4-93a1-d5f4cee3d119"
+    network: xhttp
+    tls: true
+    servername: "uk.marzex-special.sbs"
+    udp: true
+  - name: "🇬🇧GB_6|1.9MB/s"
+    type: vless
+    server: "18.239.83.3"
+    port: 443
+    uuid: "3021ba56-3ed4-40b4-93a1-d5f4cee3d119"
+    network: xhttp
+    tls: true
+    servername: "uk.marzex-special.sbs"
+    udp: true
+  - name: "🇬🇧GB_2|2.4MB/s"
+    type: vless
+    server: "18.239.83.49"
+    port: 443
+    uuid: "3021ba56-3ed4-40b4-93a1-d5f4cee3d119"
+    network: xhttp
+    tls: true
+    servername: "uk.marzex-special.sbs"
+    udp: true
+  - name: "🇬🇧GB_9|2.5MB/s"
+    type: vless
+    server: "18.239.83.70"
+    port: 443
+    uuid: "3021ba56-3ed4-40b4-93a1-d5f4cee3d119"
+    network: xhttp
+    tls: true
+    servername: "uk.marzex-special.sbs"
+    udp: true
+  - name: "23.27.245.207:443"
+    type: vless
+    server: "23.27.245.207"
+    port: 443
+    uuid: "82f959c3-f99f-4357-ab2b-f779e14e6676"
+    network: tcp
+    tls: true
+    servername: "23.27.245.207.sslip.io"
+    flow: "xtls-rprx-vision"
+    udp: true
+  - name: "🇬🇧GB_10|1.9MB/s"
+    type: vless
+    server: "18.239.83.43"
+    port: 443
+    uuid: "3021ba56-3ed4-40b4-93a1-d5f4cee3d119"
+    network: xhttp
+    tls: true
+    servername: "uk.marzex-special.sbs"
+    udp: true
+  - name: "🇬🇧GB_7|2.4MB/s"
+    type: vless
+    server: "18.239.83.212"
+    port: 443
+    uuid: "3021ba56-3ed4-40b4-93a1-d5f4cee3d119"
+    network: xhttp
+    tls: true
+    servername: "uk.marzex-special.sbs"
+    udp: true
+  - name: "18.239.83.178:443"
+    type: vless
+    server: "18.239.83.178"
+    port: 443
+    uuid: "3021ba56-3ed4-40b4-93a1-d5f4cee3d119"
+    network: xhttp
+    tls: true
+    servername: "uk.marzex-special.sbs"
     udp: true
 
 proxy-groups:
@@ -162,21 +386,44 @@ proxy-groups:
     type: select
     proxies:
       - AUTO
-      - "76.9.109.15:11371"
+      - "45.43.192.24:11371"
       - "129.146.20.52:52709"
-      - "美国4|@ripaojiedian"
-      - "🇺🇸 美国 V2CROSS.COM"
-      - "🇬🇧GB_2|3.1MB/s"
+      - "76.9.109.15:11371"
+      - "美国_0101055936"
+      - "🇺🇸 美国 华盛顿Cogent通信公司"
+      - "38.91.100.217:1270"
+      - "guanwang.awsno.com:443"
+      - "🇺🇸US_27|4.0MB/s"
+      - "美国_0101055854"
+      - "8.220.219.254:443"
       - "57.129.131.200:4443"
-      - "152.69.226.63:25555"
+      - "🇳🇱NL_5|1.2MB/s"
       - "🇳🇱 NL荷兰(mibei77.com 米贝节点分享)"
-      - "🇩🇪 德国|@ripaojiedian"
+      - "🇩🇪DE_7|2.6MB/s"
+      - "151.247.78.17:1270"
+      - "🇮🇹 意大利 | ITA"
+      - "91.110.234.25:8443"
       - "138.2.102.168:45119"
       - "ov-france1.09vpn.com:80"
-      - "🇷🇴RO_2|3.2MB/s"
-      - "🇮🇹 意大利 | ITA"
-      - "31.57.98.15:11371"
+      - "🇱🇻[www.v2nodes.com] vless-LV-1..."
       - "150.95.109.109:2086"
+      - "31.57.98.15:11371"
+      - "38.109.228.106:1270"
+      - "🇮🇹 意大利 | ITA 2"
+      - "🇬🇧GB_8|1022KB/s"
+      - "18.239.83.153:443"
+      - "🇬🇧GB_1|2.4MB/s"
+      - "79.127.134.243:19999"
+      - "79.127.134.243:1270"
+      - "18.239.83.151:443"
+      - "🇬🇧GB_3|2.1MB/s"
+      - "🇬🇧GB_6|1.9MB/s"
+      - "🇬🇧GB_2|2.4MB/s"
+      - "🇬🇧GB_9|2.5MB/s"
+      - "23.27.245.207:443"
+      - "🇬🇧GB_10|1.9MB/s"
+      - "🇬🇧GB_7|2.4MB/s"
+      - "18.239.83.178:443"
       - DIRECT
 
   - name: AUTO
@@ -186,21 +433,44 @@ proxy-groups:
     tolerance: 50
     lazy: false
     proxies:
-      - "76.9.109.15:11371"
+      - "45.43.192.24:11371"
       - "129.146.20.52:52709"
-      - "美国4|@ripaojiedian"
-      - "🇺🇸 美国 V2CROSS.COM"
-      - "🇬🇧GB_2|3.1MB/s"
+      - "76.9.109.15:11371"
+      - "美国_0101055936"
+      - "🇺🇸 美国 华盛顿Cogent通信公司"
+      - "38.91.100.217:1270"
+      - "guanwang.awsno.com:443"
+      - "🇺🇸US_27|4.0MB/s"
+      - "美国_0101055854"
+      - "8.220.219.254:443"
       - "57.129.131.200:4443"
-      - "152.69.226.63:25555"
+      - "🇳🇱NL_5|1.2MB/s"
       - "🇳🇱 NL荷兰(mibei77.com 米贝节点分享)"
-      - "🇩🇪 德国|@ripaojiedian"
+      - "🇩🇪DE_7|2.6MB/s"
+      - "151.247.78.17:1270"
+      - "🇮🇹 意大利 | ITA"
+      - "91.110.234.25:8443"
       - "138.2.102.168:45119"
       - "ov-france1.09vpn.com:80"
-      - "🇷🇴RO_2|3.2MB/s"
-      - "🇮🇹 意大利 | ITA"
-      - "31.57.98.15:11371"
+      - "🇱🇻[www.v2nodes.com] vless-LV-1..."
       - "150.95.109.109:2086"
+      - "31.57.98.15:11371"
+      - "38.109.228.106:1270"
+      - "🇮🇹 意大利 | ITA 2"
+      - "🇬🇧GB_8|1022KB/s"
+      - "18.239.83.153:443"
+      - "🇬🇧GB_1|2.4MB/s"
+      - "79.127.134.243:19999"
+      - "79.127.134.243:1270"
+      - "18.239.83.151:443"
+      - "🇬🇧GB_3|2.1MB/s"
+      - "🇬🇧GB_6|1.9MB/s"
+      - "🇬🇧GB_2|2.4MB/s"
+      - "🇬🇧GB_9|2.5MB/s"
+      - "23.27.245.207:443"
+      - "🇬🇧GB_10|1.9MB/s"
+      - "🇬🇧GB_7|2.4MB/s"
+      - "18.239.83.178:443"
 
 rules:
   - GEOIP,CN,DIRECT
