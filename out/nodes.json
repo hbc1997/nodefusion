@@ -1,120 +1,232 @@
 {
- "generated_at": "2027-01-01T19:51:21Z",
+ "generated_at": "2027-01-02T06:07:52Z",
  "meta": {
-  "total_parsed": 197,
-  "alive": 13,
-  "alive_rate": 6.6,
-  "probe_ms": 2518,
+  "total_parsed": 211,
+  "alive": 27,
+  "alive_rate": 12.8,
+  "probe_ms": 2508,
   "min_speed_mbps": 0.1,
-  "speed_tested": 13,
-  "elapsed_ms": 41193,
+  "speed_tested": 27,
+  "elapsed_ms": 35869,
   "tls": {}
  },
- "count": 13,
+ "count": 27,
  "nodes": [
-  {
-   "scheme": "ss",
-   "host": "169.197.141.221",
-   "port": 19999,
-   "name": "🇺🇸 北美地区 V2CROSS.COM",
-   "latency_ms": 19.4,
-   "speed_mbps": 17.107
-  },
   {
    "scheme": "vmess",
    "host": "45.43.192.24",
    "port": 11371,
    "name": "🇺🇸 美国 | USA 15",
-   "latency_ms": 56.5,
-   "speed_mbps": 8.429
-  },
-  {
-   "scheme": "vmess",
-   "host": "76.9.109.15",
-   "port": 11371,
-   "name": "",
-   "latency_ms": 40.8,
-   "speed_mbps": 6.848
+   "latency_ms": 9.7,
+   "speed_mbps": 33.023
   },
   {
    "scheme": "vmess",
    "host": "guanwang.awsno.com",
    "port": 443,
    "name": "",
-   "latency_ms": 45.5,
-   "speed_mbps": 5.712
-  },
-  {
-   "scheme": "hysteria2",
-   "host": "129.153.202.120",
-   "port": 443,
-   "name": "美国_0101215975",
-   "latency_ms": 53.6,
-   "speed_mbps": 5.695
-  },
-  {
-   "scheme": "hysteria2",
-   "host": "129.153.220.80",
-   "port": 443,
-   "name": "美国_0101215941",
-   "latency_ms": 56.1,
-   "speed_mbps": 4.485
-  },
-  {
-   "scheme": "vmess",
-   "host": "38.91.100.217",
-   "port": 1270,
-   "name": "🇺🇸 美国 | USA 11",
-   "latency_ms": 11.2,
-   "speed_mbps": 4.053
-  },
-  {
-   "scheme": "vmess",
-   "host": "31.57.98.15",
-   "port": 11371,
-   "name": "",
-   "latency_ms": 180.0,
-   "speed_mbps": 2.454
-  },
-  {
-   "scheme": "vless",
-   "host": "57.129.131.200",
-   "port": 4443,
-   "name": "",
-   "latency_ms": 83.9,
-   "speed_mbps": 2.063
-  },
-  {
-   "scheme": "vless",
-   "host": "150.95.109.109",
-   "port": 2086,
-   "name": "",
-   "latency_ms": 257.5,
-   "speed_mbps": 1.721
+   "latency_ms": 71.0,
+   "speed_mbps": 26.349
   },
   {
    "scheme": "vmess",
    "host": "172.67.190.164",
    "port": 443,
    "name": "",
-   "latency_ms": 18.4,
-   "speed_mbps": 1.297
+   "latency_ms": 9.8,
+   "speed_mbps": 19.976
+  },
+  {
+   "scheme": "vless",
+   "host": "23.27.245.207",
+   "port": 443,
+   "name": "",
+   "latency_ms": 11.8,
+   "speed_mbps": 12.125
   },
   {
    "scheme": "vmess",
-   "host": "89.44.193.52",
-   "port": 443,
+   "host": "76.9.109.15",
+   "port": 11371,
    "name": "",
-   "latency_ms": 178.1,
-   "speed_mbps": 0.381
+   "latency_ms": 40.9,
+   "speed_mbps": 11.583
+  },
+  {
+   "scheme": "vmess",
+   "host": "38.91.100.217",
+   "port": 1270,
+   "name": "🇺🇸 美国 | USA 11",
+   "latency_ms": 63.1,
+   "speed_mbps": 7.082
+  },
+  {
+   "scheme": "vmess",
+   "host": "31.56.102.33",
+   "port": 11371,
+   "name": "🇺🇸US_41|1.8MB/s",
+   "latency_ms": 66.8,
+   "speed_mbps": 6.495
+  },
+  {
+   "scheme": "hysteria2",
+   "host": "129.153.202.120",
+   "port": 443,
+   "name": "美国_0101215975",
+   "latency_ms": 6.3,
+   "speed_mbps": 6.076
+  },
+  {
+   "scheme": "ss",
+   "host": "169.197.141.221",
+   "port": 19999,
+   "name": "🇺🇸 北美地区 V2CROSS.COM",
+   "latency_ms": 58.0,
+   "speed_mbps": 5.852
+  },
+  {
+   "scheme": "vless",
+   "host": "57.129.131.200",
+   "port": 4443,
+   "name": "",
+   "latency_ms": 138.6,
+   "speed_mbps": 4.126
+  },
+  {
+   "scheme": "vmess",
+   "host": "95.155.131.78",
+   "port": 11371,
+   "name": "🇳🇱NL_2|2.3MB/s",
+   "latency_ms": 132.9,
+   "speed_mbps": 4.009
+  },
+  {
+   "scheme": "ss",
+   "host": "38.109.228.106",
+   "port": 19999,
+   "name": "🇺🇸 美国 华盛顿Cogent通信公司",
+   "latency_ms": 139.4,
+   "speed_mbps": 3.953
+  },
+  {
+   "scheme": "vless",
+   "host": "153.70.230.18",
+   "port": 443,
+   "name": "🇳🇱NL_16|1.7MB/s",
+   "latency_ms": 137.2,
+   "speed_mbps": 3.805
+  },
+  {
+   "scheme": "vless",
+   "host": "45.147.159.56",
+   "port": 443,
+   "name": "🇩🇪DE_15|1.5MB/s",
+   "latency_ms": 133.2,
+   "speed_mbps": 3.682
+  },
+  {
+   "scheme": "vless",
+   "host": "153.76.190.31",
+   "port": 2083,
+   "name": "🇳🇱NL_10|1.8MB/s",
+   "latency_ms": 130.9,
+   "speed_mbps": 3.645
+  },
+  {
+   "scheme": "vless",
+   "host": "141.0.187.228",
+   "port": 2083,
+   "name": "🇳🇱NL_1|1.2MB/s",
+   "latency_ms": 133.3,
+   "speed_mbps": 3.638
   },
   {
    "scheme": "vmess",
    "host": "79.127.134.243",
    "port": 1270,
    "name": "🇫🇷 法国 | FRA 2",
-   "latency_ms": 225.8,
-   "speed_mbps": 0.187
+   "latency_ms": 156.3,
+   "speed_mbps": 3.503
+  },
+  {
+   "scheme": "vless",
+   "host": "152.69.226.63",
+   "port": 25555,
+   "name": "",
+   "latency_ms": 146.8,
+   "speed_mbps": 3.339
+  },
+  {
+   "scheme": "vmess",
+   "host": "151.247.78.17",
+   "port": 1270,
+   "name": "🇪🇸 西班牙 | ESP",
+   "latency_ms": 157.6,
+   "speed_mbps": 3.247
+  },
+  {
+   "scheme": "vless",
+   "host": "31.76.104.19",
+   "port": 2083,
+   "name": "🇱🇻[www.v2nodes.com] vless-LV-1...",
+   "latency_ms": 153.9,
+   "speed_mbps": 3.006
+  },
+  {
+   "scheme": "vmess",
+   "host": "38.109.228.106",
+   "port": 1270,
+   "name": "🇫🇷 法国 | FRA",
+   "latency_ms": 134.7,
+   "speed_mbps": 2.7
+  },
+  {
+   "scheme": "vless",
+   "host": "138.2.102.168",
+   "port": 45119,
+   "name": "",
+   "latency_ms": 191.2,
+   "speed_mbps": 2.694
+  },
+  {
+   "scheme": "vmess",
+   "host": "185.222.203.17",
+   "port": 1270,
+   "name": "🇵🇹PT_1|1.5MB/s",
+   "latency_ms": 211.2,
+   "speed_mbps": 2.585
+  },
+  {
+   "scheme": "vless",
+   "host": "150.95.109.109",
+   "port": 2086,
+   "name": "",
+   "latency_ms": 201.8,
+   "speed_mbps": 2.172
+  },
+  {
+   "scheme": "vmess",
+   "host": "31.57.98.15",
+   "port": 11371,
+   "name": "",
+   "latency_ms": 230.8,
+   "speed_mbps": 2.051
+  },
+  {
+   "scheme": "vless",
+   "host": "82.148.239.211",
+   "port": 443,
+   "name": "🇷🇴RO_3|1.7MB/s",
+   "latency_ms": 173.7,
+   "speed_mbps": 0.36
+  },
+  {
+   "scheme": "vmess",
+   "host": "89.44.193.52",
+   "port": 443,
+   "name": "",
+   "latency_ms": 212.8,
+   "speed_mbps": 0.358
   }
  ]
 }

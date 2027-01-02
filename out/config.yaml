@@ -1,5 +1,5 @@
-# nodefusion  generated 2027-01-01 19:51:21 UTC
-# alive: 13   speed-tested: 13
+# nodefusion  generated 2027-01-02 06:07:52 UTC
+# alive: 27   speed-tested: 27
 mixed-port: 7890
 allow-lan: false
 mode: rule
@@ -17,13 +17,6 @@ dns:
     - 119.29.29.29
 
 proxies:
-  - name: "🇺🇸 北美地区 V2CROSS.COM"
-    type: ss
-    server: "169.197.141.221"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
   - name: "🇺🇸 美国 | USA 15"
     type: vmess
     server: "45.43.192.24"
@@ -35,17 +28,6 @@ proxies:
     tls: true
     servername: "xmfhlpy.com"
     skip-cert-verify: true
-    udp: true
-  - name: "76.9.109.15:11371"
-    type: vmess
-    server: "76.9.109.15"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    network: tcp
-    tls: true
-    servername: "xmfhlpy.com"
     udp: true
   - name: "guanwang.awsno.com:443"
     type: vmess
@@ -62,59 +44,6 @@ proxies:
       headers:
         Host: "guanwang.awsno.com"
     udp: true
-  - name: "美国_0101215975"
-    type: hysteria2
-    server: "129.153.202.120"
-    port: 443
-    password: "7afc60e328294e377a62701d4678e4d0"
-    sni: "www.bing.com"
-    skip-cert-verify: true
-    udp: true
-  - name: "美国_0101215941"
-    type: hysteria2
-    server: "129.153.220.80"
-    port: 443
-    password: "a1af96a453698e684a4837a5112cb1b2"
-    sni: "www.bing.com"
-    skip-cert-verify: true
-    udp: true
-  - name: "🇺🇸 美国 | USA 11"
-    type: vmess
-    server: "38.91.100.217"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    network: tcp
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: true
-    udp: true
-  - name: "31.57.98.15:11371"
-    type: vmess
-    server: "31.57.98.15"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    network: tcp
-    tls: true
-    servername: "xmfhlpy.com"
-    udp: true
-  - name: "57.129.131.200:4443"
-    type: vless
-    server: "57.129.131.200"
-    port: 4443
-    uuid: "d300b913-0df9-47f9-a3eb-fec6bb879872"
-    network: tcp
-    udp: true
-  - name: "150.95.109.109:2086"
-    type: vless
-    server: "150.95.109.109"
-    port: 2086
-    uuid: "b83faafc-cbb7-4655-99d4-2c4c39a49d1b"
-    network: tcp
-    udp: true
   - name: "172.67.190.164:443"
     type: vmess
     server: "172.67.190.164"
@@ -129,6 +58,235 @@ proxies:
       path: "/hls/cctv5phd.m3u8"
       headers:
         Host: "guanwang.awsno.com"
+    udp: true
+  - name: "23.27.245.207:443"
+    type: vless
+    server: "23.27.245.207"
+    port: 443
+    uuid: "82f959c3-f99f-4357-ab2b-f779e14e6676"
+    network: tcp
+    tls: true
+    servername: "23.27.245.207.sslip.io"
+    flow: "xtls-rprx-vision"
+    udp: true
+  - name: "76.9.109.15:11371"
+    type: vmess
+    server: "76.9.109.15"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
+    udp: true
+  - name: "🇺🇸 美国 | USA 11"
+    type: vmess
+    server: "38.91.100.217"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "🇺🇸US_41|1.8MB/s"
+    type: vmess
+    server: "31.56.102.33"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
+    udp: true
+  - name: "美国_0101215975"
+    type: hysteria2
+    server: "129.153.202.120"
+    port: 443
+    password: "7afc60e328294e377a62701d4678e4d0"
+    sni: "www.bing.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "🇺🇸 北美地区 V2CROSS.COM"
+    type: ss
+    server: "169.197.141.221"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "57.129.131.200:4443"
+    type: vless
+    server: "57.129.131.200"
+    port: 4443
+    uuid: "d300b913-0df9-47f9-a3eb-fec6bb879872"
+    network: tcp
+    udp: true
+  - name: "🇳🇱NL_2|2.3MB/s"
+    type: vmess
+    server: "95.155.131.78"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
+    udp: true
+  - name: "🇺🇸 美国 华盛顿Cogent通信公司"
+    type: ss
+    server: "38.109.228.106"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇳🇱NL_16|1.7MB/s"
+    type: vless
+    server: "153.70.230.18"
+    port: 443
+    uuid: "ad2a3c5f-689a-437a-beae-768e96757c3f"
+    network: tcp
+    tls: true
+    servername: "media11139cff.juivert.ir"
+    udp: true
+  - name: "🇩🇪DE_15|1.5MB/s"
+    type: vless
+    server: "45.147.159.56"
+    port: 443
+    uuid: "da4b7a34-2382-4d87-a37c-835fb9e4e3db"
+    network: xhttp
+    tls: true
+    servername: "mama1a.baklajann.ru"
+    udp: true
+  - name: "🇳🇱NL_10|1.8MB/s"
+    type: vless
+    server: "153.76.190.31"
+    port: 2083
+    uuid: "d6eb8a46-e6a4-4891-b22e-dfaa609c6afd"
+    network: ws
+    tls: true
+    servername: "speedtestmark.com"
+    ws-opts:
+      path: "/vless-ws"
+    udp: true
+  - name: "🇳🇱NL_1|1.2MB/s"
+    type: vless
+    server: "141.0.187.228"
+    port: 2083
+    uuid: "71b9b927-f2bd-4443-bd61-85518410be69"
+    network: ws
+    tls: true
+    servername: "speedtestmark.com"
+    ws-opts:
+      path: "/vless-ws"
+    udp: true
+  - name: "🇫🇷 法国 | FRA 2"
+    type: vmess
+    server: "79.127.134.243"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "152.69.226.63:25555"
+    type: vless
+    server: "152.69.226.63"
+    port: 25555
+    uuid: "27c5483f-17f4-48ae-9a04-def53d88440d"
+    network: ws
+    ws-opts:
+      path: "/"
+    udp: true
+  - name: "🇪🇸 西班牙 | ESP"
+    type: vmess
+    server: "151.247.78.17"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "🇱🇻[www.v2nodes.com] vless-LV-1..."
+    type: vless
+    server: "31.76.104.19"
+    port: 2083
+    uuid: "c41d4411-a8d7-4ac4-83ed-4f0398f171ed"
+    network: ws
+    tls: true
+    servername: "onecloudstream.com"
+    ws-opts:
+      path: "/vless-ws"
+    udp: true
+  - name: "🇫🇷 法国 | FRA"
+    type: vmess
+    server: "38.109.228.106"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "138.2.102.168:45119"
+    type: vless
+    server: "138.2.102.168"
+    port: 45119
+    uuid: "61d839a8-2bc8-4739-a737-585d8fa38350"
+    network: ws
+    ws-opts:
+      path: "/"
+    udp: true
+  - name: "🇵🇹PT_1|1.5MB/s"
+    type: vmess
+    server: "185.222.203.17"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
+    udp: true
+  - name: "150.95.109.109:2086"
+    type: vless
+    server: "150.95.109.109"
+    port: 2086
+    uuid: "b83faafc-cbb7-4655-99d4-2c4c39a49d1b"
+    network: tcp
+    udp: true
+  - name: "31.57.98.15:11371"
+    type: vmess
+    server: "31.57.98.15"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    network: tcp
+    tls: true
+    servername: "xmfhlpy.com"
+    udp: true
+  - name: "🇷🇴RO_3|1.7MB/s"
+    type: vless
+    server: "82.148.239.211"
+    port: 443
+    uuid: "bbc9327b-666a-42c2-b6df-0e41f4ca2322"
+    network: ws
+    tls: true
+    servername: "de10-ru.node.aleque-cdn.net"
+    ws-opts:
+      path: "/entry/aleque/de10"
     udp: true
   - name: "89.44.193.52:443"
     type: vmess
@@ -145,37 +303,39 @@ proxies:
       headers:
         Host: "zhongya.glnyhlgc.com"
     udp: true
-  - name: "🇫🇷 法国 | FRA 2"
-    type: vmess
-    server: "79.127.134.243"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    network: tcp
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: true
-    udp: true
 
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
       - AUTO
-      - "🇺🇸 北美地区 V2CROSS.COM"
       - "🇺🇸 美国 | USA 15"
-      - "76.9.109.15:11371"
       - "guanwang.awsno.com:443"
-      - "美国_0101215975"
-      - "美国_0101215941"
-      - "🇺🇸 美国 | USA 11"
-      - "31.57.98.15:11371"
-      - "57.129.131.200:4443"
-      - "150.95.109.109:2086"
       - "172.67.190.164:443"
-      - "89.44.193.52:443"
+      - "23.27.245.207:443"
+      - "76.9.109.15:11371"
+      - "🇺🇸 美国 | USA 11"
+      - "🇺🇸US_41|1.8MB/s"
+      - "美国_0101215975"
+      - "🇺🇸 北美地区 V2CROSS.COM"
+      - "57.129.131.200:4443"
+      - "🇳🇱NL_2|2.3MB/s"
+      - "🇺🇸 美国 华盛顿Cogent通信公司"
+      - "🇳🇱NL_16|1.7MB/s"
+      - "🇩🇪DE_15|1.5MB/s"
+      - "🇳🇱NL_10|1.8MB/s"
+      - "🇳🇱NL_1|1.2MB/s"
       - "🇫🇷 法国 | FRA 2"
+      - "152.69.226.63:25555"
+      - "🇪🇸 西班牙 | ESP"
+      - "🇱🇻[www.v2nodes.com] vless-LV-1..."
+      - "🇫🇷 法国 | FRA"
+      - "138.2.102.168:45119"
+      - "🇵🇹PT_1|1.5MB/s"
+      - "150.95.109.109:2086"
+      - "31.57.98.15:11371"
+      - "🇷🇴RO_3|1.7MB/s"
+      - "89.44.193.52:443"
       - DIRECT
 
   - name: AUTO
@@ -185,19 +345,33 @@ proxy-groups:
     tolerance: 50
     lazy: false
     proxies:
-      - "🇺🇸 北美地区 V2CROSS.COM"
       - "🇺🇸 美国 | USA 15"
-      - "76.9.109.15:11371"
       - "guanwang.awsno.com:443"
-      - "美国_0101215975"
-      - "美国_0101215941"
-      - "🇺🇸 美国 | USA 11"
-      - "31.57.98.15:11371"
-      - "57.129.131.200:4443"
-      - "150.95.109.109:2086"
       - "172.67.190.164:443"
-      - "89.44.193.52:443"
+      - "23.27.245.207:443"
+      - "76.9.109.15:11371"
+      - "🇺🇸 美国 | USA 11"
+      - "🇺🇸US_41|1.8MB/s"
+      - "美国_0101215975"
+      - "🇺🇸 北美地区 V2CROSS.COM"
+      - "57.129.131.200:4443"
+      - "🇳🇱NL_2|2.3MB/s"
+      - "🇺🇸 美国 华盛顿Cogent通信公司"
+      - "🇳🇱NL_16|1.7MB/s"
+      - "🇩🇪DE_15|1.5MB/s"
+      - "🇳🇱NL_10|1.8MB/s"
+      - "🇳🇱NL_1|1.2MB/s"
       - "🇫🇷 法国 | FRA 2"
+      - "152.69.226.63:25555"
+      - "🇪🇸 西班牙 | ESP"
+      - "🇱🇻[www.v2nodes.com] vless-LV-1..."
+      - "🇫🇷 法国 | FRA"
+      - "138.2.102.168:45119"
+      - "🇵🇹PT_1|1.5MB/s"
+      - "150.95.109.109:2086"
+      - "31.57.98.15:11371"
+      - "🇷🇴RO_3|1.7MB/s"
+      - "89.44.193.52:443"
 
 rules:
   - GEOIP,CN,DIRECT
